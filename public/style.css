@@ -152,7 +152,7 @@ main {
 .deck-box .icon { font-size: 4cqw; line-height: 1; margin-bottom: .6cqw; }
 .page .deck-body ul.plain { list-style: none; padding-left: 0; }
 .deck-box.good { background: #e3f6e8; border-color: #9fd6ad; }
-.deck-tip { background: #dcebfa; border-left: .6cqw solid #2b8be0; padding: 1.4cqw 2cqw; border-radius: 0 1cqw 1cqw 0; }
+.deck-tip { background: #dcebfa; border-left: .6cqw solid #2b8be0; padding: 1.4cqw 2cqw; border-radius: 0 1cqw 1cqw 0; margin-bottom: 1.6cqw; }
 .deck-table { border-collapse: collapse; font-size: 2.5cqw; }
 .deck-table th { background: #1e3a5f; color: #fff; padding: .8cqw 3cqw; }
 .deck-table td { background: #fff; border: .12cqw solid #c9d6e6; padding: .6cqw 3cqw; text-align: center; font-variant-numeric: tabular-nums; }
