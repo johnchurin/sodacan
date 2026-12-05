@@ -28,11 +28,6 @@ export class App {
   private readonly injector = inject(Injector);
   private idx: WordIndex | null = null;
 
-  /** Link back to the Games for Seniors menu, shown only when launched from it. */
-  protected readonly menuUrl = /\/games\/chicktionary\/app\/(index\.html)?$/.test(location.pathname)
-    ? '../../../index.html'
-    : null;
-
   protected readonly ready = signal(false);
   protected readonly status = signal('Loading word list…');
   protected readonly error = signal(false);

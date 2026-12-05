@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
 <title>Games for Seniors</title>
 <style>
   :root {
@@ -67,7 +67,7 @@
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
   <ol>
-    <li><a href="https://sodacan.io"><img class="logo" src="small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
+    <li><a href="../"><img class="logo" src="../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
     <li aria-current="page">Games for Seniors</li>
   </ol>
 </nav>
@@ -88,7 +88,7 @@
     if (!list.length) {
       const div = document.createElement("div");
       div.className = "empty";
-      div.innerHTML = "No games yet. Add one in <code>games/&lt;id&gt;/index.html</code> and register it in <code>games.js</code>.";
+      div.innerHTML = "No games yet. Add one in <code>&lt;id&gt;/index.html</code> and register it in <code>games.js</code>.";
       grid.append(div);
       return;
     }
@@ -96,7 +96,7 @@
     for (const g of list) {
       const a = document.createElement("a");
       a.className = "card";
-      a.href = g.url || `games/${encodeURIComponent(g.id)}/index.html`;
+      a.href = g.url || `${encodeURIComponent(g.id)}/`;
       const emoji = document.createElement("div");
       emoji.className = "emoji";
       emoji.textContent = g.emoji || "🕹️";
