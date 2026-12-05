@@ -140,6 +140,7 @@ export class App {
   }
 
   protected revealAll(): void {
+    if (!confirm('Are you sure you want to reveal all the words? This ends the round.')) return;
     const n = this.found().size;
     const total = this.toGuess();
     this.revealed.set(true);

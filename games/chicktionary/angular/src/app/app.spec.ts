@@ -72,8 +72,11 @@ describe('App', () => {
     search(el, 'cats');
     await TestBed.inject(ApplicationRefToken).whenStable();
     await check(el, 'cat');
+    const confirmSpy = vi.fn(() => true);
+    vi.stubGlobal('confirm', confirmSpy);
     el.querySelector<HTMLButtonElement>('button.secondary')!.click();
     await TestBed.inject(ApplicationRefToken).whenStable();
+    expect(confirmSpy).toHaveBeenCalledOnce();
 
     const items = [...el.querySelectorAll('ul.words li')];
     expect(items.map((li) => li.getAttribute('data-word'))).toEqual(['ACT', 'CAT', 'CATS']);
@@ -85,6 +88,20 @@ describe('App', () => {
     expect(el.querySelector('#matchStatus')?.textContent).toContain('You found 1 of 2');
     expect(el.querySelector<HTMLInputElement>('#match')!.disabled).toBe(true);
     expect(el.querySelector<HTMLButtonElement>('button.secondary')!.disabled).toBe(true);
+  });
+
+  it('reveal all does nothing if the user cancels the confirmation', async () => {
+    const el = await setup();
+    search(el, 'cats');
+    await TestBed.inject(ApplicationRefToken).whenStable();
+    vi.stubGlobal('confirm', vi.fn(() => false));
+    el.querySelector<HTMLButtonElement>('button.secondary')!.click();
+    await TestBed.inject(ApplicationRefToken).whenStable();
+
+    const items = [...el.querySelectorAll('ul.words li')];
+    expect(items.map((li) => li.classList.contains('hidden'))).toEqual([true, true, false]);
+    expect(el.querySelector<HTMLInputElement>('#match')!.disabled).toBe(false);
+    expect(el.querySelector<HTMLButtonElement>('button.secondary')!.disabled).toBe(false);
   });
 
   it('shows a validation error for unknown words', async () => {

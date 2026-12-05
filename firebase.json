@@ -5,6 +5,7 @@
       "firebase.json",
       "README.md",
       "**/.*",
+      "**/.*/**",
       "**/node_modules/**",
       "games/chicktionary/angular/**"
     ],

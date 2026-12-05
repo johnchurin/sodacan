@@ -77,7 +77,7 @@
     food = free.length ? free[Math.floor(Math.random() * free.length)] : null;
   }
 
-  const speed = () => Math.max(60, 140 - score * 3);   // ms per tick, speeds up as you eat
+  const speed = () => Math.max(120, 220 - score * 2);  // ms per tick, speeds up as you eat
 
   function schedule() { timer = setTimeout(tick, speed()); }
 
