@@ -35,6 +35,3 @@ https://chicktionary.sodacan.io and https://games-9f40a.web.app.
 ```bash
 firebase deploy --only hosting   # run from this folder; rebuild Chicktionary first if it changed
 ```
-
-Don't run `firebase deploy` from `games/chicktionary/angular` — its old config
-targets the same site and would replace the menu with Chicktionary alone.
