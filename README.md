@@ -30,7 +30,7 @@ npx ng serve            # dev server at http://localhost:4200
 ## Deploying
 
 The whole site is hosted on Firebase (project `games-9f40a`), served at
-https://chicktionary.sodacan.io and https://games-9f40a.web.app.
+https://games.sodacan.io (also reachable at https://games-9f40a.web.app).
 
 ```bash
 firebase deploy --only hosting   # run from this folder; rebuild Chicktionary first if it changed
