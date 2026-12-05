@@ -1,0 +1,176 @@
+import {
+  Component,
+  ElementRef,
+  Injector,
+  afterNextRender,
+  computed,
+  inject,
+  signal,
+  viewChild,
+} from '@angular/core';
+import { WordIndex, buildIndex, checkMatch, define, findSubWords, validate } from './words';
+
+interface Result {
+  readonly word: string;
+  readonly tip: string;
+  readonly seed: boolean;
+}
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.html',
+  styleUrl: './app.css',
+})
+export class App {
+  private readonly seedInput = viewChild.required<ElementRef<HTMLInputElement>>('seedInput');
+  private readonly matchInput = viewChild<ElementRef<HTMLInputElement>>('matchInput');
+  private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
+  private readonly injector = inject(Injector);
+  private idx: WordIndex | null = null;
+
+  /** Link back to the Games for Seniors menu, shown only when launched from it. */
+  protected readonly menuUrl = /\/games\/chicktionary\/app\/(index\.html)?$/.test(location.pathname)
+    ? '../../../index.html'
+    : null;
+
+  protected readonly ready = signal(false);
+  protected readonly status = signal('Loading word list…');
+  protected readonly error = signal(false);
+  protected readonly wordCount = signal('');
+  protected readonly seedWord = signal('');
+  protected readonly results = signal<readonly Result[]>([]);
+  private readonly matchSet = computed(() => new Set(this.results().map((r) => r.word)));
+
+  /** Words from the matching list the user has entered; highlighted until the next seed. */
+  protected readonly found = signal<ReadonlySet<string>>(new Set());
+  /** Most recently found word, given extra emphasis. */
+  protected readonly lastFound = signal('');
+  protected readonly matchStatus = signal('');
+  protected readonly matchError = signal(false);
+  /** Words the user has to guess: every match except the seed, which is always shown. */
+  protected readonly toGuess = computed(() => this.results().filter((r) => !r.seed).length);
+  protected readonly countLabel = computed(() => {
+    const n = this.found().size;
+    return '(' + this.results().length + (n ? ', ' + n + ' found' : '') + ')';
+  });
+  /** True once the user gives up and reveals every word. */
+  protected readonly revealed = signal(false);
+
+  constructor() {
+    afterNextRender(() => void this.load());
+  }
+
+  private async load(): Promise<void> {
+    try {
+      const res = await fetch('wordlist.txt');
+      if (!res.ok) throw new Error(res.status + ' ' + res.statusText);
+      this.idx = buildIndex(await res.text());
+    } catch (e) {
+      this.error.set(true);
+      this.status.set('Could not load the word list (' + (e as Error).message + ').');
+      return;
+    }
+    this.wordCount.set('(' + this.idx.set.size.toLocaleString() + ' words loaded.)');
+    this.status.set('Ready. Enter a seed word.');
+    this.ready.set(true);
+    this.seedInput().nativeElement.focus();
+  }
+
+  protected submit(event: Event, value: string): void {
+    event.preventDefault();
+    const idx = this.idx;
+    if (!idx) return;
+    this.results.set([]);
+    this.resetMatches();
+    const v = validate(idx, value);
+    if (!v.ok) {
+      this.status.set(v.msg);
+      this.error.set(true);
+      this.seedInput().nativeElement.focus();
+      return;
+    }
+    this.error.set(false);
+    const words = findSubWords(idx, v.word);
+    const total = words.length;
+    this.seedWord.set(v.word);
+    this.status.set(
+      `${total} word${total === 1 ? '' : 's'} of 3+ letters can be made from “${v.word}”.`,
+    );
+    this.results.set(
+      words.map((w) => ({
+        word: w,
+        seed: w === v.word,
+        tip: (w === v.word ? 'Seed word. ' : '') + (define(idx, w) || 'No definition available.'),
+      })),
+    );
+    if (total) {
+      afterNextRender(() => this.matchInput()?.nativeElement.focus(), { injector: this.injector });
+    }
+  }
+
+  protected checkWord(event: Event, input: HTMLInputElement): void {
+    event.preventDefault();
+    const idx = this.idx;
+    if (!idx || !this.results().length || this.revealed()) return;
+    const r = checkMatch(idx, this.seedWord(), this.matchSet(), this.found(), input.value);
+    if (r.kind === 'invalid' || r.kind === 'miss') {
+      this.matchError.set(true);
+      this.matchStatus.set(r.msg);
+      input.select();
+      return;
+    }
+    this.matchError.set(false);
+    if (r.kind === 'found') {
+      this.found.update((f) => new Set(f).add(r.word));
+      const n = this.found().size;
+      const total = this.toGuess();
+      this.matchStatus.set(
+        n === total
+          ? `“${r.word}” is in the list. You found all ${total}!`
+          : `“${r.word}” is in the list. ${n} of ${total} found.`,
+      );
+    } else if (r.kind === 'seed') {
+      this.matchStatus.set(`“${r.word}” is the seed word, so it’s already shown.`);
+    } else {
+      this.matchStatus.set(`“${r.word}” has already been found.`);
+    }
+    this.lastFound.set(r.word);
+    input.value = '';
+    this.scrollToWord(r.word);
+  }
+
+  protected revealAll(): void {
+    if (!confirm('Are you sure you want to reveal all the words? This ends the round.')) return;
+    const n = this.found().size;
+    const total = this.toGuess();
+    this.revealed.set(true);
+    this.lastFound.set('');
+    this.matchError.set(false);
+    this.matchStatus.set(`All words revealed. You found ${n} of ${total}.`);
+  }
+
+  /** One dash per letter, so a hidden tile is the same width as the word it hides. */
+  protected blank(word: string): string {
+    return '_'.repeat(word.length);
+  }
+
+  private resetMatches(): void {
+    this.revealed.set(false);
+    this.found.set(new Set());
+    this.lastFound.set('');
+    this.matchStatus.set('');
+    this.matchError.set(false);
+    const m = this.matchInput();
+    if (m) m.nativeElement.value = '';
+  }
+
+  private scrollToWord(word: string): void {
+    afterNextRender(
+      () =>
+        this.host.nativeElement
+          .querySelector(`li[data-word="${word}"]`)
+          ?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }),
+      { injector: this.injector },
+    );
+  }
+}
