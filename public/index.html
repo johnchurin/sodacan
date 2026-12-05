@@ -31,6 +31,9 @@
   .navbar a:hover { opacity: 1; text-decoration: underline; }
   .navbar a:focus-visible { opacity: 1; outline: 3px solid #fff; outline-offset: 2px; }
   .navbar [aria-current] { opacity: 1; }
+  .navbar li { display: flex; align-items: center; }
+  .navbar li:first-child > * { display: inline-flex; align-items: center; gap: .5rem; }
+  .navbar .logo { width: 30px; height: 30px; flex: none; }
   @media (max-width: 480px) { .navbar ol { font-size: 1rem; padding: .7rem 1rem; gap: .15rem .4rem; } .navbar li + li::before { margin-right: .4rem; } }
   main {
     max-width: 1100px; margin: 0 auto; padding: 2rem 1.5rem 3rem;
@@ -56,7 +59,7 @@
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
   <ol>
-    <li aria-current="page">Sodacan</li>
+    <li aria-current="page"><span><img class="logo" src="small-sodacan.png" alt="" width="30" height="30">Sodacan</span></li>
   </ol>
 </nav>
 <main>
