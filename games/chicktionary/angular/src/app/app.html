@@ -1,16 +1,13 @@
 @if (menuUrl) {
   <nav class="navbar" aria-label="Breadcrumb">
     <ol>
-      <li><a href="https://sodacan.io">Sodacan</a></li>
+      <li><a href="https://sodacan.io"><img class="logo" src="small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
       <li><a [href]="menuUrl">Games for Seniors</a></li>
       <li aria-current="page">Chicktionary</li>
     </ol>
   </nav>
 }
 <main>
-  @if (menuUrl) {
-    <a class="back" [href]="menuUrl">← Menu</a>
-  }
   <h1>Chicktionary</h1>
   <p class="sub">
     Enter a valid seed word, then guess every word that can be built from its letters (each letter

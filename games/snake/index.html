@@ -29,13 +29,14 @@
   .navbar a:hover { opacity: 1; text-decoration: underline; }
   .navbar a:focus-visible { opacity: 1; outline: 3px solid #fff; outline-offset: 2px; }
   .navbar [aria-current] { opacity: 1; }
+  .navbar li { display: flex; align-items: center; }
+  .navbar li:first-child > * { display: inline-flex; align-items: center; gap: .5rem; }
+  .navbar .logo { width: 30px; height: 30px; flex: none; }
   @media (max-width: 480px) { .navbar ol { font-size: 1rem; padding: .7rem 1rem; gap: .15rem .4rem; } .navbar li + li::before { margin-right: .4rem; } }
   .bar {
-    width: min(480px, 94vw); display: flex; justify-content: space-between; align-items: center;
+    width: min(480px, 94vw); display: flex; justify-content: flex-end; align-items: center;
     padding: 1rem 0 .75rem;
   }
-  .bar a { color: var(--muted); text-decoration: none; }
-  .bar a:hover { color: var(--text); }
   .scores { display: flex; gap: 1.25rem; font-variant-numeric: tabular-nums; }
   .scores span { color: var(--muted); }
   .wrap { position: relative; width: min(480px, 94vw); aspect-ratio: 1; }
@@ -54,13 +55,12 @@
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
   <ol>
-    <li><a href="https://sodacan.io">Sodacan</a></li>
+    <li><a href="https://sodacan.io"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
     <li><a href="../../index.html">Games for Seniors</a></li>
     <li aria-current="page">Snake</li>
   </ol>
 </nav>
 <div class="bar">
-  <a href="../../index.html">← Menu</a>
   <div class="scores"><div><span>Score</span> <b id="score">0</b></div><div><span>Best</span> <b id="best">0</b></div></div>
 </div>
 <div class="wrap">
