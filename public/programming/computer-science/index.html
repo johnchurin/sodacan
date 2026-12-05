@@ -15,79 +15,203 @@
     <li aria-current="page">A Little Computer Science</li>
   </ol>
 </nav>
-<div class="page">
+<div class="page wide">
   <h1>🧠 A Little Computer Science</h1>
-  <p class="lead">Computer science is the study of how computers solve problems. You don't need
-    a computer to understand its big ideas — most of them are things you already do every day.</p>
+  <p>A slide show about the big ideas behind computers. Use the buttons, the
+    <strong>← →</strong> arrow keys, or swipe on a touch screen to move between slides.</p>
 
-  <h2>Input, processing, output</h2>
-  <p>Every computer, from a phone to a supercomputer, does the same three things:</p>
-  <ul>
-    <li><strong>Input:</strong> it takes in information — a key you press, a photo, your voice.</li>
-    <li><strong>Processing:</strong> it follows instructions to work something out.</li>
-    <li><strong>Output:</strong> it shows or does the result — words on the screen, a sound, a printed page.</li>
-  </ul>
-  <p>A calculator is a simple example: you type <em>2 + 3</em> (input), it adds (processing), and
-    shows <em>5</em> (output).</p>
+  <section class="slideshow" aria-roledescription="carousel" aria-label="A Little Computer Science slides">
+    <ol class="slides">
 
-  <h2>Everything is ones and zeros</h2>
-  <p>Inside, a computer only understands two things: <strong>on</strong> and <strong>off</strong>,
-    written as <strong>1</strong> and <strong>0</strong>. Each one is called a <strong>bit</strong>.
-    By grouping bits together, a computer can represent anything.</p>
-  <p>Numbers work like an odometer that only has the digits 0 and 1. Counting goes:</p>
-  <ul>
-    <li>0 → <strong>0</strong>,&nbsp; 1 → <strong>1</strong>,&nbsp; 2 → <strong>10</strong>,&nbsp;
-      3 → <strong>11</strong>,&nbsp; 4 → <strong>100</strong>,&nbsp; 5 → <strong>101</strong></li>
-  </ul>
-  <p>Letters get a number too: in the standard code most computers use, capital <strong>A</strong>
-    is 65, which is <strong>01000001</strong> in bits. A group of 8 bits is called a
-    <strong>byte</strong> — so when a phone has "128 gigabytes" of storage, that's room for about
-    128 billion of these little groups.</p>
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 1: A Little Computer Science">
+        <div class="deck-slide title">
+          <div class="deck-body">
+            <h2>A Little Computer Science</h2>
+            <p>The big ideas behind computers, explained with everyday examples</p>
+            <div class="emoji-row" aria-hidden="true"><span>🧮</span><span>0️⃣1️⃣</span><span>📖</span><span>🌐</span></div>
+          </div>
+        </div>
+      </li>
 
-  <h2>Algorithms: recipes for computers</h2>
-  <p>An <strong>algorithm</strong> is a set of step-by-step instructions for solving a problem.
-    A recipe, knitting pattern or set of driving directions is an algorithm.</p>
-  <p>Some algorithms are much faster than others. Imagine finding "Smith" in a 1,000-page phone book:</p>
-  <ul>
-    <li><strong>The slow way:</strong> start at page 1 and turn every page until you find it.
-      That could take 1,000 page turns.</li>
-    <li><strong>The fast way:</strong> open to the middle. If "Smith" comes later in the alphabet,
-      throw away the first half; otherwise throw away the second half. Repeat with what's left.
-      Each step cuts the book in half, so you'll find the page in about <strong>10 steps</strong>.</li>
-  </ul>
-  <p>That fast method is called <strong>binary search</strong>, and computers use it constantly.
-    Choosing a smart algorithm often matters more than having a fast computer.</p>
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 2: What is computer science?" hidden>
+        <div class="deck-slide">
+          <header><h2>What Is Computer Science?</h2></header>
+          <div class="deck-body">
+            <p class="big">The study of <strong>how computers solve problems</strong>.</p>
+            <p class="big">You don't need a computer to understand its big ideas — most of them are
+              things you already do every day.</p>
+            <div class="deck-tip">In this slide show: how computers think in ones and zeros, what an
+              algorithm is, the four building blocks of every program, and how the internet works.</div>
+          </div>
+        </div>
+      </li>
 
-  <h2>The building blocks of every program</h2>
-  <p>Almost every program, however complicated, is built from just a few simple ideas:</p>
-  <ul>
-    <li><strong>Sequence</strong> — do things in order. <em>Crack the eggs, then whisk them.</em></li>
-    <li><strong>Decisions</strong> — do something only if a condition is true.
-      <em>If it's raining, take an umbrella.</em></li>
-    <li><strong>Loops</strong> — repeat something. <em>Stir until the sauce thickens.</em></li>
-    <li><strong>Variables</strong> — remember a value for later, like writing a number on a
-      sticky note. <em>Score = 0, then add 1 each time you get a point.</em></li>
-  </ul>
-  <p class="tip">You've already used all four today. Programming is just writing them down
-    precisely enough for a computer to follow.</p>
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 3: Input, processing, output" hidden>
+        <div class="deck-slide">
+          <header><h2>Input → Processing → Output</h2></header>
+          <div class="deck-body">
+            <p>Every computer, from a phone to a supercomputer, does three things:</p>
+            <div class="deck-cols c3">
+              <div class="deck-box"><div class="icon" aria-hidden="true">⌨️</div><h3>Input</h3><p>Takes in information — a key you press, a photo, your voice.</p></div>
+              <div class="deck-box"><div class="icon" aria-hidden="true">⚙️</div><h3>Processing</h3><p>Follows instructions to work something out.</p></div>
+              <div class="deck-box"><div class="icon" aria-hidden="true">🖥️</div><h3>Output</h3><p>Shows the result — words on screen, a sound, a printout.</p></div>
+            </div>
+            <div class="deck-tip"><strong>Example:</strong> on a calculator you type <em>2 + 3</em> (input),
+              it adds (processing), and shows <em>5</em> (output).</div>
+          </div>
+        </div>
+      </li>
 
-  <h2>How the internet works, in one minute</h2>
-  <p>The internet is millions of computers connected together, passing messages along like a
-    postal system:</p>
-  <ul>
-    <li>Every connected device has an <strong>address</strong>, a bit like a house number.</li>
-    <li>When you open a web page, your request is split into small <strong>packets</strong>, like
-      a long letter sent as many postcards.</li>
-    <li>Each packet hops from computer to computer toward its destination, and may take a
-      different route. At the other end they're put back in order.</li>
-    <li>A website's name, like <strong>sodacan.io</strong>, is looked up in a kind of internet
-      phone book to find its address.</li>
-  </ul>
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 4: Everything is ones and zeros" hidden>
+        <div class="deck-slide">
+          <header><h2>Everything Is Ones and Zeros</h2></header>
+          <div class="deck-body">
+            <ul>
+              <li>Inside, a computer only understands two things: <strong>on</strong> and <strong>off</strong></li>
+              <li>We write them as <strong>1</strong> and <strong>0</strong></li>
+              <li>Each one is called a <strong>bit</strong> (short for "binary digit")</li>
+              <li>By grouping bits together, a computer can represent <strong>anything</strong> —
+                numbers, letters, pictures, music</li>
+            </ul>
+            <p class="deck-bits" aria-label="Example bits: 1 0 1 1 0 0 1 0">1 0 1 1 0 0 1 0</p>
+          </div>
+        </div>
+      </li>
 
-  <h2>Want to explore more?</h2>
-  <p>When you're ready to try writing instructions yourself, see
-    <a href="../getting-started/">Getting Started With Programming</a> for friendly first steps
-    and free places to learn.</p>
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 5: Counting in binary" hidden>
+        <div class="deck-slide">
+          <header><h2>Counting in Binary</h2></header>
+          <div class="deck-body">
+            <div class="deck-cols c2">
+              <div>
+                <p>Binary works like a car's odometer that only has the digits <strong>0</strong> and <strong>1</strong>.</p>
+                <p>When a column "rolls over", it goes back to 0 and the next column goes up by one — just like 9 → 10 in everyday numbers.</p>
+              </div>
+              <table class="deck-table">
+                <thead><tr><th>Number</th><th>Binary</th></tr></thead>
+                <tbody>
+                  <tr><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td></tr>
+                  <tr><td>2</td><td>10</td></tr><tr><td>3</td><td>11</td></tr>
+                  <tr><td>4</td><td>100</td></tr><tr><td>5</td><td>101</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 6: Letters and bytes" hidden>
+        <div class="deck-slide">
+          <header><h2>Letters and Bytes</h2></header>
+          <div class="deck-body">
+            <div class="deck-cols c2">
+              <div class="deck-box">
+                <h3>Letters are numbers too</h3>
+                <p>In the standard code most computers use, capital <strong>A</strong> is <strong>65</strong>, which in bits is:</p>
+                <p class="deck-bits">01000001</p>
+              </div>
+              <div class="deck-box">
+                <h3>A byte = 8 bits</h3>
+                <p>A phone with <strong>128 gigabytes</strong> of storage has room for about
+                  <strong>128 billion</strong> of these 8-bit groups.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 7: Algorithms" hidden>
+        <div class="deck-slide">
+          <header><h2>Algorithms: Recipes for Computers</h2></header>
+          <div class="deck-body">
+            <p class="big">An <strong>algorithm</strong> is a set of step-by-step instructions for solving a problem.</p>
+            <p>You already use algorithms all the time:</p>
+            <div class="deck-cols c3">
+              <div class="deck-box"><div class="icon" aria-hidden="true">🍰</div><h3>A recipe</h3></div>
+              <div class="deck-box"><div class="icon" aria-hidden="true">🧶</div><h3>A knitting pattern</h3></div>
+              <div class="deck-box"><div class="icon" aria-hidden="true">🗺️</div><h3>Driving directions</h3></div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 8: Finding a name in the phone book" hidden>
+        <div class="deck-slide">
+          <header><h2>Finding "Smith" in the Phone Book</h2></header>
+          <div class="deck-body">
+            <div class="deck-cols c2">
+              <div class="deck-box">
+                <h3>🐢 The slow way</h3>
+                <p>Start at page 1 and turn every page until you find it.</p>
+                <p><strong>Up to 1,000 page turns</strong></p>
+              </div>
+              <div class="deck-box good">
+                <h3>🐇 The fast way</h3>
+                <p>Open a 1,000-page book to the middle. Keep the half "Smith" is in and throw away the other. Repeat.</p>
+                <p><strong>About 10 steps</strong></p>
+              </div>
+            </div>
+            <p>The fast way is called <strong>binary search</strong>. Choosing a smart algorithm often
+              matters more than having a fast computer.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 9: The building blocks of every program" hidden>
+        <div class="deck-slide">
+          <header><h2>Building Blocks of Every Program</h2></header>
+          <div class="deck-body">
+            <div class="deck-cols c2">
+              <div class="deck-box"><h3>➡️ Sequence</h3><p>Do things in order.<br><em>Crack the eggs, then whisk them.</em></p></div>
+              <div class="deck-box"><h3>🔀 Decisions</h3><p>Do something only if it's true.<br><em>If it's raining, take an umbrella.</em></p></div>
+              <div class="deck-box"><h3>🔁 Loops</h3><p>Repeat something.<br><em>Stir until the sauce thickens.</em></p></div>
+              <div class="deck-box"><h3>🏷️ Variables</h3><p>Remember a value for later.<br><em>Score = 0, add 1 for each point.</em></p></div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 10: How the internet works" hidden>
+        <div class="deck-slide">
+          <header><h2>How the Internet Works</h2></header>
+          <div class="deck-body">
+            <p>Millions of computers connected together, passing messages like a postal system:</p>
+            <ul class="plain">
+              <li>📫 Every connected device has an <strong>address</strong>, like a house number</li>
+              <li>✉️ Your request is split into small <strong>packets</strong> — a long letter sent as many postcards</li>
+              <li>🔀 Each packet hops from computer to computer and may take a different route; they're put back in order at the end</li>
+              <li>📖 A name like <strong>sodacan.io</strong> is looked up in a kind of internet phone book to find its address</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li class="slide" aria-roledescription="slide" aria-label="Slide 11: Want to explore more?" hidden>
+        <div class="deck-slide">
+          <header><h2>Want to Explore More?</h2></header>
+          <div class="deck-body">
+            <p class="big">You've already used these ideas today. Programming is just writing them down
+              precisely enough for a computer to follow.</p>
+            <div class="deck-cols c3">
+              <div class="deck-box"><h3>🚀 <a href="../getting-started/">Getting Started</a></h3><p>First steps and free places to learn</p></div>
+              <div class="deck-box"><h3>⌨️ <a href="../try-it/">Try It Yourself</a></h3><p>Write and run real code in your browser</p></div>
+              <div class="deck-box"><h3>🔌 <a href="../logic-gates/">Logic Gates</a></h3><p>The tiny switches inside every computer</p></div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="slide-controls">
+      <button class="prev" type="button">◀ Previous</button>
+      <span class="counter" aria-live="polite">Slide 1 of 11</span>
+      <button class="next" type="button">Next ▶</button>
+    </div>
+    <div class="slide-extra">
+      <button class="fullscreen" type="button">⛶ Full screen</button>
+    </div>
+  </section>
 </div>
+<script src="../../slideshow.js"></script>
 </body>
 </html>
