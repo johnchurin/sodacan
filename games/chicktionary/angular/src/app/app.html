@@ -1,9 +1,13 @@
+@if (menuUrl) {
+  <nav class="navbar" aria-label="Site">
+    <a [href]="menuUrl">Games for Seniors</a>
+  </nav>
+}
 <main>
   @if (menuUrl) {
     <a class="back" [href]="menuUrl">← Menu</a>
   }
   <h1>Chicktionary</h1>
-  <p class="venue">Clearwater Beaverton</p>
   <p class="sub">
     Enter a valid seed word, then guess every word that can be built from its letters (each letter
     used at most as many times as it appears). Only words of 3 or more letters count. Each blank
