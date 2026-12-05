@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="stylesheet" href="../../style.css">
+<title>A Little Computer Science</title>
+</head>
+<body>
+<nav class="navbar" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
+    <li><a href="../">Programming for Seniors</a></li>
+    <li aria-current="page">A Little Computer Science</li>
+  </ol>
+</nav>
+<div class="page">
+  <h1>🧠 A Little Computer Science</h1>
+  <p class="lead">Computer science is the study of how computers solve problems. You don't need
+    a computer to understand its big ideas — most of them are things you already do every day.</p>
+
+  <h2>Input, processing, output</h2>
+  <p>Every computer, from a phone to a supercomputer, does the same three things:</p>
+  <ul>
+    <li><strong>Input:</strong> it takes in information — a key you press, a photo, your voice.</li>
+    <li><strong>Processing:</strong> it follows instructions to work something out.</li>
+    <li><strong>Output:</strong> it shows or does the result — words on the screen, a sound, a printed page.</li>
+  </ul>
+  <p>A calculator is a simple example: you type <em>2 + 3</em> (input), it adds (processing), and
+    shows <em>5</em> (output).</p>
+
+  <h2>Everything is ones and zeros</h2>
+  <p>Inside, a computer only understands two things: <strong>on</strong> and <strong>off</strong>,
+    written as <strong>1</strong> and <strong>0</strong>. Each one is called a <strong>bit</strong>.
+    By grouping bits together, a computer can represent anything.</p>
+  <p>Numbers work like an odometer that only has the digits 0 and 1. Counting goes:</p>
+  <ul>
+    <li>0 → <strong>0</strong>,&nbsp; 1 → <strong>1</strong>,&nbsp; 2 → <strong>10</strong>,&nbsp;
+      3 → <strong>11</strong>,&nbsp; 4 → <strong>100</strong>,&nbsp; 5 → <strong>101</strong></li>
+  </ul>
+  <p>Letters get a number too: in the standard code most computers use, capital <strong>A</strong>
+    is 65, which is <strong>01000001</strong> in bits. A group of 8 bits is called a
+    <strong>byte</strong> — so when a phone has "128 gigabytes" of storage, that's room for about
+    128 billion of these little groups.</p>
+
+  <h2>Algorithms: recipes for computers</h2>
+  <p>An <strong>algorithm</strong> is a set of step-by-step instructions for solving a problem.
+    A recipe, knitting pattern or set of driving directions is an algorithm.</p>
+  <p>Some algorithms are much faster than others. Imagine finding "Smith" in a 1,000-page phone book:</p>
+  <ul>
+    <li><strong>The slow way:</strong> start at page 1 and turn every page until you find it.
+      That could take 1,000 page turns.</li>
+    <li><strong>The fast way:</strong> open to the middle. If "Smith" comes later in the alphabet,
+      throw away the first half; otherwise throw away the second half. Repeat with what's left.
+      Each step cuts the book in half, so you'll find the page in about <strong>10 steps</strong>.</li>
+  </ul>
+  <p>That fast method is called <strong>binary search</strong>, and computers use it constantly.
+    Choosing a smart algorithm often matters more than having a fast computer.</p>
+
+  <h2>The building blocks of every program</h2>
+  <p>Almost every program, however complicated, is built from just a few simple ideas:</p>
+  <ul>
+    <li><strong>Sequence</strong> — do things in order. <em>Crack the eggs, then whisk them.</em></li>
+    <li><strong>Decisions</strong> — do something only if a condition is true.
+      <em>If it's raining, take an umbrella.</em></li>
+    <li><strong>Loops</strong> — repeat something. <em>Stir until the sauce thickens.</em></li>
+    <li><strong>Variables</strong> — remember a value for later, like writing a number on a
+      sticky note. <em>Score = 0, then add 1 each time you get a point.</em></li>
+  </ul>
+  <p class="tip">You've already used all four today. Programming is just writing them down
+    precisely enough for a computer to follow.</p>
+
+  <h2>How the internet works, in one minute</h2>
+  <p>The internet is millions of computers connected together, passing messages along like a
+    postal system:</p>
+  <ul>
+    <li>Every connected device has an <strong>address</strong>, a bit like a house number.</li>
+    <li>When you open a web page, your request is split into small <strong>packets</strong>, like
+      a long letter sent as many postcards.</li>
+    <li>Each packet hops from computer to computer toward its destination, and may take a
+      different route. At the other end they're put back in order.</li>
+    <li>A website's name, like <strong>sodacan.io</strong>, is looked up in a kind of internet
+      phone book to find its address.</li>
+  </ul>
+
+  <h2>Want to explore more?</h2>
+  <p>When you're ready to try writing instructions yourself, see
+    <a href="../getting-started/">Getting Started With Programming</a> for friendly first steps
+    and free places to learn.</p>
+</div>
+</body>
+</html>
