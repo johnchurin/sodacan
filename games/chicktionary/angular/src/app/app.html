@@ -1,6 +1,10 @@
 @if (menuUrl) {
-  <nav class="navbar" aria-label="Site">
-    <a [href]="menuUrl">Games for Seniors</a>
+  <nav class="navbar" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="https://sodacan.io">Sodacan</a></li>
+      <li><a [href]="menuUrl">Games for Seniors</a></li>
+      <li aria-current="page">Chicktionary</li>
+    </ol>
   </nav>
 }
 <main>
