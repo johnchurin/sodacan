@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Snake</title>
 <style>
-  :root { --bg: #0f1020; --panel: #1a1c33; --text: #e8e9f5; --muted: #9a9cc0; --accent: #7c5cff; }
+  :root { --bg: #cfe8fb; --panel: #ffffff; --text: #12324a; --muted: #4a6a82; --accent: #2b8be0; --border: #a9d3f5; }
   * { box-sizing: border-box; }
   body {
     margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    background: radial-gradient(circle at top, #1d1f3d, var(--bg) 60%); color: var(--text);
+    background: radial-gradient(circle at top, #e6f4ff, var(--bg) 60%); color: var(--text);
     touch-action: none; user-select: none;
   }
   .bar {
@@ -22,10 +22,11 @@
   .scores { display: flex; gap: 1.25rem; font-variant-numeric: tabular-nums; }
   .scores span { color: var(--muted); }
   .wrap { position: relative; width: min(480px, 94vw); aspect-ratio: 1; }
-  canvas { width: 100%; height: 100%; display: block; border-radius: 12px; background: var(--panel); }
+  canvas { width: 100%; height: 100%; display: block; border-radius: 12px; background: var(--panel);
+    border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(18,50,74,.08); }
   .overlay {
     position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center;
-    align-items: center; gap: .5rem; background: rgba(15,16,32,.75); border-radius: 12px; text-align: center;
+    align-items: center; gap: .5rem; background: rgba(255,255,255,.85); border-radius: 12px; text-align: center;
   }
   .overlay.hidden { display: none; }
   .overlay h1 { margin: 0; font-size: 2.25rem; }
@@ -106,12 +107,12 @@
 
   function draw() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-    ctx.fillStyle = "rgba(255,255,255,.03)";
+    ctx.fillStyle = "rgba(43,139,224,.06)";
     for (let x = 0; x < N; x++) for (let y = 0; y < N; y++)
       if ((x + y) % 2) ctx.fillRect(x * C, y * C, C, C);
 
     if (food) {
-      ctx.fillStyle = "#ff5c7a";
+      ctx.fillStyle = "#e8344f";
       ctx.beginPath();
       ctx.arc(food.x * C + C / 2, food.y * C + C / 2, C * 0.38, 0, Math.PI * 2);
       ctx.fill();
@@ -119,13 +120,13 @@
 
     snake.forEach((s, i) => {
       const t = i / Math.max(1, snake.length - 1);
-      ctx.fillStyle = i === 0 ? "#a6ff8f" : `hsl(${110 - t * 30}, 70%, ${55 - t * 20}%)`;
+      ctx.fillStyle = i === 0 ? "#2f9e44" : `hsl(${125 - t * 25}, 55%, ${42 + t * 14}%)`;
       roundRect(s.x * C + 1, s.y * C + 1, C - 2, C - 2, C * 0.3);
     });
 
     // eyes
     const h = snake[0], cx = h.x * C + C / 2, cy = h.y * C + C / 2;
-    ctx.fillStyle = "#0f1020";
+    ctx.fillStyle = "#ffffff";
     for (const side of [-1, 1]) {
       const ex = cx + dir.x * C * 0.18 + dir.y * side * C * 0.2;
       const ey = cy + dir.y * C * 0.18 - dir.x * side * C * 0.2;

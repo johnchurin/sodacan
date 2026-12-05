@@ -2,7 +2,9 @@
 
 A collection of browser games with an HTML launcher menu.
 
-Open `index.html` in a browser (works straight from the filesystem, no server needed).
+Serve the folder over HTTP and open it in a browser, e.g. `npx serve` or
+`python3 -m http.server`, then visit http://localhost:8000 (or whichever port it prints).
+Opening `index.html` directly from disk works for Snake, but not for Chicktionary.
 
 ## Adding a game
 
@@ -11,3 +13,17 @@ Open `index.html` in a browser (works straight from the filesystem, no server ne
    ```js
    { id: "<id>", title: "My Game", description: "Short summary", emoji: "🎲" },
    ```
+
+## Chicktionary
+
+The source is an Angular app in `games/chicktionary/angular`. The menu launches
+the built copy in `games/chicktionary/app/`, which is committed so it works
+without a build step. After changing the source, rebuild it:
+
+```bash
+cd games/chicktionary/angular
+npm install
+npm run build:menu      # rebuilds into ../app with relative paths
+npx ng serve            # dev server at http://localhost:4200
+npx ng build && firebase deploy   # publish to chicktionary.sodacan.io (needs firebase-tools installed globally)
+```

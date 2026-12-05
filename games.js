@@ -8,6 +8,6 @@
 //                (for games hosted elsewhere)
 window.GAMES = [
   { id: "snake", title: "Snake", description: "Eat, grow, don't bite yourself.", emoji: "🐍" },
-  { id: "chicktionary", title: "Chicktionary", description: "Find every word hidden in a seed word's letters.", emoji: "🐣", url: "https://chicktionary.sodacan.io" },
+  { id: "chicktionary", title: "Chicktionary", description: "Find every word hidden in a seed word's letters.", emoji: "🐣", url: "games/chicktionary/app/index.html" },
   { id: "holyballs", title: "Holyballs", description: "Push the balls off the table.", emoji: "🎱", url: "https://holyballs.games" },
 ];

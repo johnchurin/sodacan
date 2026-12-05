@@ -1,0 +1,95 @@
+<main>
+  <h1>Chicktionary</h1>
+  <p class="venue">Clearwater Beaverton</p>
+  <p class="sub">
+    Enter a valid seed word, then guess every word that can be built from its letters (each letter
+    used at most as many times as it appears). Only words of 3 or more letters count. Each blank
+    tile is a hidden word, one dash per letter; the seed word itself is shown for you. Hover over
+    (or tab to) a guessed word to see a brief definition.
+  </p>
+
+  <form novalidate (submit)="submit($event, seedInput.value)">
+    <label for="seed">Seed word</label>
+    <input
+      #seedInput
+      id="seed"
+      name="seed"
+      autocomplete="off"
+      autocapitalize="characters"
+      spellcheck="false"
+      maxlength="15"
+      aria-describedby="status"
+      required
+      [attr.aria-invalid]="error() && ready() ? 'true' : null"
+    />
+    <button type="submit" [disabled]="!ready()">Find words</button>
+  </form>
+
+  <p id="status" role="status" aria-live="polite" [class.err]="error()">{{ status() }}</p>
+
+  <div aria-live="polite">
+    @if (results().length) {
+      <form class="match" novalidate (submit)="checkWord($event, matchInput)">
+        <label for="match">Guess a word</label>
+        <input
+          #matchInput
+          id="match"
+          name="match"
+          autocomplete="off"
+          autocapitalize="characters"
+          spellcheck="false"
+          maxlength="15"
+          aria-describedby="matchStatus"
+          [attr.aria-invalid]="matchError() ? 'true' : null"
+          [disabled]="revealed()"
+        />
+        <button type="submit" [disabled]="revealed()">Check</button>
+        <button
+          type="button"
+          class="secondary"
+          [disabled]="revealed() || found().size === toGuess()"
+          (click)="revealAll()"
+        >
+          Reveal all
+        </button>
+      </form>
+      <p id="matchStatus" role="status" aria-live="polite" [class.err]="matchError()">
+        {{ matchStatus() }}
+      </p>
+      <section class="group" aria-labelledby="gall">
+        <h2 id="gall">
+          Words A–Z
+          <span>{{ countLabel() }}</span>
+        </h2>
+        <ul class="words">
+          @for (r of results(); track r.word; let i = $index) {
+            @if (r.seed || revealed() || found().has(r.word)) {
+              <li
+                tabindex="0"
+                [attr.data-word]="r.word"
+                [class.seed]="r.seed"
+                [class.found]="found().has(r.word)"
+                [class.last]="lastFound() === r.word"
+                [attr.aria-describedby]="'d' + i"
+              >
+                {{ r.word }}
+                @if (found().has(r.word)) {
+                  <span class="sr"> (found)</span>
+                }
+                <span class="tip" role="tooltip" [id]="'d' + i">{{ r.tip }}</span>
+              </li>
+            } @else {
+              <li class="hidden" [attr.data-length]="r.word.length">
+                <span aria-hidden="true">{{ blank(r.word) }}</span><span class="sr"
+                  >hidden {{ r.word.length }}-letter word</span
+                >
+              </li>
+            }
+          }
+        </ul>
+      </section>
+    }
+  </div>
+
+  <footer>Word source: NASPA School Word List 2023 edition (NSWL2023). {{ wordCount() }}</footer>
+</main>
