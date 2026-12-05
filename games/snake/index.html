@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snake</title>
+<style>
+  :root { --bg: #0f1020; --panel: #1a1c33; --text: #e8e9f5; --muted: #9a9cc0; --accent: #7c5cff; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #1d1f3d, var(--bg) 60%); color: var(--text);
+    touch-action: none; user-select: none;
+  }
+  .bar {
+    width: min(480px, 94vw); display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 0 .75rem;
+  }
+  .bar a { color: var(--muted); text-decoration: none; }
+  .bar a:hover { color: var(--text); }
+  .scores { display: flex; gap: 1.25rem; font-variant-numeric: tabular-nums; }
+  .scores span { color: var(--muted); }
+  .wrap { position: relative; width: min(480px, 94vw); aspect-ratio: 1; }
+  canvas { width: 100%; height: 100%; display: block; border-radius: 12px; background: var(--panel); }
+  .overlay {
+    position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center;
+    align-items: center; gap: .5rem; background: rgba(15,16,32,.75); border-radius: 12px; text-align: center;
+  }
+  .overlay.hidden { display: none; }
+  .overlay h1 { margin: 0; font-size: 2.25rem; }
+  .overlay p { margin: 0; color: var(--muted); }
+  .help { color: var(--muted); font-size: .85rem; margin-top: 1rem; text-align: center; padding: 0 1rem; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="../../index.html">← Menu</a>
+  <div class="scores"><div><span>Score</span> <b id="score">0</b></div><div><span>Best</span> <b id="best">0</b></div></div>
+</div>
+<div class="wrap">
+  <canvas id="board" width="480" height="480"></canvas>
+  <div class="overlay" id="overlay">
+    <h1 id="title">🐍 Snake</h1>
+    <p id="msg">Press Space or tap to start</p>
+  </div>
+</div>
+<p class="help">Arrow keys / WASD to move · Space or P to pause · Swipe on touch screens</p>
+
+<script>
+  const N = 20;                      // grid cells per side
+  const canvas = document.getElementById("board");
+  const ctx = canvas.getContext("2d");
+  const C = canvas.width / N;        // cell size in px
+  const $ = id => document.getElementById(id);
+  const BEST_KEY = "snake.best";
+
+  let snake, dir, queue, food, score, best = +localStorage.getItem(BEST_KEY) || 0;
+  let state = "ready";               // ready | playing | paused | over
+  let timer = null;
+  $("best").textContent = best;
+
+  function reset() {
+    snake = [{x: 9, y: 10}, {x: 8, y: 10}, {x: 7, y: 10}];
+    dir = {x: 1, y: 0};
+    queue = [];
+    score = 0;
+    $("score").textContent = 0;
+    placeFood();
+  }
+
+  function placeFood() {
+    const free = [];
+    for (let x = 0; x < N; x++) for (let y = 0; y < N; y++)
+      if (!snake.some(s => s.x === x && s.y === y)) free.push({x, y});
+    food = free.length ? free[Math.floor(Math.random() * free.length)] : null;
+  }
+
+  const speed = () => Math.max(60, 140 - score * 3);   // ms per tick, speeds up as you eat
+
+  function schedule() { timer = setTimeout(tick, speed()); }
+
+  function tick() {
+    if (state !== "playing") return;
+    if (queue.length) dir = queue.shift();
+    const head = {x: snake[0].x + dir.x, y: snake[0].y + dir.y};
+    const eating = food && head.x === food.x && head.y === food.y;
+    // tail moves away this tick unless eating, so it's not a collision
+    const body = eating ? snake : snake.slice(0, -1);
+    if (head.x < 0 || head.y < 0 || head.x >= N || head.y >= N ||
+        body.some(s => s.x === head.x && s.y === head.y)) {
+      return gameOver();
+    }
+    snake.unshift(head);
+    if (eating) {
+      score++;
+      $("score").textContent = score;
+      placeFood();
+      if (!food) { draw(); return gameOver(true); }
+    } else {
+      snake.pop();
+    }
+    draw();
+    schedule();
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "rgba(255,255,255,.03)";
+    for (let x = 0; x < N; x++) for (let y = 0; y < N; y++)
+      if ((x + y) % 2) ctx.fillRect(x * C, y * C, C, C);
+
+    if (food) {
+      ctx.fillStyle = "#ff5c7a";
+      ctx.beginPath();
+      ctx.arc(food.x * C + C / 2, food.y * C + C / 2, C * 0.38, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    snake.forEach((s, i) => {
+      const t = i / Math.max(1, snake.length - 1);
+      ctx.fillStyle = i === 0 ? "#a6ff8f" : `hsl(${110 - t * 30}, 70%, ${55 - t * 20}%)`;
+      roundRect(s.x * C + 1, s.y * C + 1, C - 2, C - 2, C * 0.3);
+    });
+
+    // eyes
+    const h = snake[0], cx = h.x * C + C / 2, cy = h.y * C + C / 2;
+    ctx.fillStyle = "#0f1020";
+    for (const side of [-1, 1]) {
+      const ex = cx + dir.x * C * 0.18 + dir.y * side * C * 0.2;
+      const ey = cy + dir.y * C * 0.18 - dir.x * side * C * 0.2;
+      ctx.beginPath(); ctx.arc(ex, ey, C * 0.09, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.roundRect ? ctx.roundRect(x, y, w, h, r) : ctx.rect(x, y, w, h);
+    ctx.fill();
+  }
+
+  function overlay(title, msg) {
+    $("title").textContent = title;
+    $("msg").textContent = msg;
+    $("overlay").classList.toggle("hidden", !title);
+  }
+
+  function start() {
+    if (state === "ready" || state === "over") reset();
+    state = "playing";
+    overlay("");
+    draw();
+    clearTimeout(timer);
+    schedule();
+  }
+
+  function pause() {
+    if (state !== "playing") return;
+    state = "paused";
+    clearTimeout(timer);
+    overlay("Paused", "Press Space or tap to resume");
+  }
+
+  function gameOver(won = false) {
+    state = "over";
+    clearTimeout(timer);
+    const newBest = score > best;
+    if (newBest) { best = score; localStorage.setItem(BEST_KEY, best); $("best").textContent = best; }
+    overlay(won ? "🏆 You win!" : "Game over",
+      `Score ${score}${newBest ? " · New best!" : ""} — Space or tap to play again`);
+  }
+
+  function turn(x, y) {
+    if (state !== "playing") return;
+    const last = queue.length ? queue[queue.length - 1] : dir;
+    if ((x === last.x && y === last.y) || (x === -last.x && y === -last.y)) return;
+    if (queue.length < 3) queue.push({x, y});
+  }
+
+  const KEYS = {
+    ArrowUp: [0, -1], w: [0, -1], W: [0, -1],
+    ArrowDown: [0, 1], s: [0, 1], S: [0, 1],
+    ArrowLeft: [-1, 0], a: [-1, 0], A: [-1, 0],
+    ArrowRight: [1, 0], d: [1, 0], D: [1, 0],
+  };
+
+  document.addEventListener("keydown", e => {
+    if (KEYS[e.key]) {
+      e.preventDefault();
+      if (state === "ready") start();
+      turn(...KEYS[e.key]);
+    } else if (e.key === " " || e.key === "p" || e.key === "P") {
+      e.preventDefault();
+      state === "playing" ? pause() : start();
+    } else if (e.key === "Escape") {
+      pause();
+    }
+  });
+
+  // touch: swipe to turn, tap to start/pause
+  let touch = null;
+  const wrap = document.querySelector(".wrap");
+  wrap.addEventListener("touchstart", e => { touch = e.touches[0]; }, {passive: true});
+  wrap.addEventListener("touchend", e => {
+    if (!touch) return;
+    const t = e.changedTouches[0], dx = t.clientX - touch.clientX, dy = t.clientY - touch.clientY;
+    touch = null;
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 20) {
+      state === "playing" ? pause() : start();
+    } else {
+      if (state !== "playing") start();
+      Math.abs(dx) > Math.abs(dy) ? turn(Math.sign(dx), 0) : turn(0, Math.sign(dy));
+    }
+  });
+  wrap.addEventListener("click", () => { if (!("ontouchstart" in window)) state === "playing" ? pause() : start(); });
+
+  document.addEventListener("visibilitychange", () => { if (document.hidden) pause(); });
+
+  reset();
+  draw();
+</script>
+</body>
+</html>

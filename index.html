@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Senior Games</title>
+<style>
+  :root {
+    --bg: #cfe8fb; --panel: #ffffff; --panel-hi: #eef7ff;
+    --text: #12324a; --muted: #4a6a82; --accent: #2b8be0; --border: #a9d3f5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #e6f4ff, var(--bg) 60%);
+    color: var(--text);
+  }
+  header { text-align: center; padding: 3rem 1rem 1.5rem; }
+  h1 { margin: 0; font-size: 2.75rem; letter-spacing: .05em; }
+  header p { margin: .5rem 0 1.5rem; color: var(--muted); }
+  #search {
+    width: min(420px, 90vw); padding: .7rem 1rem; font-size: 1rem;
+    border: 1px solid var(--border); border-radius: 999px;
+    background: var(--panel); color: var(--text); outline: none;
+  }
+  #search:focus { border-color: var(--accent); }
+  main {
+    max-width: 1100px; margin: 0 auto; padding: 1rem 1.5rem 3rem;
+    display: grid; gap: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+  .card {
+    display: flex; flex-direction: column; gap: .5rem;
+    padding: 1.5rem; border-radius: 16px; text-decoration: none; color: inherit;
+    background: var(--panel); border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(18,50,74,.08);
+    transition: transform .15s, background .15s, border-color .15s;
+  }
+  .card:hover, .card:focus-visible {
+    transform: translateY(-4px); background: var(--panel-hi);
+    border-color: var(--accent); outline: none;
+  }
+  .emoji { font-size: 2.5rem; line-height: 1; }
+  .card h2 { margin: .25rem 0 0; font-size: 1.25rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .empty {
+    grid-column: 1 / -1; text-align: center; color: var(--muted);
+    padding: 3rem 1rem; border: 2px dashed var(--border); border-radius: 16px;
+  }
+  .empty code { color: var(--text); }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎮 Senior Games</h1>
+  <p>Pick a game to play</p>
+  <input id="search" type="search" placeholder="Search games…" autocomplete="off">
+</header>
+<main id="grid"></main>
+
+<script src="games.js"></script>
+<script>
+  const grid = document.getElementById("grid");
+  const search = document.getElementById("search");
+  const games = window.GAMES || [];
+
+  function render(filter = "") {
+    const q = filter.trim().toLowerCase();
+    const list = games.filter(g =>
+      (g.title + " " + (g.description || "")).toLowerCase().includes(q));
+    grid.replaceChildren();
+
+    if (!list.length) {
+      const div = document.createElement("div");
+      div.className = "empty";
+      div.innerHTML = games.length
+        ? "No games match your search."
+        : "No games yet. Add one in <code>games/&lt;id&gt;/index.html</code> and register it in <code>games.js</code>.";
+      grid.append(div);
+      return;
+    }
+
+    for (const g of list) {
+      const a = document.createElement("a");
+      a.className = "card";
+      a.href = g.url || `games/${encodeURIComponent(g.id)}/index.html`;
+      const emoji = document.createElement("div");
+      emoji.className = "emoji";
+      emoji.textContent = g.emoji || "🕹️";
+      const h2 = document.createElement("h2");
+      h2.textContent = g.title;
+      const p = document.createElement("p");
+      p.textContent = g.description || "";
+      a.append(emoji, h2, p);
+      grid.append(a);
+    }
+  }
+
+  search.addEventListener("input", () => render(search.value));
+  render();
+</script>
+</body>
+</html>
