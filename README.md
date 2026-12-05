@@ -1,4 +1,4 @@
-# Senior Games
+# Games for Seniors
 
 A collection of browser games with an HTML launcher menu.
 

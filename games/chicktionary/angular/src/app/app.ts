@@ -28,7 +28,7 @@ export class App {
   private readonly injector = inject(Injector);
   private idx: WordIndex | null = null;
 
-  /** Link back to the Senior Games menu, shown only when launched from it (not on the standalone site). */
+  /** Link back to the Games for Seniors menu, shown only when launched from it. */
   protected readonly menuUrl = /\/games\/chicktionary\/app\/(index\.html)?$/.test(location.pathname)
     ? '../../../index.html'
     : null;
