@@ -18,13 +18,7 @@
   }
   header { text-align: center; padding: 3rem 1rem 1.5rem; }
   h1 { margin: 0; font-size: 2.75rem; letter-spacing: .05em; }
-  header p { margin: .5rem 0 1.5rem; color: var(--muted); }
-  #search {
-    width: min(420px, 90vw); padding: .7rem 1rem; font-size: 1rem;
-    border: 1px solid var(--border); border-radius: 999px;
-    background: var(--panel); color: var(--text); outline: none;
-  }
-  #search:focus { border-color: var(--accent); }
+  header p { margin: .5rem 0 0; color: var(--muted); }
   main {
     max-width: 1100px; margin: 0 auto; padding: 1rem 1.5rem 3rem;
     display: grid; gap: 1.25rem;
@@ -55,28 +49,22 @@
 <header>
   <h1>🎮 Senior Games</h1>
   <p>Pick a game to play</p>
-  <input id="search" type="search" placeholder="Search games…" autocomplete="off">
 </header>
 <main id="grid"></main>
 
 <script src="games.js"></script>
 <script>
   const grid = document.getElementById("grid");
-  const search = document.getElementById("search");
   const games = window.GAMES || [];
 
-  function render(filter = "") {
-    const q = filter.trim().toLowerCase();
-    const list = games.filter(g =>
-      (g.title + " " + (g.description || "")).toLowerCase().includes(q));
+  function render() {
+    const list = games;
     grid.replaceChildren();
 
     if (!list.length) {
       const div = document.createElement("div");
       div.className = "empty";
-      div.innerHTML = games.length
-        ? "No games match your search."
-        : "No games yet. Add one in <code>games/&lt;id&gt;/index.html</code> and register it in <code>games.js</code>.";
+      div.innerHTML = "No games yet. Add one in <code>games/&lt;id&gt;/index.html</code> and register it in <code>games.js</code>.";
       grid.append(div);
       return;
     }
@@ -97,7 +85,6 @@
     }
   }
 
-  search.addEventListener("input", () => render(search.value));
   render();
 </script>
 </body>
