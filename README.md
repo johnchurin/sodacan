@@ -25,5 +25,16 @@ cd games/chicktionary/angular
 npm install
 npm run build:menu      # rebuilds into ../app with relative paths
 npx ng serve            # dev server at http://localhost:4200
-npx ng build && firebase deploy   # publish to chicktionary.sodacan.io (needs firebase-tools installed globally)
 ```
+
+## Deploying
+
+The whole site is hosted on Firebase (project `games-9f40a`), served at
+https://chicktionary.sodacan.io and https://games-9f40a.web.app.
+
+```bash
+firebase deploy --only hosting   # run from this folder; rebuild Chicktionary first if it changed
+```
+
+Don't run `firebase deploy` from `games/chicktionary/angular` — its old config
+targets the same site and would replace the menu with Chicktionary alone.
