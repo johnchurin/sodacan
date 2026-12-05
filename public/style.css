@@ -67,3 +67,32 @@ main {
 .resources a { font-size: 1.2rem; }
 .resources p { margin: .25rem 0 0; font-size: 1.05rem; }
 .tip { background: var(--panel-hi); border-left: 4px solid var(--accent); padding: .9rem 1.1rem; border-radius: 0 8px 8px 0; }
+
+/* Try It Yourself lessons */
+.lesson {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(18,50,74,.08); padding: 1.25rem 1.5rem; margin: 1.5rem 0;
+}
+.lesson h2 { margin-top: 0; }
+.lesson code { background: var(--panel-hi); padding: .1rem .35rem; border-radius: 4px; color: var(--text); }
+.lesson textarea {
+  width: 100%; min-height: 6rem; resize: vertical; padding: .75rem .9rem;
+  font: 1.1rem/1.5 ui-monospace, Menlo, Consolas, monospace; color: var(--text);
+  background: #f7fbff; border: 2px solid var(--border); border-radius: 10px;
+}
+.lesson textarea:focus { outline: none; border-color: var(--accent); }
+.lesson .buttons { display: flex; gap: .6rem; flex-wrap: wrap; margin: .75rem 0; }
+.lesson button {
+  font-size: 1.1rem; font-weight: 700; padding: .6rem 1.4rem; border-radius: 10px;
+  border: 2px solid #1d5f9e; cursor: pointer;
+}
+.lesson button.run { background: #1d5f9e; color: #fff; }
+.lesson button.reset { background: transparent; color: #1d5f9e; }
+.lesson button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.lesson .output {
+  min-height: 3rem; margin: 0; padding: .75rem .9rem; white-space: pre-wrap;
+  font: 1.1rem/1.5 ui-monospace, Menlo, Consolas, monospace;
+  background: #12324a; color: #e8f4ff; border-radius: 10px;
+}
+.lesson .output .err { color: #ffb4b4; }
+.lesson .output .hint { color: #9fb8cc; font-style: italic; }

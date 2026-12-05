@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="stylesheet" href="../../style.css">
+<title>Try It Yourself</title>
+</head>
+<body>
+<nav class="navbar" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
+    <li><a href="../">Programming for Seniors</a></li>
+    <li aria-current="page">Try It Yourself</li>
+  </ol>
+</nav>
+<div class="page">
+  <h1>⌨️ Try It Yourself</h1>
+  <p class="lead">Write your first lines of code right here — nothing to install, nothing to sign up for.</p>
+  <p>Each lesson has a box with a little program in it. Press <strong>Run</strong> to see what it
+    does, then try changing it. You can't break anything: <strong>Start over</strong> puts the
+    original back. (Tip: <strong>Ctrl + Enter</strong> also runs the program.)</p>
+  <p>These lessons use <strong>JavaScript</strong>, the language every web browser understands.</p>
+
+  <section class="lesson">
+    <h2>1. Say hello</h2>
+    <p>The command <code>say</code> shows whatever you put inside the brackets. Words go inside
+      quotation marks. Press Run, then change the message to your own name.</p>
+    <textarea aria-label="Lesson 1 code" spellcheck="false">say("Hello, world!")</textarea>
+  </section>
+
+  <section class="lesson">
+    <h2>2. A very fast calculator</h2>
+    <p>Computers are great at arithmetic. Use <code>+</code> to add, <code>-</code> to subtract,
+      <code>*</code> to multiply and <code>/</code> to divide. Numbers don't need quotation marks.</p>
+    <textarea aria-label="Lesson 2 code" spellcheck="false">say(2 + 3)
+say(12 * 7)
+say(100 / 4)</textarea>
+  </section>
+
+  <section class="lesson">
+    <h2>3. Remembering things</h2>
+    <p>A <strong>variable</strong> is a name for a value, like a labeled jar. <code>let</code>
+      creates one. Change <code>"Ruth"</code> to your name and the age to yours, then run it.</p>
+    <textarea aria-label="Lesson 3 code" spellcheck="false">let name = "Ruth"
+let age = 75
+say("Hello, " + name + "!")
+say("Next year you will be " + (age + 1))</textarea>
+  </section>
+
+  <section class="lesson">
+    <h2>4. Making decisions</h2>
+    <p><code>if</code> lets a program choose what to do. Try changing the temperature to 50 and
+      running it again.</p>
+    <textarea aria-label="Lesson 4 code" spellcheck="false">let temperature = 75
+
+if (temperature > 70) {
+  say("Short sleeves today!")
+} else {
+  say("Better bring a sweater.")
+}</textarea>
+  </section>
+
+  <section class="lesson">
+    <h2>5. Doing things again and again</h2>
+    <p>A <strong>loop</strong> repeats instructions. This one counts from 1 to 5. Can you make it
+      count to 10? Or count by twos?</p>
+    <textarea aria-label="Lesson 5 code" spellcheck="false">for (let n = 1; n <= 5; n = n + 1) {
+  say(n)
+}</textarea>
+  </section>
+
+  <section class="lesson">
+    <h2>6. Put it all together</h2>
+    <p>This program prints a times table using a variable and a loop. Change <code>7</code> to
+      any number you like.</p>
+    <textarea aria-label="Lesson 6 code" spellcheck="false">let number = 7
+
+for (let n = 1; n <= 10; n = n + 1) {
+  say(n + " x " + number + " = " + (n * number))
+}</textarea>
+  </section>
+
+  <h2>What's next?</h2>
+  <p>You've just used variables, decisions and loops — the same building blocks behind every app
+    you use. To keep going, see <a href="../getting-started/">Getting Started With Programming</a>
+    for free places to learn, or read <a href="../computer-science/">A Little Computer Science</a>
+    to learn how these ideas fit together.</p>
+</div>
+
+<script>
+  // Each program runs in its own background worker so a mistake (or a loop
+  // that never ends) can't freeze the page; it's stopped after a few seconds.
+  const WORKER_SRC = `
+    const fmt = v => typeof v === "string" ? v : JSON.stringify(v) ?? String(v);
+    const say = (...args) => postMessage({ type: "out", text: args.map(fmt).join(" ") });
+    console.log = say;
+    onmessage = e => {
+      try { new Function("say", e.data)(say); postMessage({ type: "done" }); }
+      catch (err) { postMessage({ type: "error", text: err.message }); }
+    };`;
+  const workerUrl = URL.createObjectURL(new Blob([WORKER_SRC], { type: "text/javascript" }));
+  const TIME_LIMIT_MS = 3000;
+
+  function line(out, text, cls) {
+    const div = document.createElement("div");
+    if (cls) div.className = cls;
+    div.textContent = text;
+    out.append(div);
+  }
+
+  function run(code, out, button) {
+    out.replaceChildren();
+    button.disabled = true;
+    const worker = new Worker(workerUrl);
+    let printed = 0;
+    const finish = () => { clearTimeout(timer); worker.terminate(); button.disabled = false; };
+    const timer = setTimeout(() => {
+      line(out, "Your program took too long, so it was stopped. Is there a loop that never ends?", "err");
+      finish();
+    }, TIME_LIMIT_MS);
+    worker.onmessage = ({ data }) => {
+      if (data.type === "out") {
+        if (++printed > 500) { line(out, "That's a lot of output! Stopping here.", "err"); return finish(); }
+        line(out, data.text);
+      } else if (data.type === "error") {
+        line(out, "Oops — something isn't quite right:", "err");
+        line(out, data.text, "err");
+        line(out, "Check spelling, quotation marks and brackets, or press Start over.", "hint");
+        finish();
+      } else {
+        if (!printed) line(out, "(The program ran, but didn't say anything. Try adding say(...).)", "hint");
+        finish();
+      }
+    };
+    worker.postMessage(code);
+  }
+
+  document.querySelectorAll(".lesson").forEach(lesson => {
+    const box = lesson.querySelector("textarea");
+    const original = box.value;
+    box.rows = Math.max(3, original.split("\n").length + 1);
+
+    const buttons = document.createElement("div");
+    buttons.className = "buttons";
+    const runBtn = Object.assign(document.createElement("button"), { className: "run", textContent: "▶ Run" });
+    const resetBtn = Object.assign(document.createElement("button"), { className: "reset", textContent: "Start over" });
+    buttons.append(runBtn, resetBtn);
+
+    const out = document.createElement("pre");
+    out.className = "output";
+    out.setAttribute("aria-live", "polite");
+    out.setAttribute("aria-label", "Output");
+    line(out, "Press Run to see what happens.", "hint");
+
+    lesson.append(buttons, out);
+    runBtn.addEventListener("click", () => run(box.value, out, runBtn));
+    resetBtn.addEventListener("click", () => {
+      box.value = original;
+      out.replaceChildren();
+      line(out, "Press Run to see what happens.", "hint");
+      box.focus();
+    });
+    box.addEventListener("keydown", e => {
+      if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); runBtn.click(); }
+    });
+  });
+</script>
+</body>
+</html>
