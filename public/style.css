@@ -146,6 +146,7 @@ main {
 .deck-cols { display: grid; gap: 2cqw; margin-bottom: 1.6cqw; }
 .deck-cols.c2 { grid-template-columns: 1fr 1fr; }
 .deck-cols.c3 { grid-template-columns: repeat(3, 1fr); }
+.deck-cols.c4 { grid-template-columns: repeat(4, 1fr); }
 .deck-box { background: #fff; border: .15cqw solid #c9d6e6; border-radius: 1cqw; padding: 1.6cqw 2cqw; }
 .deck-box h3 { margin: 0 0 .8cqw; font-size: 2.7cqw; color: #1e3a5f; }
 .page .deck-box p { margin: 0; }
@@ -164,3 +165,4 @@ main {
 .page .deck-slide.title p { color: #cfe3f7; font-size: 3cqw; }
 .deck-slide.title .emoji-row { margin-top: auto; padding-bottom: 4cqw; display: flex; justify-content: space-around; font-size: 6cqw; }
 .slideshow:fullscreen .deck-slide { width: min(100%, calc((100vh - 7rem) * 16 / 9)); margin: 0 auto; border: 0; }
+.page .deck-body code { font: .95em ui-monospace, Menlo, Consolas, monospace; background: #eef4fb; padding: .1cqw .6cqw; border-radius: .5cqw; }
