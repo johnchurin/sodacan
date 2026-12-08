@@ -109,12 +109,27 @@
   const $ = id => document.getElementById(id);
   let puzzles = [], defs = {}, puzzle = null, misses = [];
 
+  /** Mouse clicks on this element leave keyboard focus in the guess field. */
+  let lastPointer = "mouse";
+  document.addEventListener("pointerdown", e => { lastPointer = e.pointerType; }, true);
+  function keepFocusOnMouseDown(el) {
+    el.addEventListener("mousedown", e => { if (lastPointer === "mouse") e.preventDefault(); });
+  }
+
+  /** Put the cursor back in the guess box (or on New puzzle once the puzzle is solved). */
+  function focusGuess() {
+    const box = $("guess");
+    if (!box.disabled) box.focus({ preventScroll: true });
+    else $("play").focus({ preventScroll: true });
+  }
+
   /** A word that shows its definition on hover, focus or tap. */
   function wordEl(text, cls = "") {
     const span = document.createElement("span");
     span.className = ("word " + cls).trim();
     span.tabIndex = 0;
     span.textContent = text;
+    keepFocusOnMouseDown(span);
     const tip = document.createElement("span");
     tip.className = "tip";
     tip.setAttribute("role", "tooltip");
@@ -141,7 +156,6 @@
     $("feedback").className = "feedback";
     $("guess").disabled = false;
     render();
-    $("guess").focus();
   }
 
   function render() {
@@ -180,6 +194,7 @@
       hint.disabled = h.found;
       hint.setAttribute("aria-label", `Hint for hidden word ${i + 1}`);
       hint.addEventListener("click", () => giveHint(i));
+      keepFocusOnMouseDown(hint);
       hintCell.append(hint);
       const comp = document.createElement("td");
       comp.className = "compounds";
@@ -207,6 +222,7 @@
                                    : `Find ${total} hidden words — ${found} found so far.`;
       st.className = "status";
     }
+    focusGuess();
   }
 
   function giveHint(i) {
@@ -223,7 +239,6 @@
     const box = $("guess");
     const g = box.value.trim().toUpperCase().replace(/[^A-Z]/g, "");
     box.value = "";
-    box.focus();
     if (!g || !puzzle) return;
     const fb = $("feedback");
     const h = puzzle.hidden.find(h => h.word === g);
