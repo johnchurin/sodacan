@@ -11,6 +11,7 @@ public/                 the deployed site
     games.js            game registry
     snake/              Snake (plain HTML/JS)
     compound-words/     Compound Words (words.json from johnchurin/compound_words)
+    rhyming-words/      Rhyming Words (rhyme_words.json from johnchurin/rhymes)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
 chicktionary/           Chicktionary source (Angular)
 slides/                 original slide decks (not deployed)
@@ -44,6 +45,13 @@ cd ~/claude/sodacan && python3 tools/compound_words_defs.py   # rebuild definiti
 
 `definitions.json` holds hover definitions for every word in the game, taken from
 Chicktionary's dictionary.
+
+## Rhyming Words
+
+`public/games/rhyming-words/rhyme_words.json` comes from
+[johnchurin/rhymes](https://github.com/johnchurin/rhymes), whose README describes the game.
+To refresh it, copy the latest `rhyme_words.json` from that repo into the game folder.
+The game only picks seed words with at least 10 rhymes (`MIN_RHYMES` in the page).
 
 ## Slide shows
 

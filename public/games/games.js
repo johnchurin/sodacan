@@ -9,6 +9,7 @@
 window.GAMES = [
   { id: "chicktionary", title: "Chicktionary", description: "Find every word hidden in a seed word's letters.", emoji: "🐣" },
   { id: "compound-words", title: "Compound Words", description: "Guess the hidden word that completes each compound word.", emoji: "🧩" },
+  { id: "rhyming-words", title: "Rhyming Words", description: "Guess all the words that rhyme with the seed word.", emoji: "🎶" },
   { id: "holyballs", title: "Holyballs", description: "Push toys off of a table with a ball", emoji: "🎱", url: "https://holyballs.games" },
   { id: "snake", title: "Snake", description: "Eat, grow, don't bite yourself.", emoji: "🐍" },
 ];
