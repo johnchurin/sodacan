@@ -3,6 +3,13 @@
     <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
     <li><a href="../">Games for Seniors</a></li>
     <li aria-current="page">Chicktionary</li>
+    @if (canFullscreen) {
+      <li class="fs-item">
+        <button type="button" class="fs-btn" (mousedown)="$event.preventDefault()" (click)="toggleFullscreen()">
+          {{ isFullscreen() ? '✕ Exit full screen' : '⛶ Full screen' }}
+        </button>
+      </li>
+    }
   </ol>
 </nav>
 <main>
@@ -99,3 +106,4 @@
 
   <footer>Word source: NASPA School Word List 2023 edition (NSWL2023). {{ wordCount() }}</footer>
 </main>
+<footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>

@@ -51,8 +51,20 @@ export class App {
   /** True once the user gives up and reveals every word. */
   protected readonly revealed = signal(false);
 
+  /** Full screen is unavailable on some browsers (e.g. iPhone Safari); the button is hidden there. */
+  protected readonly canFullscreen = typeof document !== 'undefined' && !!document.documentElement.requestFullscreen;
+  protected readonly isFullscreen = signal(false);
+
   constructor() {
     afterNextRender(() => void this.load());
+    if (typeof document !== 'undefined') {
+      document.addEventListener('fullscreenchange', () => this.isFullscreen.set(!!document.fullscreenElement));
+    }
+  }
+
+  protected toggleFullscreen(): void {
+    if (document.fullscreenElement) void document.exitFullscreen();
+    else void document.documentElement.requestFullscreen();
   }
 
   private async load(): Promise<void> {

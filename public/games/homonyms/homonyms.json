@@ -1,0 +1,5570 @@
+[
+  {
+    "pronounciation": " AA1",
+    "words": [
+      "AAH",
+      "AH",
+      "AWE"
+    ]
+  },
+  {
+    "pronounciation": " AA1 R K",
+    "words": [
+      "ARC",
+      "ARK"
+    ]
+  },
+  {
+    "pronounciation": " AE0 D V AY1 Z ER0",
+    "words": [
+      "ADVISER",
+      "ADVISOR"
+    ]
+  },
+  {
+    "pronounciation": " AE0 D V AY1 Z ER0 Z",
+    "words": [
+      "ADVISERS",
+      "ADVISORS"
+    ]
+  },
+  {
+    "pronounciation": " AE1 D",
+    "words": [
+      "AD",
+      "ADD"
+    ]
+  },
+  {
+    "pronounciation": " AE1 D Z",
+    "words": [
+      "ADDS",
+      "ADS"
+    ]
+  },
+  {
+    "pronounciation": " AE1 N AH0 L AO2 G",
+    "words": [
+      "ANALOG",
+      "ANALOGUE"
+    ]
+  },
+  {
+    "pronounciation": " AE1 N T",
+    "words": [
+      "ANT",
+      "AUNT"
+    ]
+  },
+  {
+    "pronounciation": " AE1 N T S",
+    "words": [
+      "ANTS",
+      "AUNTS"
+    ]
+  },
+  {
+    "pronounciation": " AE1 P AH0 T AY2 T",
+    "words": [
+      "APATITE",
+      "APPETITE"
+    ]
+  },
+  {
+    "pronounciation": " AE2 K L AH0 M EY1 SH AH0 N",
+    "words": [
+      "ACCLAMATION",
+      "ACCLIMATION"
+    ]
+  },
+  {
+    "pronounciation": " AH0 D IH1 SH AH0 N",
+    "words": [
+      "ADDITION",
+      "EDITION"
+    ]
+  },
+  {
+    "pronounciation": " AH0 D UW1",
+    "words": [
+      "ADIEU",
+      "ADO"
+    ]
+  },
+  {
+    "pronounciation": " AH0 L AW1 D",
+    "words": [
+      "ALLOWED",
+      "ALOUD"
+    ]
+  },
+  {
+    "pronounciation": " AH0 N D UW1",
+    "words": [
+      "UNDO",
+      "UNDUE"
+    ]
+  },
+  {
+    "pronounciation": " AH0 S EH1 N T",
+    "words": [
+      "ASCENT",
+      "ASSENT"
+    ]
+  },
+  {
+    "pronounciation": " AH0 S EH1 T IH0 K",
+    "words": [
+      "ACETIC",
+      "ASCETIC"
+    ]
+  },
+  {
+    "pronounciation": " AO1 G ER0",
+    "words": [
+      "AUGER",
+      "AUGUR"
+    ]
+  },
+  {
+    "pronounciation": " AO1 G ER0 Z",
+    "words": [
+      "AUGERS",
+      "AUGURS"
+    ]
+  },
+  {
+    "pronounciation": " AO1 L T ER0",
+    "words": [
+      "ALTAR",
+      "ALTER"
+    ]
+  },
+  {
+    "pronounciation": " AO1 L T ER0 Z",
+    "words": [
+      "ALTARS",
+      "ALTERS"
+    ]
+  },
+  {
+    "pronounciation": " AO1 R",
+    "words": [
+      "OAR",
+      "OR",
+      "ORE"
+    ]
+  },
+  {
+    "pronounciation": " AO1 R AH0 L",
+    "words": [
+      "AURAL",
+      "ORAL"
+    ]
+  },
+  {
+    "pronounciation": " AO1 R Z",
+    "words": [
+      "OARS",
+      "ORES"
+    ]
+  },
+  {
+    "pronounciation": " AO1 T",
+    "words": [
+      "AUGHT",
+      "OUGHT"
+    ]
+  },
+  {
+    "pronounciation": " AW1 ER0",
+    "words": [
+      "HOUR",
+      "OUR"
+    ]
+  },
+  {
+    "pronounciation": " AW1 ER0 Z",
+    "words": [
+      "HOURS",
+      "OURS"
+    ]
+  },
+  {
+    "pronounciation": " AY1",
+    "words": [
+      "AYE",
+      "EYE",
+      "I"
+    ]
+  },
+  {
+    "pronounciation": " AY1 D AH0 L",
+    "words": [
+      "IDLE",
+      "IDOL",
+      "IDYLL"
+    ]
+  },
+  {
+    "pronounciation": " AY1 D AH0 L Z",
+    "words": [
+      "IDLES",
+      "IDOLS"
+    ]
+  },
+  {
+    "pronounciation": " AY1 L",
+    "words": [
+      "AISLE",
+      "ISLE"
+    ]
+  },
+  {
+    "pronounciation": " AY1 L Z",
+    "words": [
+      "AISLES",
+      "ISLES"
+    ]
+  },
+  {
+    "pronounciation": " AY1 Z",
+    "words": [
+      "AYES",
+      "EYES"
+    ]
+  },
+  {
+    "pronounciation": " B AA1 M",
+    "words": [
+      "BALM",
+      "BOMB"
+    ]
+  },
+  {
+    "pronounciation": " B AA1 M Z",
+    "words": [
+      "BALMS",
+      "BOMBS"
+    ]
+  },
+  {
+    "pronounciation": " B AA1 R B EH2 L",
+    "words": [
+      "BARBEL",
+      "BARBELL"
+    ]
+  },
+  {
+    "pronounciation": " B AA1 R D",
+    "words": [
+      "BARD",
+      "BARRED"
+    ]
+  },
+  {
+    "pronounciation": " B AA1 R Z",
+    "words": [
+      "BARRES",
+      "BARS"
+    ]
+  },
+  {
+    "pronounciation": " B AA1 T",
+    "words": [
+      "BAHT",
+      "BOUGHT"
+    ]
+  },
+  {
+    "pronounciation": " B AE1 B AH0 L",
+    "words": [
+      "BABBLE",
+      "BABEL"
+    ]
+  },
+  {
+    "pronounciation": " B AE1 G IY0",
+    "words": [
+      "BAGGIE",
+      "BAGGY"
+    ]
+  },
+  {
+    "pronounciation": " B AE1 N D",
+    "words": [
+      "BAND",
+      "BANNED"
+    ]
+  },
+  {
+    "pronounciation": " B AE1 R AH0 N",
+    "words": [
+      "BARON",
+      "BARREN"
+    ]
+  },
+  {
+    "pronounciation": " B AE1 R AH0 N Z",
+    "words": [
+      "BARONS",
+      "BARRENS"
+    ]
+  },
+  {
+    "pronounciation": " B AE1 S K",
+    "words": [
+      "BASK",
+      "BASQUE"
+    ]
+  },
+  {
+    "pronounciation": " B AH0 L OW1 N IY0",
+    "words": [
+      "BALONEY",
+      "BOLOGNA"
+    ]
+  },
+  {
+    "pronounciation": " B AH0 Z AA1 R",
+    "words": [
+      "BAZAAR",
+      "BIZARRE"
+    ]
+  },
+  {
+    "pronounciation": " B AH1 S",
+    "words": [
+      "BUS",
+      "BUSS"
+    ]
+  },
+  {
+    "pronounciation": " B AH1 S IH0 NG",
+    "words": [
+      "BUSING",
+      "BUSSING"
+    ]
+  },
+  {
+    "pronounciation": " B AH1 S T",
+    "words": [
+      "BUSED",
+      "BUSSED",
+      "BUST"
+    ]
+  },
+  {
+    "pronounciation": " B AH1 T",
+    "words": [
+      "BUT",
+      "BUTT"
+    ]
+  },
+  {
+    "pronounciation": " B AH1 T S",
+    "words": [
+      "BUTS",
+      "BUTTS"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 B AH0 L",
+    "words": [
+      "BAUBLE",
+      "BOBBLE"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 L",
+    "words": [
+      "BALL",
+      "BAWL"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 L D",
+    "words": [
+      "BALD",
+      "BALLED"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 L Z",
+    "words": [
+      "BALLS",
+      "BAWLS"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 R",
+    "words": [
+      "BOAR",
+      "BORE"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 R D",
+    "words": [
+      "BOARD",
+      "BORED"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 R D ER0",
+    "words": [
+      "BOARDER",
+      "BORDER"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 R D ER0 Z",
+    "words": [
+      "BOARDERS",
+      "BORDERS"
+    ]
+  },
+  {
+    "pronounciation": " B AO1 R N",
+    "words": [
+      "BORN",
+      "BORNE"
+    ]
+  },
+  {
+    "pronounciation": " B AW1",
+    "words": [
+      "BOUGH",
+      "BOW"
+    ]
+  },
+  {
+    "pronounciation": " B AW1 Z",
+    "words": [
+      "BOUGHS",
+      "BOWS"
+    ]
+  },
+  {
+    "pronounciation": " B AY1",
+    "words": [
+      "BUY",
+      "BY",
+      "BYE"
+    ]
+  },
+  {
+    "pronounciation": " B AY1 T",
+    "words": [
+      "BIGHT",
+      "BITE",
+      "BYTE"
+    ]
+  },
+  {
+    "pronounciation": " B AY1 T S",
+    "words": [
+      "BITES",
+      "BYTES"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 L",
+    "words": [
+      "BELL",
+      "BELLE"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 L Z",
+    "words": [
+      "BELLES",
+      "BELLS"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 R",
+    "words": [
+      "BARE",
+      "BEAR"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 R IH0 NG",
+    "words": [
+      "BARING",
+      "BEARING"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 R IY0",
+    "words": [
+      "BARRE",
+      "BERRY",
+      "BURY"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 R IY0 Z",
+    "words": [
+      "BERRIES",
+      "BURIES"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 R Z",
+    "words": [
+      "BARES",
+      "BEARS"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 T ER0",
+    "words": [
+      "BETTER",
+      "BETTOR"
+    ]
+  },
+  {
+    "pronounciation": " B EH1 T ER0 Z",
+    "words": [
+      "BETTERS",
+      "BETTORS"
+    ]
+  },
+  {
+    "pronounciation": " B ER1",
+    "words": [
+      "BUR",
+      "BURR"
+    ]
+  },
+  {
+    "pronounciation": " B ER1 G",
+    "words": [
+      "BERG",
+      "BURG"
+    ]
+  },
+  {
+    "pronounciation": " B ER1 G ER0",
+    "words": [
+      "BURGER",
+      "BURGHER"
+    ]
+  },
+  {
+    "pronounciation": " B ER1 OW0",
+    "words": [
+      "BURRO",
+      "BURROW"
+    ]
+  },
+  {
+    "pronounciation": " B ER1 OW0 Z",
+    "words": [
+      "BURROS",
+      "BURROWS"
+    ]
+  },
+  {
+    "pronounciation": " B ER1 TH",
+    "words": [
+      "BERTH",
+      "BIRTH"
+    ]
+  },
+  {
+    "pronounciation": " B ER1 TH S",
+    "words": [
+      "BERTHS",
+      "BIRTHS"
+    ]
+  },
+  {
+    "pronounciation": " B EY1",
+    "words": [
+      "BAY",
+      "BEY"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 L",
+    "words": [
+      "BAIL",
+      "BALE"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 L IH0 NG",
+    "words": [
+      "BAILING",
+      "BALING"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 L Z",
+    "words": [
+      "BAILS",
+      "BALES"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 S T",
+    "words": [
+      "BASED",
+      "BASTE"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 T",
+    "words": [
+      "BAIT",
+      "BATE"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 T IH0 D",
+    "words": [
+      "BAITED",
+      "BATED"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 T S",
+    "words": [
+      "BAITS",
+      "BATES"
+    ]
+  },
+  {
+    "pronounciation": " B EY1 Z",
+    "words": [
+      "BAIZE",
+      "BAYS"
+    ]
+  },
+  {
+    "pronounciation": " B IH1 L D",
+    "words": [
+      "BILLED",
+      "BUILD"
+    ]
+  },
+  {
+    "pronounciation": " B IH1 N",
+    "words": [
+      "BEEN",
+      "BIN"
+    ]
+  },
+  {
+    "pronounciation": " B IY1",
+    "words": [
+      "BE",
+      "BEE"
+    ]
+  },
+  {
+    "pronounciation": " B IY1 CH",
+    "words": [
+      "BEACH",
+      "BEECH"
+    ]
+  },
+  {
+    "pronounciation": " B IY1 T",
+    "words": [
+      "BEAT",
+      "BEET"
+    ]
+  },
+  {
+    "pronounciation": " B IY1 T S",
+    "words": [
+      "BEATS",
+      "BEETS"
+    ]
+  },
+  {
+    "pronounciation": " B L AA1 K",
+    "words": [
+      "BLOC",
+      "BLOCK"
+    ]
+  },
+  {
+    "pronounciation": " B L AA1 K S",
+    "words": [
+      "BLOCKS",
+      "BLOCS"
+    ]
+  },
+  {
+    "pronounciation": " B L AA1 N D",
+    "words": [
+      "BLOND",
+      "BLONDE"
+    ]
+  },
+  {
+    "pronounciation": " B L AA1 N D Z",
+    "words": [
+      "BLONDES",
+      "BLONDS"
+    ]
+  },
+  {
+    "pronounciation": " B L UW1",
+    "words": [
+      "BLEW",
+      "BLUE"
+    ]
+  },
+  {
+    "pronounciation": " B OW1 L",
+    "words": [
+      "BOLE",
+      "BOLL",
+      "BOWL"
+    ]
+  },
+  {
+    "pronounciation": " B OW1 L D",
+    "words": [
+      "BOLD",
+      "BOWLED"
+    ]
+  },
+  {
+    "pronounciation": " B OW1 L D ER0",
+    "words": [
+      "BOLDER",
+      "BOULDER"
+    ]
+  },
+  {
+    "pronounciation": " B OW1 L Z",
+    "words": [
+      "BOLES",
+      "BOWLS"
+    ]
+  },
+  {
+    "pronounciation": " B OW1 M AH0 N",
+    "words": [
+      "BOWMAN",
+      "BOWMEN"
+    ]
+  },
+  {
+    "pronounciation": " B R AE1 S",
+    "words": [
+      "BRAS",
+      "BRASS"
+    ]
+  },
+  {
+    "pronounciation": " B R AW1 Z",
+    "words": [
+      "BROWS",
+      "BROWSE"
+    ]
+  },
+  {
+    "pronounciation": " B R AY1 D AH0 L",
+    "words": [
+      "BRIDAL",
+      "BRIDLE"
+    ]
+  },
+  {
+    "pronounciation": " B R EH1 D",
+    "words": [
+      "BREAD",
+      "BRED"
+    ]
+  },
+  {
+    "pronounciation": " B R EY1",
+    "words": [
+      "BRAE",
+      "BRAY"
+    ]
+  },
+  {
+    "pronounciation": " B R EY1 K",
+    "words": [
+      "BRAKE",
+      "BREAK"
+    ]
+  },
+  {
+    "pronounciation": " B R EY1 K IH0 NG",
+    "words": [
+      "BRAKING",
+      "BREAKING"
+    ]
+  },
+  {
+    "pronounciation": " B R EY1 K S",
+    "words": [
+      "BRAKES",
+      "BREAKS"
+    ]
+  },
+  {
+    "pronounciation": " B R IY1 CH",
+    "words": [
+      "BREACH",
+      "BREECH"
+    ]
+  },
+  {
+    "pronounciation": " B R IY1 CH IH0 Z",
+    "words": [
+      "BREACHES",
+      "BREECHES"
+    ]
+  },
+  {
+    "pronounciation": " B R UW0 N EH1 T",
+    "words": [
+      "BRUNET",
+      "BRUNETTE"
+    ]
+  },
+  {
+    "pronounciation": " B R UW1 D",
+    "words": [
+      "BREWED",
+      "BROOD"
+    ]
+  },
+  {
+    "pronounciation": " B R UW1 Z",
+    "words": [
+      "BREWS",
+      "BRUISE"
+    ]
+  },
+  {
+    "pronounciation": " B UW1 Z",
+    "words": [
+      "BOOS",
+      "BOOZE"
+    ]
+  },
+  {
+    "pronounciation": " CH AA1 K",
+    "words": [
+      "CHALK",
+      "CHOCK"
+    ]
+  },
+  {
+    "pronounciation": " CH AA1 R D",
+    "words": [
+      "CHARD",
+      "CHARRED"
+    ]
+  },
+  {
+    "pronounciation": " CH AW1",
+    "words": [
+      "CHOW",
+      "CIAO"
+    ]
+  },
+  {
+    "pronounciation": " CH ER1 CH M AH0 N",
+    "words": [
+      "CHURCHMAN",
+      "CHURCHMEN"
+    ]
+  },
+  {
+    "pronounciation": " CH EY1 S T",
+    "words": [
+      "CHASED",
+      "CHASTE"
+    ]
+  },
+  {
+    "pronounciation": " CH IH1 L IY0",
+    "words": [
+      "CHILI",
+      "CHILLY"
+    ]
+  },
+  {
+    "pronounciation": " CH UW1 Z",
+    "words": [
+      "CHEWS",
+      "CHOOSE"
+    ]
+  },
+  {
+    "pronounciation": " D AA1 K",
+    "words": [
+      "DOC",
+      "DOCK"
+    ]
+  },
+  {
+    "pronounciation": " D AA1 K S",
+    "words": [
+      "DOCKS",
+      "DOCS"
+    ]
+  },
+  {
+    "pronounciation": " D AE1 M",
+    "words": [
+      "DAM",
+      "DAMN"
+    ]
+  },
+  {
+    "pronounciation": " D AE1 M D",
+    "words": [
+      "DAMMED",
+      "DAMNED"
+    ]
+  },
+  {
+    "pronounciation": " D AE1 M IH0 NG",
+    "words": [
+      "DAMMING",
+      "DAMNING"
+    ]
+  },
+  {
+    "pronounciation": " D AH1 K T",
+    "words": [
+      "DUCKED",
+      "DUCT"
+    ]
+  },
+  {
+    "pronounciation": " D AH1 N",
+    "words": [
+      "DONE",
+      "DUN"
+    ]
+  },
+  {
+    "pronounciation": " D AO1 S",
+    "words": [
+      "DOS",
+      "DOSS"
+    ]
+  },
+  {
+    "pronounciation": " D AW1 S",
+    "words": [
+      "DOUSE",
+      "DOWSE"
+    ]
+  },
+  {
+    "pronounciation": " D AY1",
+    "words": [
+      "DIE",
+      "DYE"
+    ]
+  },
+  {
+    "pronounciation": " D AY1 AH0 S IY2 Z",
+    "words": [
+      "DIOCESE",
+      "DIOCESES"
+    ]
+  },
+  {
+    "pronounciation": " D AY1 D",
+    "words": [
+      "DIED",
+      "DYED"
+    ]
+  },
+  {
+    "pronounciation": " D AY1 IH0 NG",
+    "words": [
+      "DYEING",
+      "DYING"
+    ]
+  },
+  {
+    "pronounciation": " D AY1 K",
+    "words": [
+      "DIKE",
+      "DYKE"
+    ]
+  },
+  {
+    "pronounciation": " D AY1 K S",
+    "words": [
+      "DIKES",
+      "DYKES"
+    ]
+  },
+  {
+    "pronounciation": " D AY1 N ER0 Z",
+    "words": [
+      "DINARS",
+      "DINERS"
+    ]
+  },
+  {
+    "pronounciation": " D AY1 Z",
+    "words": [
+      "DIES",
+      "DYES"
+    ]
+  },
+  {
+    "pronounciation": " D EY1 Z",
+    "words": [
+      "DAIS",
+      "DAYS",
+      "DAZE"
+    ]
+  },
+  {
+    "pronounciation": " D IH0 F Y UW1 Z D",
+    "words": [
+      "DEFUSED",
+      "DIFFUSED"
+    ]
+  },
+  {
+    "pronounciation": " D IH0 F Y UW1 Z IH0 NG",
+    "words": [
+      "DEFUSING",
+      "DIFFUSING"
+    ]
+  },
+  {
+    "pronounciation": " D IH0 S EH1 N T",
+    "words": [
+      "DESCENT",
+      "DISSENT"
+    ]
+  },
+  {
+    "pronounciation": " D IH0 S EH1 N T S",
+    "words": [
+      "DESCENTS",
+      "DISSENTS"
+    ]
+  },
+  {
+    "pronounciation": " D IH0 S K R IY1 T",
+    "words": [
+      "DISCREET",
+      "DISCRETE"
+    ]
+  },
+  {
+    "pronounciation": " D IH1 R",
+    "words": [
+      "DEAR",
+      "DEER"
+    ]
+  },
+  {
+    "pronounciation": " D IH1 S K",
+    "words": [
+      "DISC",
+      "DISK"
+    ]
+  },
+  {
+    "pronounciation": " D IH1 S K S",
+    "words": [
+      "DISCS",
+      "DISKS"
+    ]
+  },
+  {
+    "pronounciation": " D IY1 M AH0 N",
+    "words": [
+      "DAEMON",
+      "DEMON"
+    ]
+  },
+  {
+    "pronounciation": " D OW1",
+    "words": [
+      "DOE",
+      "DOUGH"
+    ]
+  },
+  {
+    "pronounciation": " D R AY1 ER0",
+    "words": [
+      "DRIER",
+      "DRYER"
+    ]
+  },
+  {
+    "pronounciation": " D UW1",
+    "words": [
+      "DEW",
+      "DO",
+      "DUE"
+    ]
+  },
+  {
+    "pronounciation": " D UW1 AH0 L",
+    "words": [
+      "DUAL",
+      "DUEL"
+    ]
+  },
+  {
+    "pronounciation": " DH EH1 R",
+    "words": [
+      "THEIR",
+      "THERE"
+    ]
+  },
+  {
+    "pronounciation": " DH OW1",
+    "words": [
+      "THO",
+      "THOUGH"
+    ]
+  },
+  {
+    "pronounciation": " EH1 R",
+    "words": [
+      "AIR",
+      "ERE",
+      "ERR",
+      "HEIR"
+    ]
+  },
+  {
+    "pronounciation": " EH1 R D",
+    "words": [
+      "AIRED",
+      "ERRED"
+    ]
+  },
+  {
+    "pronounciation": " EH1 R IH0 NG",
+    "words": [
+      "AIRING",
+      "ERRING"
+    ]
+  },
+  {
+    "pronounciation": " EH1 R IY0",
+    "words": [
+      "AERIE",
+      "AIRY"
+    ]
+  },
+  {
+    "pronounciation": " EH1 R Z",
+    "words": [
+      "AIRS",
+      "ERRS",
+      "HEIRS"
+    ]
+  },
+  {
+    "pronounciation": " EH1 S T R AH0 S",
+    "words": [
+      "ESTROUS",
+      "ESTRUS"
+    ]
+  },
+  {
+    "pronounciation": " ER1 N",
+    "words": [
+      "EARN",
+      "URN"
+    ]
+  },
+  {
+    "pronounciation": " EY1 D",
+    "words": [
+      "AID",
+      "AIDE"
+    ]
+  },
+  {
+    "pronounciation": " EY1 D Z",
+    "words": [
+      "AIDES",
+      "AIDS"
+    ]
+  },
+  {
+    "pronounciation": " EY1 L",
+    "words": [
+      "AIL",
+      "ALE"
+    ]
+  },
+  {
+    "pronounciation": " EY1 L Z",
+    "words": [
+      "AILS",
+      "ALES"
+    ]
+  },
+  {
+    "pronounciation": " EY1 T",
+    "words": [
+      "ATE",
+      "EIGHT"
+    ]
+  },
+  {
+    "pronounciation": " F AA1 S F ER0 AH0 S",
+    "words": [
+      "PHOSPHOROUS",
+      "PHOSPHORUS"
+    ]
+  },
+  {
+    "pronounciation": " F AO0 R G OW1",
+    "words": [
+      "FOREGO",
+      "FORGO"
+    ]
+  },
+  {
+    "pronounciation": " F AO0 R G OW1 IH0 NG",
+    "words": [
+      "FOREGOING",
+      "FORGOING"
+    ]
+  },
+  {
+    "pronounciation": " F AO1 R",
+    "words": [
+      "FOR",
+      "FORE",
+      "FOUR"
+    ]
+  },
+  {
+    "pronounciation": " F AO1 R M AH0 N",
+    "words": [
+      "FOREMAN",
+      "FOREMEN"
+    ]
+  },
+  {
+    "pronounciation": " F AO1 R TH",
+    "words": [
+      "FORTH",
+      "FOURTH"
+    ]
+  },
+  {
+    "pronounciation": " F AW1 L",
+    "words": [
+      "FOUL",
+      "FOWL"
+    ]
+  },
+  {
+    "pronounciation": " F AY1 N D",
+    "words": [
+      "FIND",
+      "FINED"
+    ]
+  },
+  {
+    "pronounciation": " F AY1 R M AH0 N",
+    "words": [
+      "FIREMAN",
+      "FIREMEN"
+    ]
+  },
+  {
+    "pronounciation": " F EH1 R",
+    "words": [
+      "FAIR",
+      "FARE"
+    ]
+  },
+  {
+    "pronounciation": " F EH1 R IY0",
+    "words": [
+      "FAIRY",
+      "FERRY"
+    ]
+  },
+  {
+    "pronounciation": " F EH1 R IY0 Z",
+    "words": [
+      "FAIRIES",
+      "FERRIES"
+    ]
+  },
+  {
+    "pronounciation": " F EH1 R OW0",
+    "words": [
+      "FARO",
+      "PHARAOH"
+    ]
+  },
+  {
+    "pronounciation": " F EH1 R Z",
+    "words": [
+      "FAIRS",
+      "FARES"
+    ]
+  },
+  {
+    "pronounciation": " F ER1",
+    "words": [
+      "FER",
+      "FIR",
+      "FUR"
+    ]
+  },
+  {
+    "pronounciation": " F ER1 Z",
+    "words": [
+      "FIRS",
+      "FURS"
+    ]
+  },
+  {
+    "pronounciation": " F EY1",
+    "words": [
+      "FAY",
+      "FEY"
+    ]
+  },
+  {
+    "pronounciation": " F EY1 N",
+    "words": [
+      "FAIN",
+      "FEIGN"
+    ]
+  },
+  {
+    "pronounciation": " F EY1 N T",
+    "words": [
+      "FAINT",
+      "FEINT"
+    ]
+  },
+  {
+    "pronounciation": " F EY1 T IH0 D",
+    "words": [
+      "FATED",
+      "FETED"
+    ]
+  },
+  {
+    "pronounciation": " F EY1 Z",
+    "words": [
+      "FAZE",
+      "PHASE"
+    ]
+  },
+  {
+    "pronounciation": " F EY1 Z D",
+    "words": [
+      "FAZED",
+      "PHASED"
+    ]
+  },
+  {
+    "pronounciation": " F IH1 SH",
+    "words": [
+      "FISH",
+      "PHISH"
+    ]
+  },
+  {
+    "pronounciation": " F IH1 SH ER0",
+    "words": [
+      "FISHER",
+      "FISSURE"
+    ]
+  },
+  {
+    "pronounciation": " F IH1 SH ER0 Z",
+    "words": [
+      "FISHERS",
+      "FISSURES"
+    ]
+  },
+  {
+    "pronounciation": " F IH1 SH IH0 NG",
+    "words": [
+      "FISHING",
+      "PHISHING"
+    ]
+  },
+  {
+    "pronounciation": " F IY1",
+    "words": [
+      "FEE",
+      "FIE"
+    ]
+  },
+  {
+    "pronounciation": " F IY1 T",
+    "words": [
+      "FEAT",
+      "FEET"
+    ]
+  },
+  {
+    "pronounciation": " F L AE1 K",
+    "words": [
+      "FLACK",
+      "FLAK"
+    ]
+  },
+  {
+    "pronounciation": " F L AW1 ER0",
+    "words": [
+      "FLOUR",
+      "FLOWER"
+    ]
+  },
+  {
+    "pronounciation": " F L AW1 ER0 Z",
+    "words": [
+      "FLOURS",
+      "FLOWERS"
+    ]
+  },
+  {
+    "pronounciation": " F L EH1 K S",
+    "words": [
+      "FLECKS",
+      "FLEX"
+    ]
+  },
+  {
+    "pronounciation": " F L EH1 R",
+    "words": [
+      "FLAIR",
+      "FLARE"
+    ]
+  },
+  {
+    "pronounciation": " F L IY1",
+    "words": [
+      "FLEA",
+      "FLEE"
+    ]
+  },
+  {
+    "pronounciation": " F L IY1 Z",
+    "words": [
+      "FLEAS",
+      "FLEES"
+    ]
+  },
+  {
+    "pronounciation": " F L OW1",
+    "words": [
+      "FLOE",
+      "FLOW"
+    ]
+  },
+  {
+    "pronounciation": " F L UW1",
+    "words": [
+      "FLEW",
+      "FLU",
+      "FLUE"
+    ]
+  },
+  {
+    "pronounciation": " F OW1",
+    "words": [
+      "FAUX",
+      "FOE"
+    ]
+  },
+  {
+    "pronounciation": " F R AE1 NG K",
+    "words": [
+      "FRANC",
+      "FRANK"
+    ]
+  },
+  {
+    "pronounciation": " F R AE1 NG K S",
+    "words": [
+      "FRANCS",
+      "FRANKS"
+    ]
+  },
+  {
+    "pronounciation": " F R AY1 ER0",
+    "words": [
+      "FRIAR",
+      "FRYER"
+    ]
+  },
+  {
+    "pronounciation": " F R AY1 ER0 Z",
+    "words": [
+      "FRIARS",
+      "FRYERS"
+    ]
+  },
+  {
+    "pronounciation": " F R IY1 Z",
+    "words": [
+      "FREES",
+      "FREEZE",
+      "FRIEZE"
+    ]
+  },
+  {
+    "pronounciation": " F Y UW1",
+    "words": [
+      "FEW",
+      "PHEW"
+    ]
+  },
+  {
+    "pronounciation": " G AE1 F",
+    "words": [
+      "GAFF",
+      "GAFFE"
+    ]
+  },
+  {
+    "pronounciation": " G AO1 R D",
+    "words": [
+      "GORED",
+      "GOURD"
+    ]
+  },
+  {
+    "pronounciation": " G AY1 Z",
+    "words": [
+      "GUISE",
+      "GUYS"
+    ]
+  },
+  {
+    "pronounciation": " G EH1 S T",
+    "words": [
+      "GUESSED",
+      "GUEST"
+    ]
+  },
+  {
+    "pronounciation": " G EH2 R AH0 N T IY1",
+    "words": [
+      "GUARANTEE",
+      "GUARANTY"
+    ]
+  },
+  {
+    "pronounciation": " G EH2 R AH0 N T IY1 Z",
+    "words": [
+      "GUARANTEES",
+      "GUARANTIES"
+    ]
+  },
+  {
+    "pronounciation": " G ER0 IH1 L AH0",
+    "words": [
+      "GORILLA",
+      "GUERRILLA"
+    ]
+  },
+  {
+    "pronounciation": " G ER0 IH1 L AH0 Z",
+    "words": [
+      "GORILLAS",
+      "GUERRILLAS"
+    ]
+  },
+  {
+    "pronounciation": " G EY1 T",
+    "words": [
+      "GAIT",
+      "GATE"
+    ]
+  },
+  {
+    "pronounciation": " G EY1 T ER0",
+    "words": [
+      "GAITER",
+      "GATOR"
+    ]
+  },
+  {
+    "pronounciation": " G EY1 Z",
+    "words": [
+      "GAYS",
+      "GAZE"
+    ]
+  },
+  {
+    "pronounciation": " G IH1 L D",
+    "words": [
+      "GILD",
+      "GUILD"
+    ]
+  },
+  {
+    "pronounciation": " G IH1 L D ER0",
+    "words": [
+      "GILDER",
+      "GUILDER"
+    ]
+  },
+  {
+    "pronounciation": " G IH1 L T",
+    "words": [
+      "GILT",
+      "GUILT"
+    ]
+  },
+  {
+    "pronounciation": " G R AE1 M Z",
+    "words": [
+      "GRAHAMS",
+      "GRAMS"
+    ]
+  },
+  {
+    "pronounciation": " G R EY1 T",
+    "words": [
+      "GRATE",
+      "GREAT"
+    ]
+  },
+  {
+    "pronounciation": " G R EY1 T ER0",
+    "words": [
+      "GRATER",
+      "GREATER"
+    ]
+  },
+  {
+    "pronounciation": " G R EY1 T S",
+    "words": [
+      "GRATES",
+      "GREATS"
+    ]
+  },
+  {
+    "pronounciation": " G R EY1 Z",
+    "words": [
+      "GRAYS",
+      "GRAZE"
+    ]
+  },
+  {
+    "pronounciation": " G R IH1 L",
+    "words": [
+      "GRILL",
+      "GRILLE"
+    ]
+  },
+  {
+    "pronounciation": " G R IH1 Z L IY0",
+    "words": [
+      "GRISLY",
+      "GRIZZLY"
+    ]
+  },
+  {
+    "pronounciation": " G R OW1 N",
+    "words": [
+      "GROAN",
+      "GROWN"
+    ]
+  },
+  {
+    "pronounciation": " G R OW1 S ER0",
+    "words": [
+      "GROCER",
+      "GROSSER"
+    ]
+  },
+  {
+    "pronounciation": " HH AA1 K",
+    "words": [
+      "HOC",
+      "HOCK"
+    ]
+  },
+  {
+    "pronounciation": " HH AA1 R T",
+    "words": [
+      "HART",
+      "HEART"
+    ]
+  },
+  {
+    "pronounciation": " HH AA1 R T S",
+    "words": [
+      "HARTS",
+      "HEARTS"
+    ]
+  },
+  {
+    "pronounciation": " HH AA1 S T AH0 L",
+    "words": [
+      "HOSTEL",
+      "HOSTILE"
+    ]
+  },
+  {
+    "pronounciation": " HH AE1 N S AH0 M",
+    "words": [
+      "HANDSOME",
+      "HANSOM"
+    ]
+  },
+  {
+    "pronounciation": " HH AE1 NG ER0",
+    "words": [
+      "HANGAR",
+      "HANGER"
+    ]
+  },
+  {
+    "pronounciation": " HH AE1 NG ER0 Z",
+    "words": [
+      "HANGARS",
+      "HANGERS"
+    ]
+  },
+  {
+    "pronounciation": " HH AE1 V",
+    "words": [
+      "HALVE",
+      "HAVE"
+    ]
+  },
+  {
+    "pronounciation": " HH AE1 V IH0 NG",
+    "words": [
+      "HALVING",
+      "HAVING"
+    ]
+  },
+  {
+    "pronounciation": " HH AE1 V Z",
+    "words": [
+      "HALVES",
+      "HAVES"
+    ]
+  },
+  {
+    "pronounciation": " HH AO1 L",
+    "words": [
+      "HALL",
+      "HAUL"
+    ]
+  },
+  {
+    "pronounciation": " HH AO1 L Z",
+    "words": [
+      "HALLS",
+      "HAULS"
+    ]
+  },
+  {
+    "pronounciation": " HH AO1 R D",
+    "words": [
+      "HOARD",
+      "HORDE"
+    ]
+  },
+  {
+    "pronounciation": " HH AO1 R D Z",
+    "words": [
+      "HOARDS",
+      "HORDES"
+    ]
+  },
+  {
+    "pronounciation": " HH AO1 R S",
+    "words": [
+      "HOARSE",
+      "HORSE"
+    ]
+  },
+  {
+    "pronounciation": " HH AO1 R S M AH0 N",
+    "words": [
+      "HORSEMAN",
+      "HORSEMEN"
+    ]
+  },
+  {
+    "pronounciation": " HH AY1",
+    "words": [
+      "HI",
+      "HIGH"
+    ]
+  },
+  {
+    "pronounciation": " HH AY1 ER0",
+    "words": [
+      "HIGHER",
+      "HIRE"
+    ]
+  },
+  {
+    "pronounciation": " HH EH1 N CH M AH0 N",
+    "words": [
+      "HENCHMAN",
+      "HENCHMEN"
+    ]
+  },
+  {
+    "pronounciation": " HH EH1 R",
+    "words": [
+      "HAIR",
+      "HARE"
+    ]
+  },
+  {
+    "pronounciation": " HH EH1 R IH0 NG",
+    "words": [
+      "HARING",
+      "HERRING"
+    ]
+  },
+  {
+    "pronounciation": " HH EH1 R IY0",
+    "words": [
+      "HAIRY",
+      "HARRY"
+    ]
+  },
+  {
+    "pronounciation": " HH EH1 R OW0 AH0 N",
+    "words": [
+      "HEROIN",
+      "HEROINE"
+    ]
+  },
+  {
+    "pronounciation": " HH EH1 R Z",
+    "words": [
+      "HAIRS",
+      "HARES"
+    ]
+  },
+  {
+    "pronounciation": " HH ER1 D",
+    "words": [
+      "HEARD",
+      "HERD"
+    ]
+  },
+  {
+    "pronounciation": " HH EY1",
+    "words": [
+      "HAY",
+      "HEY"
+    ]
+  },
+  {
+    "pronounciation": " HH EY1 L",
+    "words": [
+      "HAIL",
+      "HALE"
+    ]
+  },
+  {
+    "pronounciation": " HH EY1 L Z",
+    "words": [
+      "HAILS",
+      "HALES"
+    ]
+  },
+  {
+    "pronounciation": " HH EY1 Z",
+    "words": [
+      "HAYS",
+      "HAZE"
+    ]
+  },
+  {
+    "pronounciation": " HH IH1 M",
+    "words": [
+      "HIM",
+      "HYMN"
+    ]
+  },
+  {
+    "pronounciation": " HH IY1 L",
+    "words": [
+      "HEAL",
+      "HEEL"
+    ]
+  },
+  {
+    "pronounciation": " HH IY1 L D",
+    "words": [
+      "HEALED",
+      "HEELED"
+    ]
+  },
+  {
+    "pronounciation": " HH IY1 L IH0 NG",
+    "words": [
+      "HEALING",
+      "HEELING"
+    ]
+  },
+  {
+    "pronounciation": " HH IY1 L Z",
+    "words": [
+      "HEALS",
+      "HEELS"
+    ]
+  },
+  {
+    "pronounciation": " HH IY1 R",
+    "words": [
+      "HEAR",
+      "HERE"
+    ]
+  },
+  {
+    "pronounciation": " HH OW1 L",
+    "words": [
+      "HOLE",
+      "WHOLE"
+    ]
+  },
+  {
+    "pronounciation": " HH OW1 L D",
+    "words": [
+      "HOLD",
+      "HOLED"
+    ]
+  },
+  {
+    "pronounciation": " HH OW1 L IY0",
+    "words": [
+      "HOLY",
+      "WHOLLY"
+    ]
+  },
+  {
+    "pronounciation": " HH OW1 L Z",
+    "words": [
+      "HOLES",
+      "WHOLES"
+    ]
+  },
+  {
+    "pronounciation": " HH OW1 Z",
+    "words": [
+      "HOES",
+      "HOSE"
+    ]
+  },
+  {
+    "pronounciation": " HH Y UW1",
+    "words": [
+      "HEW",
+      "HUE"
+    ]
+  },
+  {
+    "pronounciation": " HH Y UW1 M ER0 AH0 S",
+    "words": [
+      "HUMERUS",
+      "HUMOROUS"
+    ]
+  },
+  {
+    "pronounciation": " IH1 M AH0 N AH0 N S",
+    "words": [
+      "IMMANENCE",
+      "IMMINENCE"
+    ]
+  },
+  {
+    "pronounciation": " IH1 M AH0 N AH0 N T",
+    "words": [
+      "IMMANENT",
+      "IMMINENT"
+    ]
+  },
+  {
+    "pronounciation": " IH1 N F AE0 N T R IY0 M AH0 N",
+    "words": [
+      "INFANTRYMAN",
+      "INFANTRYMEN"
+    ]
+  },
+  {
+    "pronounciation": " IH1 N Z",
+    "words": [
+      "INNS",
+      "INS"
+    ]
+  },
+  {
+    "pronounciation": " IY1 V",
+    "words": [
+      "EAVE",
+      "EVE"
+    ]
+  },
+  {
+    "pronounciation": " IY1 V Z",
+    "words": [
+      "EAVES",
+      "EVES"
+    ]
+  },
+  {
+    "pronounciation": " JH AE1 M",
+    "words": [
+      "JAM",
+      "JAMB"
+    ]
+  },
+  {
+    "pronounciation": " JH EH1 L",
+    "words": [
+      "GEL",
+      "JELL"
+    ]
+  },
+  {
+    "pronounciation": " JH IH1 NG K S",
+    "words": [
+      "JINKS",
+      "JINX"
+    ]
+  },
+  {
+    "pronounciation": " JH IY1 N",
+    "words": [
+      "GENE",
+      "JEAN"
+    ]
+  },
+  {
+    "pronounciation": " JH IY1 N Z",
+    "words": [
+      "GENES",
+      "JEANS"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 K",
+    "words": [
+      "CAULK",
+      "COCK"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 K IY0",
+    "words": [
+      "COCKY",
+      "KHAKI"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 K S",
+    "words": [
+      "COCKS",
+      "COX"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 L ER0 D",
+    "words": [
+      "COLLARD",
+      "COLLARED"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 M P L AH0 M EH2 N T IH0 D",
+    "words": [
+      "COMPLEMENTED",
+      "COMPLIMENTED"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 M P L AH0 M EH2 N T IH0 NG",
+    "words": [
+      "COMPLEMENTING",
+      "COMPLIMENTING"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 N",
+    "words": [
+      "CON",
+      "KHAN"
+    ]
+  },
+  {
+    "pronounciation": " K AA1 T",
+    "words": [
+      "CAUGHT",
+      "COT"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 L AH0 S",
+    "words": [
+      "CALLOUS",
+      "CALLUS"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 N AH0 N",
+    "words": [
+      "CANNON",
+      "CANON"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 N AH0 N Z",
+    "words": [
+      "CANNONS",
+      "CANONS"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 N T ER0",
+    "words": [
+      "CANTER",
+      "CANTOR"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 N V AH0 S",
+    "words": [
+      "CANVAS",
+      "CANVASS"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 N V AH0 S IH0 Z",
+    "words": [
+      "CANVASES",
+      "CANVASSES"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 P IH0 T AH0 L",
+    "words": [
+      "CAPITAL",
+      "CAPITOL"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 S T",
+    "words": [
+      "CAST",
+      "CASTE"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 S T ER0",
+    "words": [
+      "CASTER",
+      "CASTOR"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 S T S",
+    "words": [
+      "CASTES",
+      "CASTS"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 SH",
+    "words": [
+      "CACHE",
+      "CASH"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 SH IH0 NG",
+    "words": [
+      "CACHING",
+      "CASHING"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 SH IH0 Z",
+    "words": [
+      "CACHES",
+      "CASHES"
+    ]
+  },
+  {
+    "pronounciation": " K AE1 SH T",
+    "words": [
+      "CACHED",
+      "CASHED"
+    ]
+  },
+  {
+    "pronounciation": " K AH1 M IH0 NG",
+    "words": [
+      "COMING",
+      "CUMMING"
+    ]
+  },
+  {
+    "pronounciation": " K AO1 R",
+    "words": [
+      "CORE",
+      "CORPS"
+    ]
+  },
+  {
+    "pronounciation": " K AO1 R AH0 L",
+    "words": [
+      "CHORAL",
+      "CORAL"
+    ]
+  },
+  {
+    "pronounciation": " K AO1 R D",
+    "words": [
+      "CHORD",
+      "CORD"
+    ]
+  },
+  {
+    "pronounciation": " K AO1 R D Z",
+    "words": [
+      "CHORDS",
+      "CORDS"
+    ]
+  },
+  {
+    "pronounciation": " K AO1 R S",
+    "words": [
+      "COARSE",
+      "COURSE"
+    ]
+  },
+  {
+    "pronounciation": " K AO1 R S ER0",
+    "words": [
+      "COARSER",
+      "COURSER"
+    ]
+  },
+  {
+    "pronounciation": " K AW1 N S AH0 L",
+    "words": [
+      "COUNCIL",
+      "COUNSEL"
+    ]
+  },
+  {
+    "pronounciation": " K EH1 R AH0 T",
+    "words": [
+      "CARAT",
+      "KARAT"
+    ]
+  },
+  {
+    "pronounciation": " K ER0 AE1 L",
+    "words": [
+      "CHORALE",
+      "CORRAL"
+    ]
+  },
+  {
+    "pronounciation": " K ER1 N AH0 L",
+    "words": [
+      "COLONEL",
+      "KERNEL"
+    ]
+  },
+  {
+    "pronounciation": " K ER1 N AH0 L Z",
+    "words": [
+      "COLONELS",
+      "KERNELS"
+    ]
+  },
+  {
+    "pronounciation": " K IY1",
+    "words": [
+      "KEY",
+      "QUAY"
+    ]
+  },
+  {
+    "pronounciation": " K L AO1 Z",
+    "words": [
+      "CLAUSE",
+      "CLAWS"
+    ]
+  },
+  {
+    "pronounciation": " K L AY1 M Z",
+    "words": [
+      "CLIMBS",
+      "CLIMES"
+    ]
+  },
+  {
+    "pronounciation": " K L IH1 K S",
+    "words": [
+      "CLICKS",
+      "CLIQUES"
+    ]
+  },
+  {
+    "pronounciation": " K L UW1 Z",
+    "words": [
+      "CLEWS",
+      "CLUES"
+    ]
+  },
+  {
+    "pronounciation": " K OW1 K S",
+    "words": [
+      "COAX",
+      "COKES"
+    ]
+  },
+  {
+    "pronounciation": " K OW1 L",
+    "words": [
+      "COAL",
+      "KOHL"
+    ]
+  },
+  {
+    "pronounciation": " K OW1 T",
+    "words": [
+      "COAT",
+      "COTE"
+    ]
+  },
+  {
+    "pronounciation": " K OW1 T S",
+    "words": [
+      "COATS",
+      "COTES"
+    ]
+  },
+  {
+    "pronounciation": " K R AE1 P IY2",
+    "words": [
+      "CRAPPIE",
+      "CRAPPY"
+    ]
+  },
+  {
+    "pronounciation": " K R IY1 K",
+    "words": [
+      "CREAK",
+      "CREEK"
+    ]
+  },
+  {
+    "pronounciation": " K R IY1 M",
+    "words": [
+      "CREAM",
+      "CREME"
+    ]
+  },
+  {
+    "pronounciation": " K R OW1 N ER0",
+    "words": [
+      "KRONER",
+      "KRONOR"
+    ]
+  },
+  {
+    "pronounciation": " K R UW1 AH0 L",
+    "words": [
+      "CREWEL",
+      "CRUEL"
+    ]
+  },
+  {
+    "pronounciation": " K R UW1 Z",
+    "words": [
+      "CREWS",
+      "CRUISE",
+      "CRUSE"
+    ]
+  },
+  {
+    "pronounciation": " K UW1",
+    "words": [
+      "COO",
+      "COUP"
+    ]
+  },
+  {
+    "pronounciation": " K UW1 P",
+    "words": [
+      "COOP",
+      "COUPE"
+    ]
+  },
+  {
+    "pronounciation": " K W AO1 R T S",
+    "words": [
+      "QUARTS",
+      "QUARTZ"
+    ]
+  },
+  {
+    "pronounciation": " K Y UW1",
+    "words": [
+      "CUE",
+      "QUEUE"
+    ]
+  },
+  {
+    "pronounciation": " K Y UW1 Z",
+    "words": [
+      "CUES",
+      "QUEUES"
+    ]
+  },
+  {
+    "pronounciation": " L AA1 G ER0",
+    "words": [
+      "LAGER",
+      "LOGGER"
+    ]
+  },
+  {
+    "pronounciation": " L AA1 K S",
+    "words": [
+      "LOCKS",
+      "LOX"
+    ]
+  },
+  {
+    "pronounciation": " L AA1 M AH0",
+    "words": [
+      "LAMA",
+      "LLAMA"
+    ]
+  },
+  {
+    "pronounciation": " L AA1 M AH0 Z",
+    "words": [
+      "LAMAS",
+      "LLAMAS"
+    ]
+  },
+  {
+    "pronounciation": " L AA1 T S",
+    "words": [
+      "LATS",
+      "LOTS"
+    ]
+  },
+  {
+    "pronounciation": " L AE1 K",
+    "words": [
+      "LAC",
+      "LACK"
+    ]
+  },
+  {
+    "pronounciation": " L AE1 K S",
+    "words": [
+      "LACKS",
+      "LAX"
+    ]
+  },
+  {
+    "pronounciation": " L AE1 M",
+    "words": [
+      "LAM",
+      "LAMB"
+    ]
+  },
+  {
+    "pronounciation": " L AE1 P S",
+    "words": [
+      "LAPS",
+      "LAPSE"
+    ]
+  },
+  {
+    "pronounciation": " L AY1",
+    "words": [
+      "LIE",
+      "LYE"
+    ]
+  },
+  {
+    "pronounciation": " L AY1 K AH0 N",
+    "words": [
+      "LICHEN",
+      "LIKEN"
+    ]
+  },
+  {
+    "pronounciation": " L AY1 K AH0 N Z",
+    "words": [
+      "LICHENS",
+      "LIKENS"
+    ]
+  },
+  {
+    "pronounciation": " L AY1 N M AH0 N",
+    "words": [
+      "LINEMAN",
+      "LINEMEN"
+    ]
+  },
+  {
+    "pronounciation": " L AY1 T",
+    "words": [
+      "LIGHT",
+      "LITE"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 D",
+    "words": [
+      "LEAD",
+      "LED"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 M AH0",
+    "words": [
+      "LEMMA",
+      "LEMME"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 P T",
+    "words": [
+      "LEAPED",
+      "LEAPT"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 S AH0 N",
+    "words": [
+      "LESSEN",
+      "LESSON"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 S AH0 N Z",
+    "words": [
+      "LESSENS",
+      "LESSONS"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 S ER0",
+    "words": [
+      "LESSER",
+      "LESSOR"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 V IY0",
+    "words": [
+      "LEVEE",
+      "LEVY"
+    ]
+  },
+  {
+    "pronounciation": " L EH1 V IY0 Z",
+    "words": [
+      "LEVEES",
+      "LEVIES"
+    ]
+  },
+  {
+    "pronounciation": " L EY1",
+    "words": [
+      "LAY",
+      "LEI"
+    ]
+  },
+  {
+    "pronounciation": " L EY1 D",
+    "words": [
+      "LADE",
+      "LAID"
+    ]
+  },
+  {
+    "pronounciation": " L EY1 M AH0 N",
+    "words": [
+      "LAYMAN",
+      "LAYMEN"
+    ]
+  },
+  {
+    "pronounciation": " L EY1 N",
+    "words": [
+      "LAIN",
+      "LANE"
+    ]
+  },
+  {
+    "pronounciation": " L EY1 Z",
+    "words": [
+      "LAYS",
+      "LEIS"
+    ]
+  },
+  {
+    "pronounciation": " L IH1 NG K S",
+    "words": [
+      "LINKS",
+      "LYNX"
+    ]
+  },
+  {
+    "pronounciation": " L IH1 R AH0",
+    "words": [
+      "LIRA",
+      "LIRE"
+    ]
+  },
+  {
+    "pronounciation": " L IH1 T ER0 AH0 L",
+    "words": [
+      "LITERAL",
+      "LITTORAL"
+    ]
+  },
+  {
+    "pronounciation": " L IY1",
+    "words": [
+      "LEA",
+      "LEE"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 CH",
+    "words": [
+      "LEACH",
+      "LEECH"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 D ER0",
+    "words": [
+      "LEADER",
+      "LIEDER"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 F",
+    "words": [
+      "LEAF",
+      "LIEF"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 K",
+    "words": [
+      "LEAK",
+      "LEEK"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 K S",
+    "words": [
+      "LEAKS",
+      "LEEKS"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 N",
+    "words": [
+      "LEAN",
+      "LIEN"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 N Z",
+    "words": [
+      "LEANS",
+      "LIENS"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 S T",
+    "words": [
+      "LEASED",
+      "LEAST"
+    ]
+  },
+  {
+    "pronounciation": " L IY1 Z",
+    "words": [
+      "LEAS",
+      "LEES"
+    ]
+  },
+  {
+    "pronounciation": " L OW1",
+    "words": [
+      "LO",
+      "LOW"
+    ]
+  },
+  {
+    "pronounciation": " L OW1 D",
+    "words": [
+      "LOAD",
+      "LODE"
+    ]
+  },
+  {
+    "pronounciation": " L OW1 N",
+    "words": [
+      "LOAN",
+      "LONE"
+    ]
+  },
+  {
+    "pronounciation": " L UW1",
+    "words": [
+      "LIEU",
+      "LOO"
+    ]
+  },
+  {
+    "pronounciation": " L UW1 T",
+    "words": [
+      "LOOT",
+      "LUTE"
+    ]
+  },
+  {
+    "pronounciation": " L UW1 Z",
+    "words": [
+      "LOOS",
+      "LOSE"
+    ]
+  },
+  {
+    "pronounciation": " M AA1 M",
+    "words": [
+      "MAM",
+      "MOM"
+    ]
+  },
+  {
+    "pronounciation": " M AA1 M AH0",
+    "words": [
+      "MAMA",
+      "MAMMA"
+    ]
+  },
+  {
+    "pronounciation": " M AA1 R K",
+    "words": [
+      "MARK",
+      "MARQUE"
+    ]
+  },
+  {
+    "pronounciation": " M AA1 R K S",
+    "words": [
+      "MARKS",
+      "MARQUES"
+    ]
+  },
+  {
+    "pronounciation": " M AA1 R SH AH0 L",
+    "words": [
+      "MARSHAL",
+      "MARTIAL"
+    ]
+  },
+  {
+    "pronounciation": " M AA1 R T AH0 N",
+    "words": [
+      "MARTEN",
+      "MARTIN"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 D AH0 M",
+    "words": [
+      "MADAM",
+      "MADAME"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 G N AH0 T",
+    "words": [
+      "MAGNATE",
+      "MAGNET"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 N ER0",
+    "words": [
+      "MANNER",
+      "MANOR"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 N ER0 Z",
+    "words": [
+      "MANNERS",
+      "MANORS"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 N T AH0 L",
+    "words": [
+      "MANTEL",
+      "MANTLE"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 S T",
+    "words": [
+      "MASSED",
+      "MAST"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 T",
+    "words": [
+      "MAT",
+      "MATTE"
+    ]
+  },
+  {
+    "pronounciation": " M AE1 T S",
+    "words": [
+      "MATS",
+      "MATTES"
+    ]
+  },
+  {
+    "pronounciation": " M AH1 N IY0 Z",
+    "words": [
+      "MONEYS",
+      "MONIES"
+    ]
+  },
+  {
+    "pronounciation": " M AH1 S AH0 L",
+    "words": [
+      "MUSCLE",
+      "MUSSEL"
+    ]
+  },
+  {
+    "pronounciation": " M AH1 S AH0 L Z",
+    "words": [
+      "MUSCLES",
+      "MUSSELS"
+    ]
+  },
+  {
+    "pronounciation": " M AH1 S K IY0",
+    "words": [
+      "MUSKIE",
+      "MUSKY"
+    ]
+  },
+  {
+    "pronounciation": " M AH1 S T ER0 D",
+    "words": [
+      "MUSTARD",
+      "MUSTERED"
+    ]
+  },
+  {
+    "pronounciation": " M AO1 L",
+    "words": [
+      "MALL",
+      "MAUL"
+    ]
+  },
+  {
+    "pronounciation": " M AO1 R N",
+    "words": [
+      "MORN",
+      "MOURN"
+    ]
+  },
+  {
+    "pronounciation": " M AO1 R N IH0 NG",
+    "words": [
+      "MORNING",
+      "MOURNING"
+    ]
+  },
+  {
+    "pronounciation": " M AY1 N D",
+    "words": [
+      "MIND",
+      "MINED"
+    ]
+  },
+  {
+    "pronounciation": " M AY1 N ER0",
+    "words": [
+      "MINER",
+      "MINOR"
+    ]
+  },
+  {
+    "pronounciation": " M AY1 N ER0 Z",
+    "words": [
+      "MINERS",
+      "MINORS"
+    ]
+  },
+  {
+    "pronounciation": " M AY1 T",
+    "words": [
+      "MIGHT",
+      "MITE"
+    ]
+  },
+  {
+    "pronounciation": " M EH1 D AH0 L",
+    "words": [
+      "MEDAL",
+      "MEDDLE"
+    ]
+  },
+  {
+    "pronounciation": " M EH1 R IY0",
+    "words": [
+      "MARRY",
+      "MERRY"
+    ]
+  },
+  {
+    "pronounciation": " M EH1 T AH0 L",
+    "words": [
+      "METAL",
+      "METTLE"
+    ]
+  },
+  {
+    "pronounciation": " M EY1 D",
+    "words": [
+      "MADE",
+      "MAID"
+    ]
+  },
+  {
+    "pronounciation": " M EY1 L",
+    "words": [
+      "MAIL",
+      "MALE"
+    ]
+  },
+  {
+    "pronounciation": " M EY1 L Z",
+    "words": [
+      "MAILS",
+      "MALES"
+    ]
+  },
+  {
+    "pronounciation": " M EY1 N",
+    "words": [
+      "MAIN",
+      "MANE"
+    ]
+  },
+  {
+    "pronounciation": " M EY1 N Z",
+    "words": [
+      "MAINS",
+      "MANES"
+    ]
+  },
+  {
+    "pronounciation": " M EY1 Z",
+    "words": [
+      "MAIZE",
+      "MAZE"
+    ]
+  },
+  {
+    "pronounciation": " M IH0 N UW1 SH IY0 AH0",
+    "words": [
+      "MINUTIA",
+      "MINUTIAE"
+    ]
+  },
+  {
+    "pronounciation": " M IH1 K",
+    "words": [
+      "MIC",
+      "MICK"
+    ]
+  },
+  {
+    "pronounciation": " M IH1 L",
+    "words": [
+      "MIL",
+      "MILL"
+    ]
+  },
+  {
+    "pronounciation": " M IH1 L Z",
+    "words": [
+      "MILLS",
+      "MILS"
+    ]
+  },
+  {
+    "pronounciation": " M IH1 S AH0 L",
+    "words": [
+      "MISSAL",
+      "MISSILE"
+    ]
+  },
+  {
+    "pronounciation": " M IH1 S IH0 Z",
+    "words": [
+      "MISSES",
+      "MISSUS"
+    ]
+  },
+  {
+    "pronounciation": " M IH1 S T",
+    "words": [
+      "MISSED",
+      "MIST"
+    ]
+  },
+  {
+    "pronounciation": " M IY1 N",
+    "words": [
+      "MEAN",
+      "MIEN"
+    ]
+  },
+  {
+    "pronounciation": " M IY1 T",
+    "words": [
+      "MEAT",
+      "MEET",
+      "METE"
+    ]
+  },
+  {
+    "pronounciation": " M IY1 T S",
+    "words": [
+      "MEATS",
+      "MEETS"
+    ]
+  },
+  {
+    "pronounciation": " M OW1 D",
+    "words": [
+      "MODE",
+      "MOWED"
+    ]
+  },
+  {
+    "pronounciation": " M OW1 T",
+    "words": [
+      "MOAT",
+      "MOTE"
+    ]
+  },
+  {
+    "pronounciation": " M OW1 T S",
+    "words": [
+      "MOATS",
+      "MOTES"
+    ]
+  },
+  {
+    "pronounciation": " M UW1",
+    "words": [
+      "MOO",
+      "MU"
+    ]
+  },
+  {
+    "pronounciation": " M UW1 S",
+    "words": [
+      "MOOSE",
+      "MOUSSE"
+    ]
+  },
+  {
+    "pronounciation": " M Y UW1 K AH0 S",
+    "words": [
+      "MUCOUS",
+      "MUCUS"
+    ]
+  },
+  {
+    "pronounciation": " N AA1 T",
+    "words": [
+      "KNOT",
+      "NOT"
+    ]
+  },
+  {
+    "pronounciation": " N AH1 N",
+    "words": [
+      "NONE",
+      "NUN"
+    ]
+  },
+  {
+    "pronounciation": " N AY1 S",
+    "words": [
+      "GNEISS",
+      "NICE"
+    ]
+  },
+  {
+    "pronounciation": " N AY1 T",
+    "words": [
+      "KNIGHT",
+      "NIGHT"
+    ]
+  },
+  {
+    "pronounciation": " N AY1 T L IY0",
+    "words": [
+      "KNIGHTLY",
+      "NIGHTLY"
+    ]
+  },
+  {
+    "pronounciation": " N AY1 T S",
+    "words": [
+      "KNIGHTS",
+      "NIGHTS"
+    ]
+  },
+  {
+    "pronounciation": " N EY1",
+    "words": [
+      "NAY",
+      "NEIGH"
+    ]
+  },
+  {
+    "pronounciation": " N EY1 V",
+    "words": [
+      "KNAVE",
+      "NAVE"
+    ]
+  },
+  {
+    "pronounciation": " N EY1 V AH0 L",
+    "words": [
+      "NAVAL",
+      "NAVEL"
+    ]
+  },
+  {
+    "pronounciation": " N IH1 K S",
+    "words": [
+      "NICKS",
+      "NIX"
+    ]
+  },
+  {
+    "pronounciation": " N IH1 T",
+    "words": [
+      "KNIT",
+      "NIT"
+    ]
+  },
+  {
+    "pronounciation": " N IY1 D",
+    "words": [
+      "KNEAD",
+      "KNEED",
+      "NEED"
+    ]
+  },
+  {
+    "pronounciation": " N IY1 D IH0 NG",
+    "words": [
+      "KNEADING",
+      "NEEDING"
+    ]
+  },
+  {
+    "pronounciation": " N OW1",
+    "words": [
+      "KNOW",
+      "NO"
+    ]
+  },
+  {
+    "pronounciation": " N OW1 Z",
+    "words": [
+      "KNOWS",
+      "NOES",
+      "NOSE"
+    ]
+  },
+  {
+    "pronounciation": " N UW1",
+    "words": [
+      "GNU",
+      "KNEW",
+      "NEW",
+      "NU"
+    ]
+  },
+  {
+    "pronounciation": " N UW1 S",
+    "words": [
+      "NOOSE",
+      "NOUS"
+    ]
+  },
+  {
+    "pronounciation": " OW1",
+    "words": [
+      "OH",
+      "OW",
+      "OWE"
+    ]
+  },
+  {
+    "pronounciation": " OW1 D",
+    "words": [
+      "ODE",
+      "OWED"
+    ]
+  },
+  {
+    "pronounciation": " OW1 V ER0 D UW1",
+    "words": [
+      "OVERDO",
+      "OVERDUE"
+    ]
+  },
+  {
+    "pronounciation": " OW1 Z",
+    "words": [
+      "OHS",
+      "OWES"
+    ]
+  },
+  {
+    "pronounciation": " P AA1 P Y AH0 L AH0 S",
+    "words": [
+      "POPULACE",
+      "POPULOUS"
+    ]
+  },
+  {
+    "pronounciation": " P AE1 K T",
+    "words": [
+      "PACKED",
+      "PACT"
+    ]
+  },
+  {
+    "pronounciation": " P AE1 L AH0 T",
+    "words": [
+      "PALATE",
+      "PALETTE",
+      "PALLET"
+    ]
+  },
+  {
+    "pronounciation": " P AE1 L AH0 T S",
+    "words": [
+      "PALATES",
+      "PALLETS"
+    ]
+  },
+  {
+    "pronounciation": " P AE1 S T",
+    "words": [
+      "PASSED",
+      "PAST"
+    ]
+  },
+  {
+    "pronounciation": " P AH1 T S",
+    "words": [
+      "PUTTS",
+      "PUTZ"
+    ]
+  },
+  {
+    "pronounciation": " P AO1 R",
+    "words": [
+      "PORE",
+      "POUR"
+    ]
+  },
+  {
+    "pronounciation": " P AO1 R D",
+    "words": [
+      "PORED",
+      "POURED"
+    ]
+  },
+  {
+    "pronounciation": " P AO1 R IH0 NG",
+    "words": [
+      "PORING",
+      "POURING"
+    ]
+  },
+  {
+    "pronounciation": " P AO1 R Z",
+    "words": [
+      "PORES",
+      "POURS"
+    ]
+  },
+  {
+    "pronounciation": " P AO1 Z",
+    "words": [
+      "PAUSE",
+      "PAWS"
+    ]
+  },
+  {
+    "pronounciation": " P AY1",
+    "words": [
+      "PI",
+      "PIE"
+    ]
+  },
+  {
+    "pronounciation": " P EH1 D AH0 L",
+    "words": [
+      "PEDAL",
+      "PEDDLE"
+    ]
+  },
+  {
+    "pronounciation": " P EH1 D AH0 L IH0 NG",
+    "words": [
+      "PEDALING",
+      "PEDDLING"
+    ]
+  },
+  {
+    "pronounciation": " P EH1 R",
+    "words": [
+      "PAIR",
+      "PARE",
+      "PEAR"
+    ]
+  },
+  {
+    "pronounciation": " P EH1 R D",
+    "words": [
+      "PAIRED",
+      "PARED"
+    ]
+  },
+  {
+    "pronounciation": " P EH1 R IH0 NG",
+    "words": [
+      "PAIRING",
+      "PARING"
+    ]
+  },
+  {
+    "pronounciation": " P EH1 R Z",
+    "words": [
+      "PAIRS",
+      "PARES",
+      "PEARS"
+    ]
+  },
+  {
+    "pronounciation": " P ER1",
+    "words": [
+      "PER",
+      "PURR"
+    ]
+  },
+  {
+    "pronounciation": " P EY1 L",
+    "words": [
+      "PAIL",
+      "PALE"
+    ]
+  },
+  {
+    "pronounciation": " P EY1 L Z",
+    "words": [
+      "PAILS",
+      "PALES"
+    ]
+  },
+  {
+    "pronounciation": " P EY1 N",
+    "words": [
+      "PAIN",
+      "PANE"
+    ]
+  },
+  {
+    "pronounciation": " P EY1 N Z",
+    "words": [
+      "PAINS",
+      "PANES"
+    ]
+  },
+  {
+    "pronounciation": " P EY1 S T",
+    "words": [
+      "PACED",
+      "PASTE"
+    ]
+  },
+  {
+    "pronounciation": " P IH1 K",
+    "words": [
+      "PIC",
+      "PICK"
+    ]
+  },
+  {
+    "pronounciation": " P IH1 K S",
+    "words": [
+      "PICKS",
+      "PIX"
+    ]
+  },
+  {
+    "pronounciation": " P IH1 R",
+    "words": [
+      "PEER",
+      "PIER"
+    ]
+  },
+  {
+    "pronounciation": " P IH1 R Z",
+    "words": [
+      "PEERS",
+      "PIERS"
+    ]
+  },
+  {
+    "pronounciation": " P IH1 S T AH0 L",
+    "words": [
+      "PISTIL",
+      "PISTOL"
+    ]
+  },
+  {
+    "pronounciation": " P IY1",
+    "words": [
+      "PEA",
+      "PEE"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 AH0 N",
+    "words": [
+      "PAEAN",
+      "PEON"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 K",
+    "words": [
+      "PEAK",
+      "PEEK",
+      "PIQUE"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 K IH0 NG",
+    "words": [
+      "PEAKING",
+      "PEEKING"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 K S",
+    "words": [
+      "PEAKS",
+      "PEEKS"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 K T",
+    "words": [
+      "PEAKED",
+      "PEEKED",
+      "PIQUED"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 L",
+    "words": [
+      "PEAL",
+      "PEEL"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 S",
+    "words": [
+      "PEACE",
+      "PIECE"
+    ]
+  },
+  {
+    "pronounciation": " P IY1 Z",
+    "words": [
+      "PEAS",
+      "PEES"
+    ]
+  },
+  {
+    "pronounciation": " P L AH1 M",
+    "words": [
+      "PLUM",
+      "PLUMB"
+    ]
+  },
+  {
+    "pronounciation": " P L EY1 N",
+    "words": [
+      "PLAIN",
+      "PLANE"
+    ]
+  },
+  {
+    "pronounciation": " P L EY1 N ER0",
+    "words": [
+      "PLAINER",
+      "PLANAR",
+      "PLANER"
+    ]
+  },
+  {
+    "pronounciation": " P L EY1 N Z",
+    "words": [
+      "PLAINS",
+      "PLANES"
+    ]
+  },
+  {
+    "pronounciation": " P L EY1 T",
+    "words": [
+      "PLAIT",
+      "PLATE"
+    ]
+  },
+  {
+    "pronounciation": " P L EY1 T IH0 D",
+    "words": [
+      "PLAITED",
+      "PLATED"
+    ]
+  },
+  {
+    "pronounciation": " P L EY1 T IH0 NG",
+    "words": [
+      "PLAITING",
+      "PLATING"
+    ]
+  },
+  {
+    "pronounciation": " P L IY1 Z",
+    "words": [
+      "PLEAS",
+      "PLEASE"
+    ]
+  },
+  {
+    "pronounciation": " P OW1 L",
+    "words": [
+      "POLE",
+      "POLL"
+    ]
+  },
+  {
+    "pronounciation": " P OW1 L IH0 NG",
+    "words": [
+      "POLING",
+      "POLLING"
+    ]
+  },
+  {
+    "pronounciation": " P OW1 L Z",
+    "words": [
+      "POLES",
+      "POLLS",
+      "POLS"
+    ]
+  },
+  {
+    "pronounciation": " P OW1 Z ER0",
+    "words": [
+      "POSER",
+      "POSEUR"
+    ]
+  },
+  {
+    "pronounciation": " P R AA1 F AH0 T",
+    "words": [
+      "PROFIT",
+      "PROPHET"
+    ]
+  },
+  {
+    "pronounciation": " P R AY1 D",
+    "words": [
+      "PRIDE",
+      "PRIED"
+    ]
+  },
+  {
+    "pronounciation": " P R AY1 Z",
+    "words": [
+      "PRIES",
+      "PRIZE"
+    ]
+  },
+  {
+    "pronounciation": " P R EH0 M IH1 R",
+    "words": [
+      "PREMIER",
+      "PREMIERE"
+    ]
+  },
+  {
+    "pronounciation": " P R EH0 M IH1 R Z",
+    "words": [
+      "PREMIERES",
+      "PREMIERS"
+    ]
+  },
+  {
+    "pronounciation": " P R EY1",
+    "words": [
+      "PRAY",
+      "PREY"
+    ]
+  },
+  {
+    "pronounciation": " P R EY1 D",
+    "words": [
+      "PRAYED",
+      "PREYED"
+    ]
+  },
+  {
+    "pronounciation": " P R EY1 IH0 NG",
+    "words": [
+      "PRAYING",
+      "PREYING"
+    ]
+  },
+  {
+    "pronounciation": " P R EY1 Z",
+    "words": [
+      "PRAISE",
+      "PRAYS",
+      "PREYS"
+    ]
+  },
+  {
+    "pronounciation": " P R IH1 N S AH0 P AH0 L",
+    "words": [
+      "PRINCIPAL",
+      "PRINCIPLE"
+    ]
+  },
+  {
+    "pronounciation": " P R IH1 N S AH0 P AH0 L Z",
+    "words": [
+      "PRINCIPALS",
+      "PRINCIPLES"
+    ]
+  },
+  {
+    "pronounciation": " P R IH2 D AA1 M AH0 N AH0 N T L IY2",
+    "words": [
+      "PREDOMINANTLY",
+      "PREDOMINATELY"
+    ]
+  },
+  {
+    "pronounciation": " P R OW1 Z",
+    "words": [
+      "PROS",
+      "PROSE"
+    ]
+  },
+  {
+    "pronounciation": " P UW1",
+    "words": [
+      "POO",
+      "POOH"
+    ]
+  },
+  {
+    "pronounciation": " R AA1",
+    "words": [
+      "RAH",
+      "RAW"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 K",
+    "words": [
+      "RACK",
+      "WRACK"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 K IH0 NG",
+    "words": [
+      "RACKING",
+      "WRACKING"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 K T",
+    "words": [
+      "RACKED",
+      "WRACKED"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 NG K ER0",
+    "words": [
+      "RANCOR",
+      "RANKER"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 P",
+    "words": [
+      "RAP",
+      "WRAP"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 P ER0",
+    "words": [
+      "RAPPER",
+      "WRAPPER"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 P ER0 Z",
+    "words": [
+      "RAPPERS",
+      "WRAPPERS"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 P IH0 NG",
+    "words": [
+      "RAPPING",
+      "WRAPPING"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 P S",
+    "words": [
+      "RAPS",
+      "WRAPS"
+    ]
+  },
+  {
+    "pronounciation": " R AE1 P T",
+    "words": [
+      "RAPPED",
+      "RAPT",
+      "WRAPPED"
+    ]
+  },
+  {
+    "pronounciation": " R AH0 P EH1 L IH0 NG",
+    "words": [
+      "RAPPELLING",
+      "REPELLING"
+    ]
+  },
+  {
+    "pronounciation": " R AH1 F",
+    "words": [
+      "ROUGH",
+      "RUFF"
+    ]
+  },
+  {
+    "pronounciation": " R AH1 NG",
+    "words": [
+      "RUNG",
+      "WRUNG"
+    ]
+  },
+  {
+    "pronounciation": " R AY1",
+    "words": [
+      "RYE",
+      "WRY"
+    ]
+  },
+  {
+    "pronounciation": " R AY1 L Z",
+    "words": [
+      "RIALS",
+      "RILES"
+    ]
+  },
+  {
+    "pronounciation": " R AY1 M",
+    "words": [
+      "RHYME",
+      "RIME"
+    ]
+  },
+  {
+    "pronounciation": " R AY1 M Z",
+    "words": [
+      "RHYMES",
+      "RIMES"
+    ]
+  },
+  {
+    "pronounciation": " R AY1 T",
+    "words": [
+      "RIGHT",
+      "RITE",
+      "WRIGHT",
+      "WRITE"
+    ]
+  },
+  {
+    "pronounciation": " R AY1 T ER0",
+    "words": [
+      "RIGHTER",
+      "WRITER"
+    ]
+  },
+  {
+    "pronounciation": " R AY1 T S",
+    "words": [
+      "RIGHTS",
+      "RITES",
+      "WRIGHTS",
+      "WRITES"
+    ]
+  },
+  {
+    "pronounciation": " R EH1 D",
+    "words": [
+      "READ",
+      "RED"
+    ]
+  },
+  {
+    "pronounciation": " R EH1 S T",
+    "words": [
+      "REST",
+      "WREST"
+    ]
+  },
+  {
+    "pronounciation": " R EH1 S T IH0 NG",
+    "words": [
+      "RESTING",
+      "WRESTING"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 N",
+    "words": [
+      "RAIN",
+      "REIGN",
+      "REIN"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 N D",
+    "words": [
+      "RAINED",
+      "REIGNED",
+      "REINED"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 N IH0 NG",
+    "words": [
+      "RAINING",
+      "REIGNING",
+      "REINING"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 N Z",
+    "words": [
+      "RAINS",
+      "REIGNS",
+      "REINS"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 Z",
+    "words": [
+      "RAISE",
+      "RAYS",
+      "RAZE"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 Z D",
+    "words": [
+      "RAISED",
+      "RAZED"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 Z ER0",
+    "words": [
+      "RAISER",
+      "RAZOR"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 Z ER0 Z",
+    "words": [
+      "RAISERS",
+      "RAZORS"
+    ]
+  },
+  {
+    "pronounciation": " R EY1 Z IH0 NG",
+    "words": [
+      "RAISING",
+      "RAZING"
+    ]
+  },
+  {
+    "pronounciation": " R IH1 NG",
+    "words": [
+      "RING",
+      "WRING"
+    ]
+  },
+  {
+    "pronounciation": " R IH1 NG ER0",
+    "words": [
+      "RINGER",
+      "WRINGER"
+    ]
+  },
+  {
+    "pronounciation": " R IH1 NG IH0 NG",
+    "words": [
+      "RINGING",
+      "WRINGING"
+    ]
+  },
+  {
+    "pronounciation": " R IY1 D Z",
+    "words": [
+      "READS",
+      "REEDS"
+    ]
+  },
+  {
+    "pronounciation": " R IY1 K",
+    "words": [
+      "REEK",
+      "WREAK"
+    ]
+  },
+  {
+    "pronounciation": " R IY1 K IH0 NG",
+    "words": [
+      "REEKING",
+      "WREAKING"
+    ]
+  },
+  {
+    "pronounciation": " R IY1 K S",
+    "words": [
+      "REEKS",
+      "WREAKS"
+    ]
+  },
+  {
+    "pronounciation": " R IY1 L",
+    "words": [
+      "REAL",
+      "REEL"
+    ]
+  },
+  {
+    "pronounciation": " R OW1",
+    "words": [
+      "RHO",
+      "ROE",
+      "ROW"
+    ]
+  },
+  {
+    "pronounciation": " R OW1 D",
+    "words": [
+      "ROAD",
+      "RODE",
+      "ROWED"
+    ]
+  },
+  {
+    "pronounciation": " R OW1 L",
+    "words": [
+      "ROLE",
+      "ROLL"
+    ]
+  },
+  {
+    "pronounciation": " R OW1 L Z",
+    "words": [
+      "ROLES",
+      "ROLLS"
+    ]
+  },
+  {
+    "pronounciation": " R OW1 T",
+    "words": [
+      "ROTE",
+      "WROTE"
+    ]
+  },
+  {
+    "pronounciation": " R OW1 Z",
+    "words": [
+      "ROES",
+      "ROSE",
+      "ROWS"
+    ]
+  },
+  {
+    "pronounciation": " R UW1",
+    "words": [
+      "ROUX",
+      "RUE"
+    ]
+  },
+  {
+    "pronounciation": " R UW1 D",
+    "words": [
+      "ROOD",
+      "RUDE"
+    ]
+  },
+  {
+    "pronounciation": " R UW1 T",
+    "words": [
+      "ROOT",
+      "ROUTE"
+    ]
+  },
+  {
+    "pronounciation": " R UW1 T ER0",
+    "words": [
+      "ROOTER",
+      "ROUTER"
+    ]
+  },
+  {
+    "pronounciation": " R UW1 T ER0 Z",
+    "words": [
+      "ROOTERS",
+      "ROUTERS"
+    ]
+  },
+  {
+    "pronounciation": " R UW1 T S",
+    "words": [
+      "ROOTS",
+      "ROUTES"
+    ]
+  },
+  {
+    "pronounciation": " R UW1 Z",
+    "words": [
+      "RUES",
+      "RUSE"
+    ]
+  },
+  {
+    "pronounciation": " S AA1 R IY0",
+    "words": [
+      "SARI",
+      "SORRY"
+    ]
+  },
+  {
+    "pronounciation": " S AE1 K",
+    "words": [
+      "SAC",
+      "SACK"
+    ]
+  },
+  {
+    "pronounciation": " S AE1 K S",
+    "words": [
+      "SACKS",
+      "SACS",
+      "SAX"
+    ]
+  },
+  {
+    "pronounciation": " S AH1 K ER0",
+    "words": [
+      "SUCCOR",
+      "SUCKER"
+    ]
+  },
+  {
+    "pronounciation": " S AH1 M",
+    "words": [
+      "SOME",
+      "SUM"
+    ]
+  },
+  {
+    "pronounciation": " S AH1 N",
+    "words": [
+      "SON",
+      "SUN"
+    ]
+  },
+  {
+    "pronounciation": " S AH1 N IY0",
+    "words": [
+      "SONNY",
+      "SUNNY"
+    ]
+  },
+  {
+    "pronounciation": " S AH1 N Z",
+    "words": [
+      "SONS",
+      "SUNS"
+    ]
+  },
+  {
+    "pronounciation": " S AO1 R",
+    "words": [
+      "SOAR",
+      "SORE"
+    ]
+  },
+  {
+    "pronounciation": " S AO1 R D",
+    "words": [
+      "SOARED",
+      "SWORD"
+    ]
+  },
+  {
+    "pronounciation": " S AO1 R Z",
+    "words": [
+      "SOARS",
+      "SORES"
+    ]
+  },
+  {
+    "pronounciation": " S AO1 T",
+    "words": [
+      "SOT",
+      "SOUGHT"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 D",
+    "words": [
+      "SIDE",
+      "SIGHED"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 N",
+    "words": [
+      "SIGN",
+      "SINE"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 N Z",
+    "words": [
+      "SIGNS",
+      "SINES"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 T",
+    "words": [
+      "CITE",
+      "SIGHT",
+      "SITE"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 T IH0 D",
+    "words": [
+      "SIGHTED",
+      "SITED"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 T IH0 NG",
+    "words": [
+      "CITING",
+      "SIGHTING",
+      "SITING"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 T S",
+    "words": [
+      "CITES",
+      "SIGHTS",
+      "SITES"
+    ]
+  },
+  {
+    "pronounciation": " S AY1 Z",
+    "words": [
+      "SIGHS",
+      "SIZE"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 L",
+    "words": [
+      "CELL",
+      "SELL"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 L ER0",
+    "words": [
+      "CELLAR",
+      "SELLER"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 L ER0 Z",
+    "words": [
+      "CELLARS",
+      "SELLERS"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 L Z",
+    "words": [
+      "CELLS",
+      "SELLS"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 N S ER0",
+    "words": [
+      "CENSER",
+      "CENSOR",
+      "SENSOR"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 N S ER0 Z",
+    "words": [
+      "CENSORS",
+      "SENSORS"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 N T",
+    "words": [
+      "CENT",
+      "SCENT",
+      "SENT"
+    ]
+  },
+  {
+    "pronounciation": " S EH1 N T S",
+    "words": [
+      "CENTS",
+      "SCENTS"
+    ]
+  },
+  {
+    "pronounciation": " S ER1 F",
+    "words": [
+      "SERF",
+      "SURF"
+    ]
+  },
+  {
+    "pronounciation": " S ER1 JH",
+    "words": [
+      "SERGE",
+      "SURGE"
+    ]
+  },
+  {
+    "pronounciation": " S EY1 L",
+    "words": [
+      "SAIL",
+      "SALE"
+    ]
+  },
+  {
+    "pronounciation": " S EY1 L Z",
+    "words": [
+      "SAILS",
+      "SALES"
+    ]
+  },
+  {
+    "pronounciation": " S EY1 N",
+    "words": [
+      "SANE",
+      "SEINE"
+    ]
+  },
+  {
+    "pronounciation": " S EY1 V ER0",
+    "words": [
+      "SAVER",
+      "SAVOR"
+    ]
+  },
+  {
+    "pronounciation": " S IH1 K",
+    "words": [
+      "SIC",
+      "SICK"
+    ]
+  },
+  {
+    "pronounciation": " S IH1 M B AH0 L",
+    "words": [
+      "CYMBAL",
+      "SYMBOL"
+    ]
+  },
+  {
+    "pronounciation": " S IH1 M B AH0 L Z",
+    "words": [
+      "CYMBALS",
+      "SYMBOLS"
+    ]
+  },
+  {
+    "pronounciation": " S IH1 NG K",
+    "words": [
+      "SINK",
+      "SYNC"
+    ]
+  },
+  {
+    "pronounciation": " S IH1 R",
+    "words": [
+      "SEAR",
+      "SERE"
+    ]
+  },
+  {
+    "pronounciation": " S IH1 R IY0 AH0 L Z",
+    "words": [
+      "CEREALS",
+      "SERIALS"
+    ]
+  },
+  {
+    "pronounciation": " S IY1",
+    "words": [
+      "SEA",
+      "SEE"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 D",
+    "words": [
+      "CEDE",
+      "SEED"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 D ER0",
+    "words": [
+      "CEDAR",
+      "CEDER"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 D IH0 NG",
+    "words": [
+      "CEDING",
+      "SEEDING"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 D Z",
+    "words": [
+      "CEDES",
+      "SEEDS"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 L IH0 NG",
+    "words": [
+      "CEILING",
+      "SEALING"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 M",
+    "words": [
+      "SEAM",
+      "SEEM"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 M AH0 N",
+    "words": [
+      "SEAMAN",
+      "SEAMEN",
+      "SEMEN"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 M Z",
+    "words": [
+      "SEAMS",
+      "SEEMS"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 N",
+    "words": [
+      "SCENE",
+      "SEEN"
+    ]
+  },
+  {
+    "pronounciation": " S IY1 Z",
+    "words": [
+      "SEAS",
+      "SEES",
+      "SEIZE"
+    ]
+  },
+  {
+    "pronounciation": " S K AH1 L",
+    "words": [
+      "SCULL",
+      "SKULL"
+    ]
+  },
+  {
+    "pronounciation": " S L AY1 T",
+    "words": [
+      "SLEIGHT",
+      "SLIGHT"
+    ]
+  },
+  {
+    "pronounciation": " S L EY1",
+    "words": [
+      "SLAY",
+      "SLEIGH"
+    ]
+  },
+  {
+    "pronounciation": " S L OW1",
+    "words": [
+      "SLOE",
+      "SLOW"
+    ]
+  },
+  {
+    "pronounciation": " S M OW1 K IY0",
+    "words": [
+      "SMOKEY",
+      "SMOKY"
+    ]
+  },
+  {
+    "pronounciation": " S OW1",
+    "words": [
+      "SEW",
+      "SO"
+    ]
+  },
+  {
+    "pronounciation": " S OW1 IH0 NG",
+    "words": [
+      "SEWING",
+      "SOWING"
+    ]
+  },
+  {
+    "pronounciation": " S OW1 L",
+    "words": [
+      "SOLE",
+      "SOUL"
+    ]
+  },
+  {
+    "pronounciation": " S OW1 L Z",
+    "words": [
+      "SOLES",
+      "SOULS"
+    ]
+  },
+  {
+    "pronounciation": " S OW1 N",
+    "words": [
+      "SEWN",
+      "SOWN"
+    ]
+  },
+  {
+    "pronounciation": " S P EH1 K",
+    "words": [
+      "SPEC",
+      "SPECK"
+    ]
+  },
+  {
+    "pronounciation": " S P EH1 K S",
+    "words": [
+      "SPECKS",
+      "SPECS"
+    ]
+  },
+  {
+    "pronounciation": " S P EY1 D",
+    "words": [
+      "SPADE",
+      "SPAYED"
+    ]
+  },
+  {
+    "pronounciation": " S P EY1 SH AH0 L",
+    "words": [
+      "SPACIAL",
+      "SPATIAL"
+    ]
+  },
+  {
+    "pronounciation": " S T AE1 F",
+    "words": [
+      "STAFF",
+      "STAPH"
+    ]
+  },
+  {
+    "pronounciation": " S T AY1 L",
+    "words": [
+      "STILE",
+      "STYLE"
+    ]
+  },
+  {
+    "pronounciation": " S T AY1 L Z",
+    "words": [
+      "STILES",
+      "STYLES"
+    ]
+  },
+  {
+    "pronounciation": " S T EH1 P",
+    "words": [
+      "STEP",
+      "STEPPE"
+    ]
+  },
+  {
+    "pronounciation": " S T EH1 P S",
+    "words": [
+      "STEPPES",
+      "STEPS"
+    ]
+  },
+  {
+    "pronounciation": " S T EH1 R",
+    "words": [
+      "STAIR",
+      "STARE"
+    ]
+  },
+  {
+    "pronounciation": " S T EH1 R Z",
+    "words": [
+      "STAIRS",
+      "STARES"
+    ]
+  },
+  {
+    "pronounciation": " S T EY1 D",
+    "words": [
+      "STAID",
+      "STAYED"
+    ]
+  },
+  {
+    "pronounciation": " S T EY1 K",
+    "words": [
+      "STAKE",
+      "STEAK"
+    ]
+  },
+  {
+    "pronounciation": " S T EY1 K S",
+    "words": [
+      "STAKES",
+      "STEAKS"
+    ]
+  },
+  {
+    "pronounciation": " S T EY1 SH AH0 N EH2 R IY0",
+    "words": [
+      "STATIONARY",
+      "STATIONERY"
+    ]
+  },
+  {
+    "pronounciation": " S T IY1 L",
+    "words": [
+      "STEAL",
+      "STEEL"
+    ]
+  },
+  {
+    "pronounciation": " S T IY1 L Z",
+    "words": [
+      "STEALS",
+      "STEELS"
+    ]
+  },
+  {
+    "pronounciation": " S T R EY1 T",
+    "words": [
+      "STRAIGHT",
+      "STRAIT"
+    ]
+  },
+  {
+    "pronounciation": " S T R EY1 T S",
+    "words": [
+      "STRAIGHTS",
+      "STRAITS"
+    ]
+  },
+  {
+    "pronounciation": " S UW1 Z",
+    "words": [
+      "SOUS",
+      "SUES"
+    ]
+  },
+  {
+    "pronounciation": " S W EY1 D",
+    "words": [
+      "SUEDE",
+      "SWAYED"
+    ]
+  },
+  {
+    "pronounciation": " S W IY1 T",
+    "words": [
+      "SUITE",
+      "SWEET"
+    ]
+  },
+  {
+    "pronounciation": " S W IY1 T S",
+    "words": [
+      "SUITES",
+      "SWEETS"
+    ]
+  },
+  {
+    "pronounciation": " SH AA1 P",
+    "words": [
+      "SHOP",
+      "SHOPPE"
+    ]
+  },
+  {
+    "pronounciation": " SH AA1 P S",
+    "words": [
+      "SHOPPES",
+      "SHOPS"
+    ]
+  },
+  {
+    "pronounciation": " SH EY1 Z",
+    "words": [
+      "CHAISE",
+      "SHAYS"
+    ]
+  },
+  {
+    "pronounciation": " SH IH1 L IH0 NG",
+    "words": [
+      "SCHILLING",
+      "SHILLING"
+    ]
+  },
+  {
+    "pronounciation": " SH IH1 L IH0 NG Z",
+    "words": [
+      "SCHILLINGS",
+      "SHILLINGS"
+    ]
+  },
+  {
+    "pronounciation": " SH IH1 R",
+    "words": [
+      "SHEAR",
+      "SHEER"
+    ]
+  },
+  {
+    "pronounciation": " SH IY1 K",
+    "words": [
+      "CHIC",
+      "SHEIKH"
+    ]
+  },
+  {
+    "pronounciation": " SH OW1 N",
+    "words": [
+      "SHONE",
+      "SHOWN"
+    ]
+  },
+  {
+    "pronounciation": " SH UW1",
+    "words": [
+      "SHEW",
+      "SHOE",
+      "SHOO"
+    ]
+  },
+  {
+    "pronounciation": " SH UW1 T",
+    "words": [
+      "CHUTE",
+      "SHOOT"
+    ]
+  },
+  {
+    "pronounciation": " SH UW1 T S",
+    "words": [
+      "CHUTES",
+      "SHOOTS"
+    ]
+  },
+  {
+    "pronounciation": " T AA1 R T ER0",
+    "words": [
+      "TARTAR",
+      "TARTER"
+    ]
+  },
+  {
+    "pronounciation": " T AE1 K S",
+    "words": [
+      "TACKS",
+      "TAX"
+    ]
+  },
+  {
+    "pronounciation": " T AE1 K T",
+    "words": [
+      "TACKED",
+      "TACT"
+    ]
+  },
+  {
+    "pronounciation": " T AH0 B L OW1",
+    "words": [
+      "TABLEAU",
+      "TABLEAUX"
+    ]
+  },
+  {
+    "pronounciation": " T AH0 P AA1 G R AH0 F IY0",
+    "words": [
+      "TOPOGRAPHY",
+      "TYPOGRAPHY"
+    ]
+  },
+  {
+    "pronounciation": " T AH1 K S",
+    "words": [
+      "TUCKS",
+      "TUX"
+    ]
+  },
+  {
+    "pronounciation": " T AH1 N",
+    "words": [
+      "TON",
+      "TONNE"
+    ]
+  },
+  {
+    "pronounciation": " T AH1 N Z",
+    "words": [
+      "TONNES",
+      "TONS"
+    ]
+  },
+  {
+    "pronounciation": " T AO1 K IY0",
+    "words": [
+      "TALKIE",
+      "TALKY"
+    ]
+  },
+  {
+    "pronounciation": " T AO1 R",
+    "words": [
+      "TOR",
+      "TORE"
+    ]
+  },
+  {
+    "pronounciation": " T AO1 R T",
+    "words": [
+      "TORT",
+      "TORTE"
+    ]
+  },
+  {
+    "pronounciation": " T AO1 T",
+    "words": [
+      "TAUGHT",
+      "TAUT"
+    ]
+  },
+  {
+    "pronounciation": " T AY1 D",
+    "words": [
+      "TIDE",
+      "TIED"
+    ]
+  },
+  {
+    "pronounciation": " T AY1 T AH0 N",
+    "words": [
+      "TIGHTEN",
+      "TITAN"
+    ]
+  },
+  {
+    "pronounciation": " T AY1 T AH0 N Z",
+    "words": [
+      "TIGHTENS",
+      "TITANS"
+    ]
+  },
+  {
+    "pronounciation": " T EH1 N ER0",
+    "words": [
+      "TENNER",
+      "TENOR"
+    ]
+  },
+  {
+    "pronounciation": " T EH1 R IY0",
+    "words": [
+      "TARRY",
+      "TERRY"
+    ]
+  },
+  {
+    "pronounciation": " T ER1 N Z",
+    "words": [
+      "TERN",
+      "TERNS",
+      "TURNS"
+    ]
+  },
+  {
+    "pronounciation": " T EY1 L",
+    "words": [
+      "TAIL",
+      "TALE"
+    ]
+  },
+  {
+    "pronounciation": " T EY1 L Z",
+    "words": [
+      "TAILS",
+      "TALES"
+    ]
+  },
+  {
+    "pronounciation": " T IH1 K",
+    "words": [
+      "TIC",
+      "TICK"
+    ]
+  },
+  {
+    "pronounciation": " T IH1 K S",
+    "words": [
+      "TICKS",
+      "TICS"
+    ]
+  },
+  {
+    "pronounciation": " T IH1 L",
+    "words": [
+      "TIL",
+      "TILL"
+    ]
+  },
+  {
+    "pronounciation": " T IH1 M B ER0",
+    "words": [
+      "TIMBER",
+      "TIMBRE"
+    ]
+  },
+  {
+    "pronounciation": " T IY1",
+    "words": [
+      "TEA",
+      "TEE"
+    ]
+  },
+  {
+    "pronounciation": " T IY1 M",
+    "words": [
+      "TEAM",
+      "TEEM"
+    ]
+  },
+  {
+    "pronounciation": " T IY1 M IH0 NG",
+    "words": [
+      "TEAMING",
+      "TEEMING"
+    ]
+  },
+  {
+    "pronounciation": " T IY1 M Z",
+    "words": [
+      "TEAMS",
+      "TEEMS"
+    ]
+  },
+  {
+    "pronounciation": " T IY1 Z",
+    "words": [
+      "TEAS",
+      "TEASE",
+      "TEES"
+    ]
+  },
+  {
+    "pronounciation": " T OW1",
+    "words": [
+      "TOE",
+      "TOW"
+    ]
+  },
+  {
+    "pronounciation": " T OW1 D",
+    "words": [
+      "TOAD",
+      "TOED",
+      "TOWED"
+    ]
+  },
+  {
+    "pronounciation": " T OW1 L",
+    "words": [
+      "TOLE",
+      "TOLL"
+    ]
+  },
+  {
+    "pronounciation": " T OW1 L D",
+    "words": [
+      "TOLD",
+      "TOLLED"
+    ]
+  },
+  {
+    "pronounciation": " T OW1 Z",
+    "words": [
+      "TOES",
+      "TOWS"
+    ]
+  },
+  {
+    "pronounciation": " T R AE1 K T",
+    "words": [
+      "TRACKED",
+      "TRACT"
+    ]
+  },
+  {
+    "pronounciation": " T R EY1",
+    "words": [
+      "TRAY",
+      "TREY"
+    ]
+  },
+  {
+    "pronounciation": " T R UW1 P",
+    "words": [
+      "TROOP",
+      "TROUPE"
+    ]
+  },
+  {
+    "pronounciation": " T R UW1 P S",
+    "words": [
+      "TROOPS",
+      "TROUPES"
+    ]
+  },
+  {
+    "pronounciation": " T UW1",
+    "words": [
+      "TO",
+      "TOO",
+      "TWO"
+    ]
+  },
+  {
+    "pronounciation": " TH R OW1 N",
+    "words": [
+      "THRONE",
+      "THROWN"
+    ]
+  },
+  {
+    "pronounciation": " TH R OW1 Z",
+    "words": [
+      "THROES",
+      "THROWS"
+    ]
+  },
+  {
+    "pronounciation": " TH R UW1",
+    "words": [
+      "THREW",
+      "THROUGH",
+      "THRU"
+    ]
+  },
+  {
+    "pronounciation": " V AY1 S",
+    "words": [
+      "VICE",
+      "VISE"
+    ]
+  },
+  {
+    "pronounciation": " V AY1 T AH0",
+    "words": [
+      "VITA",
+      "VITAE"
+    ]
+  },
+  {
+    "pronounciation": " V EH1 R IY0",
+    "words": [
+      "VARY",
+      "VERY"
+    ]
+  },
+  {
+    "pronounciation": " V EY1 L",
+    "words": [
+      "VALE",
+      "VEIL"
+    ]
+  },
+  {
+    "pronounciation": " V EY1 L Z",
+    "words": [
+      "VALES",
+      "VEILS"
+    ]
+  },
+  {
+    "pronounciation": " V EY1 N",
+    "words": [
+      "VAIN",
+      "VANE",
+      "VEIN"
+    ]
+  },
+  {
+    "pronounciation": " V EY1 N Z",
+    "words": [
+      "VANES",
+      "VEINS"
+    ]
+  },
+  {
+    "pronounciation": " W AA1 N AH0 B IY2 Z",
+    "words": [
+      "WANNABEES",
+      "WANNABES"
+    ]
+  },
+  {
+    "pronounciation": " W AE1 K",
+    "words": [
+      "WACK",
+      "WHACK"
+    ]
+  },
+  {
+    "pronounciation": " W AE1 K ER0",
+    "words": [
+      "WACKER",
+      "WHACKER"
+    ]
+  },
+  {
+    "pronounciation": " W AE1 K S",
+    "words": [
+      "WAX",
+      "WHACKS"
+    ]
+  },
+  {
+    "pronounciation": " W AH1 N",
+    "words": [
+      "ONE",
+      "WON"
+    ]
+  },
+  {
+    "pronounciation": " W AO1 R",
+    "words": [
+      "WAR",
+      "WORE"
+    ]
+  },
+  {
+    "pronounciation": " W AO1 R N",
+    "words": [
+      "WARN",
+      "WORN"
+    ]
+  },
+  {
+    "pronounciation": " W AY1 L",
+    "words": [
+      "WHILE",
+      "WILE"
+    ]
+  },
+  {
+    "pronounciation": " W AY1 L Z",
+    "words": [
+      "WHILES",
+      "WILES"
+    ]
+  },
+  {
+    "pronounciation": " W AY1 N",
+    "words": [
+      "WHINE",
+      "WINE"
+    ]
+  },
+  {
+    "pronounciation": " W AY1 N IH0 NG",
+    "words": [
+      "WHINING",
+      "WINING"
+    ]
+  },
+  {
+    "pronounciation": " W AY1 N Z",
+    "words": [
+      "WHINES",
+      "WINES"
+    ]
+  },
+  {
+    "pronounciation": " W AY1 T",
+    "words": [
+      "WHITE",
+      "WIGHT"
+    ]
+  },
+  {
+    "pronounciation": " W EH1 DH ER0",
+    "words": [
+      "WEATHER",
+      "WHETHER"
+    ]
+  },
+  {
+    "pronounciation": " W EH1 N",
+    "words": [
+      "WEN",
+      "WHEN"
+    ]
+  },
+  {
+    "pronounciation": " W EH1 R",
+    "words": [
+      "WARE",
+      "WEAR",
+      "WHERE"
+    ]
+  },
+  {
+    "pronounciation": " W EH1 R AH0 L IY0",
+    "words": [
+      "WARILY",
+      "WEARILY"
+    ]
+  },
+  {
+    "pronounciation": " W EH1 R IY0",
+    "words": [
+      "WARY",
+      "WHERRY"
+    ]
+  },
+  {
+    "pronounciation": " W EH1 R Z",
+    "words": [
+      "WARES",
+      "WEARS"
+    ]
+  },
+  {
+    "pronounciation": " W EH1 T",
+    "words": [
+      "WET",
+      "WHET"
+    ]
+  },
+  {
+    "pronounciation": " W ER1 L",
+    "words": [
+      "WHIRL",
+      "WHORL"
+    ]
+  },
+  {
+    "pronounciation": " W ER1 L D",
+    "words": [
+      "WHIRLED",
+      "WORLD"
+    ]
+  },
+  {
+    "pronounciation": " W ER1 S T",
+    "words": [
+      "WORST",
+      "WURST"
+    ]
+  },
+  {
+    "pronounciation": " W EY1",
+    "words": [
+      "WAY",
+      "WEIGH",
+      "WHEY"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 D",
+    "words": [
+      "WADE",
+      "WEIGHED"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 L",
+    "words": [
+      "WAIL",
+      "WALE",
+      "WHALE"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 L IH0 NG",
+    "words": [
+      "WAILING",
+      "WHALING"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 L Z",
+    "words": [
+      "WAILS",
+      "WALES",
+      "WHALES"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 N",
+    "words": [
+      "WAIN",
+      "WANE"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 S T",
+    "words": [
+      "WAIST",
+      "WASTE"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 S T S",
+    "words": [
+      "WAISTS",
+      "WASTES"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 T",
+    "words": [
+      "WAIT",
+      "WEIGHT"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 T IH0 D",
+    "words": [
+      "WAITED",
+      "WEIGHTED"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 T IH0 NG",
+    "words": [
+      "WAITING",
+      "WEIGHTING"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 T S",
+    "words": [
+      "WAITS",
+      "WEIGHTS"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 V",
+    "words": [
+      "WAIVE",
+      "WAVE"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 V D",
+    "words": [
+      "WAIVED",
+      "WAVED"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 V ER0",
+    "words": [
+      "WAIVER",
+      "WAVER"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 V IH0 NG",
+    "words": [
+      "WAIVING",
+      "WAVING"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 V Z",
+    "words": [
+      "WAIVES",
+      "WAVES"
+    ]
+  },
+  {
+    "pronounciation": " W EY1 Z",
+    "words": [
+      "WAYS",
+      "WEIGHS"
+    ]
+  },
+  {
+    "pronounciation": " W IH1 CH",
+    "words": [
+      "WHICH",
+      "WITCH"
+    ]
+  },
+  {
+    "pronounciation": " W IH1 DH ER0",
+    "words": [
+      "WHITHER",
+      "WITHER"
+    ]
+  },
+  {
+    "pronounciation": " W IH1 R IY0",
+    "words": [
+      "WEARY",
+      "WIRY"
+    ]
+  },
+  {
+    "pronounciation": " W IH1 T",
+    "words": [
+      "WHIT",
+      "WIT"
+    ]
+  },
+  {
+    "pronounciation": " W IH1 Z",
+    "words": [
+      "WHIZ",
+      "WIZ"
+    ]
+  },
+  {
+    "pronounciation": " W IY1",
+    "words": [
+      "WE",
+      "WEE"
+    ]
+  },
+  {
+    "pronounciation": " W IY1 K",
+    "words": [
+      "WEAK",
+      "WEEK"
+    ]
+  },
+  {
+    "pronounciation": " W IY1 K L IY0",
+    "words": [
+      "WEAKLY",
+      "WEEKLY"
+    ]
+  },
+  {
+    "pronounciation": " W IY1 L D",
+    "words": [
+      "WHEELED",
+      "WIELD"
+    ]
+  },
+  {
+    "pronounciation": " W OW1",
+    "words": [
+      "WHOA",
+      "WOE"
+    ]
+  },
+  {
+    "pronounciation": " W UH1 D",
+    "words": [
+      "WOOD",
+      "WOULD"
+    ]
+  },
+  {
+    "pronounciation": " W UW1",
+    "words": [
+      "WHEW",
+      "WOO"
+    ]
+  },
+  {
+    "pronounciation": " Y AH1 K",
+    "words": [
+      "YUCK",
+      "YUK"
+    ]
+  },
+  {
+    "pronounciation": " Y AO1 R",
+    "words": [
+      "YORE",
+      "YOUR"
+    ]
+  },
+  {
+    "pronounciation": " Y OW1 K",
+    "words": [
+      "YOKE",
+      "YOLK"
+    ]
+  },
+  {
+    "pronounciation": " Y OW1 K S",
+    "words": [
+      "YOKES",
+      "YOLKS"
+    ]
+  },
+  {
+    "pronounciation": " Y UW1",
+    "words": [
+      "EWE",
+      "YEW",
+      "YOU"
+    ]
+  },
+  {
+    "pronounciation": " Y UW1 S",
+    "words": [
+      "USE",
+      "YOUS"
+    ]
+  }
+]

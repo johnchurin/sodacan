@@ -59,6 +59,7 @@
   .word:hover .tip, .word:focus .tip { display: block; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
+<script src="../fullscreen.js" defer></script>
 </head>
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
@@ -265,5 +266,6 @@
     })
     .catch(() => { $("status").textContent = "Sorry — the word list couldn't be loaded. Please refresh the page."; });
 </script>
+<footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>
 </body>
 </html>

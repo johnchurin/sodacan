@@ -4,7 +4,7 @@
 }
 * { box-sizing: border-box; }
 body {
-  margin: 0; min-height: 100vh;
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   background: radial-gradient(circle at top, #e6f4ff, var(--bg) 60%);
   color: var(--text);
@@ -166,3 +166,11 @@ main {
 .deck-slide.title .emoji-row { margin-top: auto; padding-bottom: 4cqw; display: flex; justify-content: space-around; font-size: 6cqw; }
 .slideshow:fullscreen .deck-slide { width: min(100%, calc((100vh - 7rem) * 16 / 9)); margin: 0 auto; border: 0; }
 .page .deck-body code { font: .95em ui-monospace, Menlo, Consolas, monospace; background: #eef4fb; padding: .1cqw .6cqw; border-radius: .5cqw; }
+
+/* Page sections fill the width of the column layout (max-width still applies) */
+body > * { width: 100%; }
+
+/* Contact footer on every page */
+.site-footer { margin-top: auto; text-align: center; padding: 1.5rem 1rem 2rem; color: var(--muted); font-size: 1.05rem; }
+.site-footer a { color: #1d5f9e; font-weight: 600; }
+.site-footer a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }

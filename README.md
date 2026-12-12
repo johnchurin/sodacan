@@ -9,9 +9,12 @@ public/                 the deployed site
   programming/          Programming for Seniors
   games/                Games for Seniors menu  (sodacan.io/games/)
     games.js            game registry
+    fullscreen.js       adds the "Full screen" button to a game page's navbar
     snake/              Snake (plain HTML/JS)
     compound-words/     Compound Words (words.json from johnchurin/compound_words)
     rhyming-words/      Rhyming Words (rhyme_words.json from johnchurin/rhymes)
+    nymwords/           NymWords (nymwords.json from johnchurin/nymwords)
+    homonyms/           Homonyms (homonyms.json from johnchurin/homonyms)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
 chicktionary/           Chicktionary source (Angular)
 slides/                 original slide decks (not deployed)
@@ -52,6 +55,24 @@ Chicktionary's dictionary.
 [johnchurin/rhymes](https://github.com/johnchurin/rhymes), whose README describes the game.
 To refresh it, copy the latest `rhyme_words.json` from that repo into the game folder.
 The game only picks seed words with at least 10 rhymes (`MIN_RHYMES` in the page).
+
+## NymWords
+
+`public/games/nymwords/nymwords.json` comes from
+[johnchurin/nymwords](https://github.com/johnchurin/nymwords), whose README describes the game.
+To refresh it, copy the latest `nymwords.json` from that repo into the game folder.
+The game only picks words of at least 4 letters (`MIN_LENGTH` in the page) that have a definition.
+
+## Homonyms
+
+`public/games/homonyms/homonyms.json` comes from
+[johnchurin/homonyms](https://github.com/johnchurin/homonyms), whose README describes the game.
+To refresh it, copy the latest `homonyms.json` from that repo into the game folder, then
+rebuild the hover definitions from Chicktionary's dictionary:
+
+```bash
+python3 tools/homonyms_defs.py   # writes public/games/homonyms/definitions.json
+```
 
 ## Slide shows
 
