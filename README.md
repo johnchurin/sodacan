@@ -9,6 +9,7 @@ public/                 the deployed site
   programming/          Programming for Seniors
   games/                Games for Seniors menu  (sodacan.io/games/)
     games.js            game registry
+    fullscreen.js       adds the "Full screen" button to a game page's navbar
     snake/              Snake (plain HTML/JS)
     compound-words/     Compound Words (words.json from johnchurin/compound_words)
     rhyming-words/      Rhyming Words (rhyme_words.json from johnchurin/rhymes)
