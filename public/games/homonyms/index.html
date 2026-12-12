@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="stylesheet" href="../../style.css">
+<title>Homonyms</title>
+<style>
+  /* Large text throughout: designed to be played by a group around one screen. */
+  .hw { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1.5rem 3rem; }
+  .hw h1 { margin: 0 0 .5rem; font-size: 2.2rem; }
+  .hw .intro { color: var(--muted); font-size: 1.3rem; margin: 0 0 1.25rem; }
+  .btn {
+    font-size: 1.3rem; font-weight: 700; padding: .7rem 1.6rem; border-radius: 12px; cursor: pointer;
+    border: 2px solid #1d5f9e; background: #1d5f9e; color: #fff;
+  }
+  .btn.alt { background: transparent; color: #1d5f9e; }
+  .btn:disabled { opacity: .35; cursor: default; }
+  .btn:focus-visible, .hw input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .seed { margin: 1.25rem 0 .25rem; font-size: 1.4rem; color: var(--muted); }
+  .seed strong { display: inline-block; margin-left: .4rem; font: 800 2.6rem ui-monospace, Menlo, Consolas, monospace;
+    letter-spacing: .12em; color: #1e3a5f; vertical-align: middle; }
+  .status { font-size: 1.25rem; font-weight: 700; margin: .25rem 0 0; min-height: 1.5em; }
+  .status.win { color: #1f7a3a; }
+  .panel {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(18,50,74,.08); padding: 1.25rem 1.5rem; margin-top: 1.25rem;
+  }
+  .panel h2 { margin: 0 0 .9rem; font-size: 1.4rem; }
+  .guess-row { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; }
+  .hw input {
+    flex: 1 1 260px; font: 700 1.5rem ui-monospace, Menlo, Consolas, monospace; letter-spacing: .1em;
+    text-transform: uppercase; padding: .6rem .9rem; border: 2px solid var(--border); border-radius: 12px;
+  }
+  .feedback { margin: .7rem 0 0; min-height: 1.5em; font-size: 1.2rem; font-weight: 700; }
+  .feedback.ok { color: #1f7a3a; } .feedback.miss { color: #a33; }
+  .tiles { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .tile {
+    font: 700 1.45rem ui-monospace, Menlo, Consolas, monospace; letter-spacing: .25em;
+    padding: .4rem .5rem .4rem .75rem; border-radius: 10px; border: 2px solid var(--border); background: #f3f8fd;
+  }
+  .tile.found { background: #dff3e5; border-color: #8fcf9f; color: #155d2c; }
+  .tile.revealed { background: #fff4d6; border-color: #e6c66b; color: #6b5310; }
+  .tile.last { box-shadow: 0 0 0 3px #2b8be0; }
+  .misses .tile { background: #fbeaea; border-color: #e5b3b3; color: #8a2a2a; }
+  .none { color: var(--muted); font-style: italic; font-size: 1.15rem; }
+  .legend { margin: .9rem 0 0; color: var(--muted); font-size: 1rem; }
+  .legend span { display: inline-block; width: 1em; height: 1em; border-radius: 3px; vertical-align: -2px; margin: 0 .3rem 0 .8rem; }
+  /* Hover / focus definitions on visible words */
+  .tile.word { position: relative; cursor: help; }
+  .tile.word:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .tile .tip {
+    display: none; position: absolute; left: 0; top: calc(100% + .4rem); z-index: 5; width: max-content; max-width: 18rem;
+    background: #12324a; color: #fff; font: 400 1.05rem/1.4 system-ui, sans-serif; letter-spacing: normal;
+    padding: .5rem .7rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,.2);
+  }
+  .tile.word:hover .tip, .tile.word:focus .tip { display: block; }
+  .tiles.big .tile { font-size: 2rem; padding: .5rem .7rem .5rem 1rem; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+<script src="../fullscreen.js" defer></script>
+</head>
+<body>
+<nav class="navbar" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
+    <li><a href="../">Games for Seniors</a></li>
+    <li aria-current="page">Homonyms</li>
+  </ol>
+</nav>
+<div class="hw">
+  <h1>👂 Homonyms</h1>
+  <p class="intro">Homonyms are words that sound the same but are spelled differently, like BLUE and BLEW.
+    One word is shown — guess the hidden words that sound just like it. Hover over (or tap) a word to see what it means.</p>
+  <button class="btn" id="play" type="button" disabled>Loading…</button>
+
+  <div id="game" hidden>
+    <p class="status" id="status" aria-live="polite"></p>
+
+    <div class="panel">
+      <h2>Words that sound the same</h2>
+      <div class="tiles big" id="words"></div>
+      <p class="legend"><span style="background:#dff3e5;border:1px solid #8fcf9f"></span>guessed
+        <span style="background:#fff4d6;border:1px solid #e6c66b"></span>revealed</p>
+    </div>
+
+    <div class="panel">
+      <form class="guess-row" id="guess-form" autocomplete="off">
+        <label class="sr" for="guess">Your guess</label>
+        <input id="guess" spellcheck="false" autocapitalize="characters" maxlength="24" placeholder="Type a guess">
+        <button class="btn" type="submit">Guess</button>
+        <button class="btn alt" id="hint" type="button">Hint</button>
+        <button class="btn alt" id="reveal" type="button">Reveal All</button>
+      </form>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="panel misses">
+      <h2>Missed words</h2>
+      <div class="tiles" id="misses"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const $ = id => document.getElementById(id);
+  let sets = [], defs = {}, round = null;
+
+  // Clicking buttons or words with the mouse leaves the cursor in the guess box.
+  const keepFocus = el => el.addEventListener("mousedown", e => e.preventDefault());
+  ["hint", "reveal"].forEach(id => keepFocus($(id)));
+  function focusGuess() {
+    const box = $("guess");
+    if (!box.disabled) box.focus({ preventScroll: true }); else $("play").focus({ preventScroll: true });
+  }
+
+  function setFeedback(text, cls) { const f = $("feedback"); f.textContent = text; f.className = "feedback " + cls; }
+
+  function play() {
+    const words = sets[Math.floor(Math.random() * sets.length)].words;
+    const shown = Math.floor(Math.random() * words.length);   // the one word shown in the open
+    round = {
+      words: words.map((w, i) => ({ word: w, shown: 0, state: i === shown ? "given" : "hidden" })),   // given | hidden | found | revealed
+      misses: [],
+      last: null,
+    };
+    $("game").hidden = false;
+    $("play").textContent = "Play Again";
+    setFeedback("", "");
+    render();
+  }
+
+  function render() {
+    const list = $("words");
+    list.replaceChildren();
+    for (const w of round.words) {
+      const t = document.createElement("span");
+      t.className = "tile" + (["found", "revealed"].includes(w.state) ? " " + w.state : "") + (round.last === w.word ? " last" : "");
+      if (w.state === "hidden") {
+        t.textContent = w.word.slice(0, w.shown) + "_".repeat(w.word.length - w.shown);
+        t.setAttribute("aria-label", w.shown ? `starts with ${w.word.slice(0, w.shown)}, ${w.word.length} letters`
+                                             : `hidden ${w.word.length}-letter word`);
+      } else {
+        // Visible words show a short definition on hover, keyboard focus or tap.
+        t.classList.add("word");
+        t.tabIndex = 0;
+        t.textContent = w.word;
+        keepFocus(t);
+        const tip = document.createElement("span");
+        tip.className = "tip";
+        tip.setAttribute("role", "tooltip");
+        tip.textContent = defs[w.word] || "No definition available.";
+        t.append(tip);
+      }
+      list.append(t);
+    }
+    const m = $("misses");
+    m.replaceChildren();
+    if (!round.misses.length) m.innerHTML = '<span class="none">No missed words</span>';
+    else round.misses.forEach(w => { const t = document.createElement("span"); t.className = "tile"; t.textContent = w; m.append(t); });
+
+    const toFind = round.words.filter(w => w.state !== "given");
+    const found = toFind.filter(w => w.state === "found").length;
+    const left = toFind.filter(w => w.state === "hidden").length;
+    const st = $("status");
+    if (!left && found === toFind.length) {
+      st.textContent = "🎉 You win! You found " + (found === 1 ? "the homonym" : found === 2 ? "both homonyms" : `all ${found} homonyms`) + ". Press Play Again for a new round.";
+      st.className = "status win";
+    } else if (!left) {
+      st.textContent = (found ? `You found ${found} of ${toFind.length}. ` : "") + "The answers are shown in yellow. Press Play Again for a new round.";
+      st.className = "status";
+    } else {
+      st.textContent = `${left} hidden word${left === 1 ? "" : "s"} to find`;
+      st.className = "status";
+    }
+    $("guess").disabled = $("hint").disabled = $("reveal").disabled = !left;
+    focusGuess();
+  }
+
+  $("guess-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const box = $("guess");
+    const g = box.value.trim().toUpperCase().replace(/[^A-Z]/g, "");
+    box.value = "";
+    if (!g || !round) return;
+    const w = round.words.find(w => w.word === g);
+    round.last = null;
+    if (w && w.state === "given") setFeedback(`${g} is the word already shown — try one that sounds the same.`, "");
+    else if (w && w.state !== "hidden") setFeedback(`${g} is already showing.`, "");
+    else if (w) { w.state = "found"; round.last = g; setFeedback(`✔ Yes! ${g} sounds the same.`, "ok"); }
+    else {
+      if (!round.misses.includes(g)) round.misses.push(g);
+      setFeedback(`✘ ${g} isn't one of the hidden words.`, "miss");
+    }
+    render();
+  });
+
+  $("hint").addEventListener("click", () => {
+    const w = round.words.find(w => w.state === "hidden");   // first word still hidden
+    if (!w) return;
+    w.shown++;
+    if (w.shown >= w.word.length) { w.state = "revealed"; round.last = w.word; }
+    setFeedback("", "");
+    render();
+  });
+
+  $("reveal").addEventListener("click", () => {
+    for (const w of round.words) if (w.state === "hidden") w.state = "revealed";
+    round.last = null;
+    setFeedback("", "");
+    render();
+  });
+
+  $("play").addEventListener("click", play);
+
+  Promise.all([fetch("homonyms.json").then(r => r.json()), fetch("definitions.json").then(r => r.json())])
+    .then(([data, d]) => {
+      sets = data.filter(s => s.words.length >= 2);
+      defs = d;
+      $("play").textContent = "Play";
+      $("play").disabled = false;
+    }).catch(() => { $("play").textContent = "Couldn't load the word list — please refresh"; });
+</script>
+<footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>
+</body>
+</html>
