@@ -6,17 +6,21 @@ Source for https://sodacan.io.
 public/                 the deployed site
   index.html            landing page
   style.css             shared styles for the landing pages
+  fullscreen.js         adds the "Full screen" button to a game page's navbar
   programming/          Programming for Seniors
+  senior-moments/       Senior Moments menu  (sodacan.io/senior-moments/)
+    games.js            game registry (also links to Holyballs)
+    snake/              Snake (plain HTML/JS)
+    about/              About this Site (content from about-the-site.md)
   games/                Games for Seniors menu  (sodacan.io/games/)
     games.js            game registry
-    fullscreen.js       adds the "Full screen" button to a game page's navbar
-    snake/              Snake (plain HTML/JS)
     compound-words/     Compound Words (words.json from johnchurin/compound_words)
     rhyming-words/      Rhyming Words (rhyme_words.json from johnchurin/rhymes)
     nymwords/           NymWords (nymwords.json from johnchurin/nymwords)
     homonyms/           Homonyms (homonyms.json from johnchurin/homonyms)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
 chicktionary/           Chicktionary source (Angular)
+about-the-site.md       source text for the About this Site page (not deployed)
 slides/                 original slide decks (not deployed)
 tools/                  build scripts (not deployed)
 ```
@@ -26,12 +30,16 @@ Preview locally with `python3 -m http.server -d public` and open http://localhos
 
 ## Adding a game
 
-1. Create `public/games/<id>/index.html`.
-2. Register it in `public/games/games.js`:
+1. Create `public/games/<id>/index.html` (or `public/senior-moments/<id>/index.html`
+   for a just-for-fun game).
+2. Register it in that folder's `games.js`:
    ```js
    { id: "<id>", title: "My Game", description: "Short summary", emoji: "🎲" },
    ```
    Add `url: "https://..."` instead to link to a game hosted elsewhere.
+3. For a "Full screen" button, add `<script src="../../fullscreen.js" defer></script>` to the page's `<head>`.
+
+The old Snake address, `/games/snake/`, redirects to `/senior-moments/snake/` (see `firebase.json`).
 
 ## Compound Words
 

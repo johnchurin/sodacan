@@ -24,6 +24,18 @@
           }
         ]
       }
+    ],
+    "redirects": [
+      {
+        "source": "/games/snake",
+        "destination": "/senior-moments/snake/",
+        "type": 301
+      },
+      {
+        "source": "/games/snake/**",
+        "destination": "/senior-moments/snake/",
+        "type": 301
+      }
     ]
   }
 }

@@ -1,5 +1,5 @@
 // Adds a "Full screen" button to the right end of the navbar on game pages.
-// Include with <script src="../fullscreen.js" defer></script>.
+// Include with <script src="../../fullscreen.js" defer></script>.
 (() => {
   const root = document.documentElement;
   const request = root.requestFullscreen || root.webkitRequestFullscreen;

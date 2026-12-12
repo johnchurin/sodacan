@@ -12,6 +12,4 @@ window.GAMES = [
   { id: "rhyming-words", title: "Rhyming Words", description: "Guess all the words that rhyme with the seed word.", emoji: "🎶" },
   { id: "nymwords", title: "NymWords", description: "Guess the word from its definitions, synonyms and antonyms.", emoji: "📖" },
   { id: "homonyms", title: "Homonyms", description: "Guess the words that sound the same as the one shown.", emoji: "👂" },
-  { id: "holyballs", title: "Holyballs", description: "Push toys off of a table with a ball", emoji: "🎱", url: "https://holyballs.games" },
-  { id: "snake", title: "Snake", description: "Eat, grow, don't bite yourself.", emoji: "🐍" },
 ];
