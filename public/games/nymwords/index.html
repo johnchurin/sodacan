@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="stylesheet" href="../../style.css">
+<title>NymWords</title>
+<style>
+  /* Large text throughout: designed to be played by a group around one screen. */
+  .nw { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1.5rem 3rem; }
+  .nw h1 { margin: 0 0 .5rem; font-size: 2.2rem; }
+  .nw .intro { color: var(--muted); font-size: 1.3rem; margin: 0 0 1.25rem; }
+  .btn {
+    font-size: 1.3rem; font-weight: 700; padding: .7rem 1.6rem; border-radius: 12px; cursor: pointer;
+    border: 2px solid #1d5f9e; background: #1d5f9e; color: #fff;
+  }
+  .btn.alt { background: transparent; color: #1d5f9e; }
+  .btn:disabled { opacity: .35; cursor: default; }
+  .btn:focus-visible, .nw input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .clue-list { margin: 0; padding-left: 1.4rem; font-size: 1.3rem; line-height: 1.5; }
+  .clue-list li { margin: .2rem 0; }
+  .nyms { font-size: 1.3rem; line-height: 1.6; margin: 0; }
+  .blank { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; letter-spacing: .08em; white-space: nowrap; }
+  .seed { margin: 1.25rem 0 .25rem; font-size: 1.4rem; color: var(--muted); }
+  .seed strong { display: inline-block; margin-left: .4rem; font: 800 2.6rem ui-monospace, Menlo, Consolas, monospace;
+    letter-spacing: .12em; color: #1e3a5f; vertical-align: middle; }
+  .status { font-size: 1.25rem; font-weight: 700; margin: .25rem 0 0; min-height: 1.5em; }
+  .status.win { color: #1f7a3a; }
+  .panel {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(18,50,74,.08); padding: 1.25rem 1.5rem; margin-top: 1.25rem;
+  }
+  .panel h2 { margin: 0 0 .9rem; font-size: 1.4rem; }
+  .guess-row { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; }
+  .nw input {
+    flex: 1 1 260px; font: 700 1.5rem ui-monospace, Menlo, Consolas, monospace; letter-spacing: .1em;
+    text-transform: uppercase; padding: .6rem .9rem; border: 2px solid var(--border); border-radius: 12px;
+  }
+  .feedback { margin: .7rem 0 0; min-height: 1.5em; font-size: 1.2rem; font-weight: 700; }
+  .feedback.ok { color: #1f7a3a; } .feedback.miss { color: #a33; }
+  .tiles { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .tile {
+    font: 700 1.45rem ui-monospace, Menlo, Consolas, monospace; letter-spacing: .25em;
+    padding: .4rem .5rem .4rem .75rem; border-radius: 10px; border: 2px solid var(--border); background: #f3f8fd;
+  }
+  .tile.found { background: #dff3e5; border-color: #8fcf9f; color: #155d2c; }
+  .tile.revealed { background: #fff4d6; border-color: #e6c66b; color: #6b5310; }
+  .tile.last { box-shadow: 0 0 0 3px #2b8be0; }
+  .misses .tile { background: #fbeaea; border-color: #e5b3b3; color: #8a2a2a; }
+  .none { color: var(--muted); font-style: italic; font-size: 1.15rem; }
+  .legend { margin: .9rem 0 0; color: var(--muted); font-size: 1rem; }
+  .legend span { display: inline-block; width: 1em; height: 1em; border-radius: 3px; vertical-align: -2px; margin: 0 .3rem 0 .8rem; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<nav class="navbar" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
+    <li><a href="../">Games for Seniors</a></li>
+    <li aria-current="page">NymWords</li>
+  </ol>
+</nav>
+<div class="nw">
+  <h1>📖 NymWords</h1>
+  <p class="intro">Guess the hidden word from its definitions, synonyms (words that mean the same) and antonyms (words that mean the opposite).</p>
+  <button class="btn" id="next" type="button" disabled>Loading…</button>
+
+  <div id="game" hidden>
+    <p class="seed">The word is: <strong id="word"></strong></p>
+    <p class="status" id="status" aria-live="polite"></p>
+
+    <div class="panel">
+      <form class="guess-row" id="guess-form" autocomplete="off">
+        <label class="sr" for="guess">Your guess</label>
+        <input id="guess" spellcheck="false" autocapitalize="characters" maxlength="24" placeholder="Enter your guess">
+        <button class="btn" type="submit">Guess</button>
+        <button class="btn alt" id="hint" type="button">Hint</button>
+        <button class="btn alt" id="reveal" type="button">Show Answer</button>
+      </form>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="panel" id="defs-panel">
+      <h2>Definitions and examples</h2>
+      <ul class="clue-list" id="defs"></ul>
+    </div>
+
+    <div class="panel" id="syn-panel">
+      <h2>Synonyms</h2>
+      <p class="nyms" id="syns"></p>
+    </div>
+
+    <div class="panel" id="ant-panel">
+      <h2>Antonyms</h2>
+      <p class="nyms" id="ants"></p>
+    </div>
+
+    <div class="panel misses">
+      <h2>Missed words</h2>
+      <div class="tiles" id="misses"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const MIN_LENGTH = 4;   // skip very short words
+  const $ = id => document.getElementById(id);
+  let entries = [], round = null;
+
+  // Clicking buttons with the mouse leaves the cursor in the guess box.
+  for (const id of ["hint", "reveal"]) $(id).addEventListener("mousedown", e => e.preventDefault());
+  function focusGuess() {
+    const box = $("guess");
+    if (!box.disabled) box.focus({ preventScroll: true }); else $("next").focus({ preventScroll: true });
+  }
+
+  function setFeedback(text, cls) { const f = $("feedback"); f.textContent = text; f.className = "feedback " + cls; }
+
+  // The word as "A _ _ _ _" — revealed letters, then blanks.
+  function pattern() {
+    const w = round.entry.word;
+    if (round.state !== "playing") return w.split("").join(" ");
+    return w.split("").map((c, i) => i < round.shown ? c : "_").join(" ");
+  }
+
+  // Put text into an element, showing the hidden word's blanks (a run of "_" as long as
+  // the word) as the current pattern, so hints and the answer appear in the clues too.
+  function fillText(el, text) {
+    el.replaceChildren();
+    const n = round.entry.word.length;
+    text.split(/(_+)/).forEach((part, i) => {
+      if (i % 2 === 0) { if (part) el.append(part); return; }
+      const s = document.createElement("span");
+      s.className = "blank";
+      s.textContent = part.length === n ? pattern() : part.split("").join(" ");
+      if (part.length === n) s.setAttribute("aria-label", round.state === "playing" ? "the hidden word" : round.entry.word);
+      el.append(s);
+    });
+  }
+
+  function fillList(el, items) {
+    el.replaceChildren();
+    items.forEach((t, i) => {
+      const s = document.createElement("span");
+      fillText(s, t);
+      el.append(s, i < items.length - 1 ? ", " : "");
+    });
+  }
+
+  function nextWord() {
+    const entry = entries[Math.floor(Math.random() * entries.length)];
+    round = { entry, shown: 0, misses: [], state: "playing" };   // state: playing | won | revealed
+    $("game").hidden = false;
+    $("next").textContent = "Next Word";
+    setFeedback("", "");
+    render();
+  }
+
+  function render() {
+    const e = round.entry;
+    $("word").textContent = pattern();
+    $("word").setAttribute("aria-label", round.state === "playing"
+      ? (round.shown ? `starts with ${e.word.slice(0, round.shown)}, ${e.word.length} letters` : `hidden ${e.word.length}-letter word`)
+      : e.word);
+
+    const defs = $("defs");
+    defs.replaceChildren();
+    for (const d of e.desc) { const li = document.createElement("li"); fillText(li, d); defs.append(li); }
+    $("defs-panel").hidden = !e.desc.length;
+    fillList($("syns"), e.synonyms);
+    $("syn-panel").hidden = !e.synonyms.length;
+    fillList($("ants"), e.antonyms);
+    $("ant-panel").hidden = !e.antonyms.length;
+
+    const m = $("misses");
+    m.replaceChildren();
+    if (!round.misses.length) m.innerHTML = '<span class="none">No missed words</span>';
+    else round.misses.forEach(w => { const t = document.createElement("span"); t.className = "tile"; t.textContent = w; m.append(t); });
+
+    const st = $("status");
+    if (round.state === "won") { st.textContent = `🎉 Yes! The word is ${e.word}. Press Next Word to play again.`; st.className = "status win"; }
+    else if (round.state === "revealed") { st.textContent = `The word was ${e.word}. Press Next Word to play again.`; st.className = "status"; }
+    else { st.textContent = `${e.word.length} letters`; st.className = "status"; }
+
+    $("guess").disabled = $("hint").disabled = $("reveal").disabled = round.state !== "playing";
+    focusGuess();
+  }
+
+  $("guess-form").addEventListener("submit", ev => {
+    ev.preventDefault();
+    const box = $("guess");
+    const g = box.value.trim().toUpperCase().replace(/[^A-Z]/g, "");
+    box.value = "";
+    if (!g || !round || round.state !== "playing") return;
+    if (g === round.entry.word) { round.state = "won"; setFeedback("", ""); }
+    else {
+      if (!round.misses.includes(g)) round.misses.push(g);
+      setFeedback(`✘ ${g} isn't the word. Try again!`, "miss");
+    }
+    render();
+  });
+
+  $("hint").addEventListener("click", () => {
+    if (!round || round.state !== "playing") return;
+    round.shown++;
+    if (round.shown >= round.entry.word.length) round.state = "revealed";
+    setFeedback("", "");
+    render();
+  });
+
+  $("reveal").addEventListener("click", () => {
+    if (!confirm("Are you sure you want to see the answer? This ends the round.")) return focusGuess();
+    round.state = "revealed";
+    setFeedback("", "");
+    render();
+  });
+
+  $("next").addEventListener("click", nextWord);
+
+  fetch("nymwords.json").then(r => r.json()).then(data => {
+    // Only words long enough to be interesting that have at least one definition.
+    entries = data.filter(e => /^[A-Z]+$/.test(e.word) && e.word.length >= MIN_LENGTH && e.desc.length);
+    $("next").textContent = "Next Word";
+    $("next").disabled = false;
+  }).catch(() => { $("next").textContent = "Couldn't load the word list — please refresh"; });
+</script>
+<footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>
+</body>
+</html>

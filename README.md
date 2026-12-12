@@ -12,6 +12,7 @@ public/                 the deployed site
     snake/              Snake (plain HTML/JS)
     compound-words/     Compound Words (words.json from johnchurin/compound_words)
     rhyming-words/      Rhyming Words (rhyme_words.json from johnchurin/rhymes)
+    nymwords/           NymWords (nymwords.json from johnchurin/nymwords)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
 chicktionary/           Chicktionary source (Angular)
 slides/                 original slide decks (not deployed)
@@ -52,6 +53,13 @@ Chicktionary's dictionary.
 [johnchurin/rhymes](https://github.com/johnchurin/rhymes), whose README describes the game.
 To refresh it, copy the latest `rhyme_words.json` from that repo into the game folder.
 The game only picks seed words with at least 10 rhymes (`MIN_RHYMES` in the page).
+
+## NymWords
+
+`public/games/nymwords/nymwords.json` comes from
+[johnchurin/nymwords](https://github.com/johnchurin/nymwords), whose README describes the game.
+To refresh it, copy the latest `nymwords.json` from that repo into the game folder.
+The game only picks words of at least 4 letters (`MIN_LENGTH` in the page) that have a definition.
 
 ## Slide shows
 
