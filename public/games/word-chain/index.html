@@ -140,8 +140,7 @@
     const c = chains[Math.floor(Math.random() * chains.length)];
     const last = c.chain.length - 1;
     round = {
-      // Hidden words start with their first letter showing (except one-letter words, which would give the answer away).
-      words: c.chain.map((w, i) => ({ word: w, shown: w.length > 1 ? 1 : 0, state: i === 0 || i === last ? "end" : "hidden" })),   // end | hidden | found | revealed
+      words: c.chain.map((w, i) => ({ word: w, shown: 0, state: i === 0 || i === last ? "end" : "hidden" })),   // end | hidden | found | revealed
       phrases: c.phrases.map(p => p.toLowerCase()),
       misses: [],
       last: null,
