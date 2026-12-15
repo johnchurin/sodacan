@@ -18,6 +18,7 @@ public/                 the deployed site
     rhyming-words/      Rhyming Words (rhyme_words.json from johnchurin/rhymes)
     nymwords/           NymWords (nymwords.json from johnchurin/nymwords)
     homonyms/           Homonyms (homonyms.json from johnchurin/homonyms)
+    word-chain/         Word Chain (chains.json from johnchurin/word_chain)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
 chicktionary/           Chicktionary source (Angular)
 about-the-site.md       source text for the About this Site page (not deployed)
@@ -81,6 +82,13 @@ rebuild the hover definitions from Chicktionary's dictionary:
 ```bash
 python3 tools/homonyms_defs.py   # writes public/games/homonyms/definitions.json
 ```
+
+## Word Chain
+
+`public/games/word-chain/chains.json` comes from
+[johnchurin/word_chain](https://github.com/johnchurin/word_chain), whose README describes the game.
+To refresh it, copy the latest `chains.json` from that repo into the game folder.
+Hover definitions are looked up live from [dictionaryapi.dev](https://dictionaryapi.dev/).
 
 ## Slide shows
 

@@ -12,4 +12,5 @@ window.GAMES = [
   { id: "rhyming-words", title: "Rhyming Words", description: "Guess all the words that rhyme with the seed word.", emoji: "🎶" },
   { id: "nymwords", title: "NymWords", description: "Guess the word from its definitions, synonyms and antonyms.", emoji: "📖" },
   { id: "homonyms", title: "Homonyms", description: "Guess the words that sound the same as the one shown.", emoji: "👂" },
+  { id: "word-chain", title: "Word Chain", description: "Find the hidden words that link a chain of compound words and phrases.", emoji: "🔗" },
 ];
