@@ -7,6 +7,7 @@ public/                 the deployed site
   index.html            landing page
   style.css             shared styles for the landing pages
   fullscreen.js         adds the "Full screen" button to a game page's navbar
+  define.js             dictionaryapi.dev definitions in a tooltip (Rhyming Words, Word Chain)
   programming/          Programming for Seniors
   senior-moments/       Senior Moments menu  (sodacan.io/senior-moments/)
     games.js            game registry (also links to Holyballs)

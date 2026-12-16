@@ -50,6 +50,7 @@
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 <script src="../../fullscreen.js" defer></script>
+<script src="../../define.js"></script>
 </head>
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
@@ -61,7 +62,7 @@
 </nav>
 <div class="rw">
   <h1>🎶 Rhyming Words</h1>
-  <p class="intro">Guess the words that rhyme with the seed word.</p>
+  <p class="intro">Guess the words that rhyme with the seed word. Hover over (or tap) a word to see what it means.</p>
   <button class="btn" id="next" type="button" disabled>Loading…</button>
 
   <div id="game" hidden>
@@ -116,13 +117,18 @@
     $("game").hidden = false;
     $("next").textContent = "Next Word";
     setFeedback("", "");
+    hideDefinition();
     render();
   }
 
   function setFeedback(text, cls) { const f = $("feedback"); f.textContent = text; f.className = "feedback " + cls; }
 
   function render() {
-    $("seed").textContent = round.seed;
+    // The seed word and every visible rhyme show a definition from dictionaryapi.dev.
+    const seed = document.createElement("span");
+    seed.textContent = round.seed;
+    defineOnHover(seed, round.seed);
+    $("seed").replaceChildren(seed);
     const list = $("words");
     list.replaceChildren();
     for (const w of round.words) {
@@ -132,7 +138,7 @@
         t.textContent = w.word.slice(0, w.shown) + "_".repeat(w.word.length - w.shown);
         t.setAttribute("aria-label", w.shown ? `starts with ${w.word.slice(0, w.shown)}, ${w.word.length} letters`
                                              : `hidden ${w.word.length}-letter word`);
-      } else t.textContent = w.word;
+      } else { t.textContent = w.word; defineOnHover(t, w.word); }
       list.append(t);
     }
     const m = $("misses");
