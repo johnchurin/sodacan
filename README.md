@@ -7,7 +7,7 @@ public/                 the deployed site
   index.html            landing page
   style.css             shared styles for the landing pages
   fullscreen.js         adds the "Full screen" button to a game page's navbar
-  define.js             dictionaryapi.dev definitions in a tooltip (Rhyming Words, Word Chain)
+  define.js             dictionaryapi.dev definitions in a tooltip (Rhyming Words, Homonyms, Word Chain)
   programming/          Programming for Seniors
   senior-moments/       Senior Moments menu  (sodacan.io/senior-moments/)
     games.js            game registry (also links to Holyballs)
@@ -80,12 +80,8 @@ The game only picks words of at least 4 letters (`MIN_LENGTH` in the page) that 
 
 `public/games/homonyms/homonyms.json` comes from
 [johnchurin/homonyms](https://github.com/johnchurin/homonyms), whose README describes the game.
-To refresh it, copy the latest `homonyms.json` from that repo into the game folder, then
-rebuild the hover definitions from Chicktionary's dictionary:
-
-```bash
-python3 tools/homonyms_defs.py   # writes public/games/homonyms/definitions.json
-```
+To refresh it, copy the latest `homonyms.json` from that repo into the game folder.
+Hover definitions are looked up live from [dictionaryapi.dev](https://dictionaryapi.dev/) (`define.js`).
 
 ## Word Chain
 

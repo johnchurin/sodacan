@@ -47,19 +47,11 @@
   .none { color: var(--muted); font-style: italic; font-size: 1.15rem; }
   .legend { margin: .9rem 0 0; color: var(--muted); font-size: 1rem; }
   .legend span { display: inline-block; width: 1em; height: 1em; border-radius: 3px; vertical-align: -2px; margin: 0 .3rem 0 .8rem; }
-  /* Hover / focus definitions on visible words */
-  .tile.word { position: relative; cursor: help; }
-  .tile.word:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .tile .tip {
-    display: none; position: absolute; left: 0; top: calc(100% + .4rem); z-index: 5; width: max-content; max-width: 18rem;
-    background: #12324a; color: #fff; font: 400 1.05rem/1.4 system-ui, sans-serif; letter-spacing: normal;
-    padding: .5rem .7rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,.2);
-  }
-  .tile.word:hover .tip, .tile.word:focus .tip { display: block; }
   .tiles.big .tile { font-size: 2rem; padding: .5rem .7rem .5rem 1rem; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 <script src="../../fullscreen.js" defer></script>
+<script src="../../define.js"></script>
 </head>
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
@@ -105,7 +97,7 @@
 
 <script>
   const $ = id => document.getElementById(id);
-  let sets = [], defs = {}, round = null;
+  let sets = [], round = null;
 
   // Clicking buttons or words with the mouse leaves the cursor in the guess box.
   const keepFocus = el => el.addEventListener("mousedown", e => e.preventDefault());
@@ -128,6 +120,7 @@
     $("game").hidden = false;
     $("play").textContent = "Play Again";
     setFeedback("", "");
+    hideDefinition();
     render();
   }
 
@@ -142,16 +135,9 @@
         t.setAttribute("aria-label", w.shown ? `starts with ${w.word.slice(0, w.shown)}, ${w.word.length} letters`
                                              : `hidden ${w.word.length}-letter word`);
       } else {
-        // Visible words show a short definition on hover, keyboard focus or tap.
-        t.classList.add("word");
-        t.tabIndex = 0;
+        // Visible words show a definition from dictionaryapi.dev on hover, keyboard focus or tap.
         t.textContent = w.word;
-        keepFocus(t);
-        const tip = document.createElement("span");
-        tip.className = "tip";
-        tip.setAttribute("role", "tooltip");
-        tip.textContent = defs[w.word] || "No definition available.";
-        t.append(tip);
+        defineOnHover(t, w.word);
       }
       list.append(t);
     }
@@ -214,13 +200,11 @@
 
   $("play").addEventListener("click", play);
 
-  Promise.all([fetch("homonyms.json").then(r => r.json()), fetch("definitions.json").then(r => r.json())])
-    .then(([data, d]) => {
-      sets = data.filter(s => s.words.length >= 2);
-      defs = d;
-      $("play").textContent = "Play";
-      $("play").disabled = false;
-    }).catch(() => { $("play").textContent = "Couldn't load the word list — please refresh"; });
+  fetch("homonyms.json").then(r => r.json()).then(data => {
+    sets = data.filter(s => s.words.length >= 2);
+    $("play").textContent = "Play";
+    $("play").disabled = false;
+  }).catch(() => { $("play").textContent = "Couldn't load the word list — please refresh"; });
 </script>
 <footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>
 </body>
