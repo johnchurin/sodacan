@@ -48,18 +48,10 @@
   .misses { display: flex; flex-wrap: wrap; gap: .5rem; min-height: 2rem; }
   .misses .none { color: var(--muted); font-style: italic; }
   .panel h2 { margin: 0 0 .75rem; font-size: 1.2rem; }
-  /* Hover / focus definitions */
-  .word { position: relative; cursor: help; border-bottom: 2px dotted #8fb6d8; }
-  .word:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-  .word .tip {
-    display: none; position: absolute; left: 0; top: calc(100% + .4rem); z-index: 5; width: max-content; max-width: 18rem;
-    background: #12324a; color: #fff; font: 400 .95rem/1.4 system-ui, sans-serif; letter-spacing: normal;
-    text-transform: none; padding: .5rem .7rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,.2);
-  }
-  .word:hover .tip, .word:focus .tip { display: block; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 <script src="../../fullscreen.js" defer></script>
+<script src="../../define.js"></script>
 </head>
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
@@ -108,7 +100,7 @@
 
 <script>
   const $ = id => document.getElementById(id);
-  let puzzles = [], defs = {}, puzzle = null, misses = [];
+  let puzzles = [], puzzle = null, misses = [];
 
   /** Mouse clicks on this element leave keyboard focus in the guess field. */
   let lastPointer = "mouse";
@@ -124,18 +116,12 @@
     else $("play").focus({ preventScroll: true });
   }
 
-  /** A word that shows its definition on hover, focus or tap. */
+  /** A word that shows its definition from dictionaryapi.dev on hover, focus or tap. */
   function wordEl(text, cls = "") {
     const span = document.createElement("span");
-    span.className = ("word " + cls).trim();
-    span.tabIndex = 0;
+    if (cls) span.className = cls;
     span.textContent = text;
-    keepFocusOnMouseDown(span);
-    const tip = document.createElement("span");
-    tip.className = "tip";
-    tip.setAttribute("role", "tooltip");
-    tip.textContent = defs[text] || "No definition available.";
-    span.append(tip);
+    defineOnHover(span, text);
     return span;
   }
 
@@ -153,6 +139,7 @@
     misses = [];
     $("game").hidden = false;
     $("play").textContent = "New puzzle";
+    hideDefinition();
     $("feedback").textContent = "";
     $("feedback").className = "feedback";
     $("guess").disabled = false;
@@ -257,10 +244,9 @@
 
   $("play").addEventListener("click", newPuzzle);
 
-  Promise.all([fetch("words.json").then(r => r.json()), fetch("definitions.json").then(r => r.json())])
-    .then(([w, d]) => {
+  fetch("words.json").then(r => r.json())
+    .then(w => {
       puzzles = Object.entries(w);
-      defs = d;
       $("play").textContent = "Play";
       $("play").disabled = false;
     })

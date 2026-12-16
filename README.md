@@ -7,7 +7,7 @@ public/                 the deployed site
   index.html            landing page
   style.css             shared styles for the landing pages
   fullscreen.js         adds the "Full screen" button to a game page's navbar
-  define.js             dictionaryapi.dev definitions in a tooltip (Rhyming Words, Homonyms, Word Chain)
+  define.js             dictionaryapi.dev definitions in a tooltip (Compound Words, Rhyming Words, Homonyms, Word Chain)
   programming/          Programming for Seniors
   senior-moments/       Senior Moments menu  (sodacan.io/senior-moments/)
     games.js            game registry (also links to Holyballs)
@@ -56,11 +56,9 @@ describes the game. To refresh it:
 git clone https://github.com/johnchurin/compound_words /tmp/compound_words
 cd /tmp/compound_words && cargo run --release   # writes words.json
 cp words.json ~/claude/sodacan/public/games/compound-words/
-cd ~/claude/sodacan && python3 tools/compound_words_defs.py   # rebuild definitions.json
 ```
 
-`definitions.json` holds hover definitions for every word in the game, taken from
-Chicktionary's dictionary.
+Hover definitions are looked up live from [dictionaryapi.dev](https://dictionaryapi.dev/) (`define.js`).
 
 ## Rhyming Words
 
