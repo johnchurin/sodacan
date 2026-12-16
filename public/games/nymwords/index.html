@@ -54,6 +54,7 @@
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 <script src="../../fullscreen.js" defer></script>
+<script src="../../define.js"></script>
 </head>
 <body>
 <nav class="navbar" aria-label="Breadcrumb">
@@ -65,7 +66,7 @@
 </nav>
 <div class="nw">
   <h1>📖 NymWords</h1>
-  <p class="intro">Guess the hidden word from its definitions, synonyms (words that mean the same) and antonyms (words that mean the opposite).</p>
+  <p class="intro">Guess the hidden word from its definitions, synonyms (words that mean the same) and antonyms (words that mean the opposite). Hover over (or tap) a synonym or antonym to see what it means.</p>
   <button class="btn" id="next" type="button" disabled>Loading…</button>
 
   <div id="game" hidden>
@@ -141,11 +142,21 @@
     });
   }
 
+  // While playing, definitions blank out the hidden word so they don't give it away.
+  const defineOpts = () => round.state === "playing" ? { mask: round.entry.word } : {};
+
+  // Synonyms and antonyms show their definitions from dictionaryapi.dev. One that contains
+  // the hidden word (shown as blanks) only gets a definition once the round is over.
   function fillList(el, items) {
     el.replaceChildren();
+    const n = round.entry.word.length;
     items.forEach((t, i) => {
       const s = document.createElement("span");
       fillText(s, t);
+      if (!t.includes("_")) defineOnHover(s, t, defineOpts());
+      else if (round.state !== "playing") {
+        defineOnHover(s, t.replace(/_+/g, run => run.length === n ? round.entry.word.toLowerCase() : run));
+      }
       el.append(s, i < items.length - 1 ? ", " : "");
     });
   }
@@ -156,12 +167,20 @@
     $("game").hidden = false;
     $("next").textContent = "Next Word";
     setFeedback("", "");
+    hideDefinition();
     render();
   }
 
   function render() {
     const e = round.entry;
-    $("word").textContent = pattern();
+    if (round.state === "playing") $("word").textContent = pattern();
+    else {
+      // Once the round is over, the answer shows its definition too.
+      const w = document.createElement("span");
+      w.textContent = pattern();
+      defineOnHover(w, e.word);
+      $("word").replaceChildren(w);
+    }
     $("word").setAttribute("aria-label", round.state === "playing"
       ? (round.shown ? `starts with ${e.word.slice(0, round.shown)}, ${e.word.length} letters` : `hidden ${e.word.length}-letter word`)
       : e.word);
@@ -178,7 +197,7 @@
     const m = $("misses");
     m.replaceChildren();
     if (!round.misses.length) m.innerHTML = '<span class="none">No missed words</span>';
-    else round.misses.forEach(w => { const t = document.createElement("span"); t.className = "tile"; t.textContent = w; m.append(t); });
+    else round.misses.forEach(w => { const t = document.createElement("span"); t.className = "tile"; t.textContent = w; defineOnHover(t, w, defineOpts()); m.append(t); });
 
     const st = $("status");
     if (round.state === "won") { st.textContent = `🎉 Yes! The word is ${e.word}. Press Next Word to play again.`; st.className = "status win"; }

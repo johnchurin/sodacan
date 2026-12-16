@@ -2,6 +2,8 @@
 // Include with <script src="../../define.js"></script>, then call
 //   defineOnHover(element, "word or phrase")
 // to show that word's definition when the element is hovered, focused with the keyboard or tapped.
+// defineOnHover(element, text, { mask: "SECRET" }) blanks out SECRET wherever it appears in the
+// definition (for games where that word is the hidden answer).
 (() => {
   const API = "https://api.dictionaryapi.dev/api/v2/entries/en/";
   const cache = new Map();   // word -> Promise of {word, phonetic, pos, def} or null (not in the dictionary)
@@ -62,7 +64,7 @@
     tip.style.left = Math.max(12, Math.min(r.left + scrollX, scrollX + document.documentElement.clientWidth - tip.offsetWidth - 12)) + "px";
   }
 
-  async function showTip(target, text) {
+  async function showTip(target, text, mask) {
     clearTimeout(hideTimer);
     tipFor = target;
     tip.replaceChildren(el("span", "", "Looking up…"));
@@ -78,7 +80,9 @@
       head.append(el("span", "tt-word", info.word), el("span", "tt-phonetic", info.phonetic));
       tip.replaceChildren(head);
       if (info.pos) tip.append(el("div", "tt-pos", info.pos));
-      tip.append(el("p", "", info.def));
+      let def = info.def;
+      if (mask) def = def.replace(new RegExp(mask.replace(/[^A-Za-z]/g, ""), "gi"), m => "_".repeat(m.length));
+      tip.append(el("p", "", def));
     }
     place(target);
   }
@@ -91,14 +95,14 @@
   }
 
   /** Make an element show the definition of `text` on hover, keyboard focus or tap. */
-  window.defineOnHover = (target, text) => {
+  window.defineOnHover = (target, text, { mask } = {}) => {
     if (!tip) setUp();
     target.classList.add("def");
     target.tabIndex = 0;
     target.addEventListener("mousedown", e => e.preventDefault());   // keep the cursor in the guess box
-    target.addEventListener("mouseenter", () => showTip(target, text));
-    target.addEventListener("focus", () => showTip(target, text));
-    target.addEventListener("click", e => { e.stopPropagation(); showTip(target, text); });
+    target.addEventListener("mouseenter", () => showTip(target, text, mask));
+    target.addEventListener("focus", () => showTip(target, text, mask));
+    target.addEventListener("click", e => { e.stopPropagation(); showTip(target, text, mask); });
     target.addEventListener("mouseleave", hideTip);
     target.addEventListener("blur", hideTip);
   };
