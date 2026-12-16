@@ -8,6 +8,7 @@
 //                (for games hosted elsewhere)
 window.GAMES = [
   { id: "chicktionary", title: "Chicktionary", description: "Find every word hidden in a seed word's letters.", emoji: "🐣" },
+  { id: "peeptionary", title: "Peeptionary", description: "Chicktionary with everyday words: find the words hidden in a seed word's letters.", emoji: "🐥" },
   { id: "compound-words", title: "Compound Words", description: "Guess the hidden word that completes each compound word.", emoji: "🧩" },
   { id: "rhyming-words", title: "Rhyming Words", description: "Guess all the words that rhyme with the seed word.", emoji: "🎶" },
   { id: "nymwords", title: "NymWords", description: "Guess the word from its definitions, synonyms and antonyms.", emoji: "📖" },

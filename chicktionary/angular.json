@@ -49,6 +49,29 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "peeptionary": {
+              "outputPath": "dist/peeptionary",
+              "index": {
+                "input": "src/index.peeptionary.html",
+                "output": "index.html"
+              },
+              "fileReplacements": [
+                {
+                  "replace": "src/app/game.ts",
+                  "with": "src/app/game.peeptionary.ts"
+                }
+              ],
+              "assets": [
+                {
+                  "glob": "favicon.ico",
+                  "input": "public"
+                },
+                {
+                  "glob": "**/*",
+                  "input": "peeptionary"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"

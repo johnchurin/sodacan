@@ -16,7 +16,7 @@
         ]
       },
       {
-        "source": "games/chicktionary/**/*.@(js|css)",
+        "source": "games/@(chicktionary|peeptionary)/**/*.@(js|css)",
         "headers": [
           {
             "key": "Cache-Control",

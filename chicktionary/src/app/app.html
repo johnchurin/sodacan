@@ -2,7 +2,7 @@
   <ol>
     <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
     <li><a href="../">Games for Seniors</a></li>
-    <li aria-current="page">Chicktionary</li>
+    <li aria-current="page">{{ game.name }}</li>
     @if (canFullscreen) {
       <li class="fs-item">
         <button type="button" class="fs-btn" (mousedown)="$event.preventDefault()" (click)="toggleFullscreen()">
@@ -13,7 +13,7 @@
   </ol>
 </nav>
 <main>
-  <h1>Chicktionary</h1>
+  <h1>{{ game.name }}</h1>
   <p class="sub">
     Enter a valid seed word, then guess every word that can be built from its letters (each letter
     used at most as many times as it appears). Only words of 3 or more letters count. Each blank
@@ -84,12 +84,14 @@
                 [class.found]="found().has(r.word)"
                 [class.last]="lastFound() === r.word"
                 [attr.aria-describedby]="'d' + i"
+                (mouseenter)="lookUpDefinition(r.word)"
+                (focus)="lookUpDefinition(r.word)"
               >
                 {{ r.word }}
                 @if (found().has(r.word)) {
                   <span class="sr"> (found)</span>
                 }
-                <span class="tip" role="tooltip" [id]="'d' + i">{{ r.tip }}</span>
+                <span class="tip" role="tooltip" [id]="'d' + i">{{ tipText(r) }}</span>
               </li>
             } @else {
               <li class="hidden" [attr.data-length]="r.word.length">
@@ -104,6 +106,6 @@
     }
   </div>
 
-  <footer>Word source: NASPA School Word List 2023 edition (NSWL2023). {{ wordCount() }}</footer>
+  <footer>{{ game.wordSource }} {{ wordCount() }}</footer>
 </main>
 <footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>

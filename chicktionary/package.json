@@ -6,6 +6,7 @@
     "start": "ng serve",
     "build": "ng build",
     "build:menu": "ng build --base-href ./ && rm -rf ../public/games/chicktionary && cp -r dist/chicktionary/browser ../public/games/chicktionary",
+    "build:peeptionary": "ng build --configuration production,peeptionary --base-href ./ && rm -rf ../public/games/peeptionary && cp -r dist/peeptionary/browser ../public/games/peeptionary",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },

@@ -8,6 +8,8 @@ import {
   signal,
   viewChild,
 } from '@angular/core';
+import { lookUp } from './dictionary';
+import { GAME } from './game';
 import { WordIndex, buildIndex, checkMatch, define, findSubWords, validate } from './words';
 
 interface Result {
@@ -27,6 +29,12 @@ export class App {
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly injector = inject(Injector);
   private idx: WordIndex | null = null;
+  protected readonly game = GAME;
+  /** Online definitions looked up so far ('' = none found); only used when game.onlineDefinitions. */
+  protected readonly onlineDefs = signal<ReadonlyMap<string, string>>(new Map());
+  /** Words whose last lookup couldn't reach the dictionary. */
+  protected readonly lookupFailed = signal<ReadonlySet<string>>(new Set());
+  private readonly lookingUp = new Set<string>();
 
   protected readonly ready = signal(false);
   protected readonly status = signal('Loading word list…');
@@ -69,7 +77,7 @@ export class App {
 
   private async load(): Promise<void> {
     try {
-      const res = await fetch('wordlist.txt');
+      const res = await fetch(GAME.wordList);
       if (!res.ok) throw new Error(res.status + ' ' + res.statusText);
       this.idx = buildIndex(await res.text());
     } catch (e) {
@@ -107,7 +115,9 @@ export class App {
       words.map((w) => ({
         word: w,
         seed: w === v.word,
-        tip: (w === v.word ? 'Seed word. ' : '') + (define(idx, w) || 'No definition available.'),
+        tip:
+          (w === v.word ? 'Seed word. ' : '') +
+          (GAME.onlineDefinitions ? '' : define(idx, w) || 'No definition available.'),
       })),
     );
     if (total) {
@@ -154,6 +164,39 @@ export class App {
     this.lastFound.set('');
     this.matchError.set(false);
     this.matchStatus.set(`All words revealed. You found ${n} of ${total}.`);
+  }
+
+  /** Tooltip text for a visible word. */
+  protected tipText(r: Result): string {
+    if (!GAME.onlineDefinitions) return r.tip;
+    const d = this.onlineDefs().get(r.word);
+    if (d === undefined) {
+      return r.tip + (this.lookupFailed().has(r.word) ? 'Couldn’t reach the online dictionary. Try again later.' : 'Looking up…');
+    }
+    return r.tip + (d || 'No definition found.');
+  }
+
+  /** With online definitions, fetches a word's definition the first time its tooltip opens. */
+  protected lookUpDefinition(word: string): void {
+    if (!GAME.onlineDefinitions || this.onlineDefs().has(word) || this.lookingUp.has(word)) return;
+    this.lookingUp.add(word);
+    this.setFailed(word, false);
+    lookUp(word)
+      .then(
+        (d) => this.onlineDefs.update((m) => new Map(m).set(word, d ?? '')),
+        () => this.setFailed(word, true), // tried again the next time the tooltip opens
+      )
+      .finally(() => this.lookingUp.delete(word));
+  }
+
+  private setFailed(word: string, failed: boolean): void {
+    if (this.lookupFailed().has(word) === failed) return;
+    this.lookupFailed.update((s) => {
+      const n = new Set(s);
+      if (failed) n.add(word);
+      else n.delete(word);
+      return n;
+    });
   }
 
   /** One dash per letter, so a hidden tile is the same width as the word it hides. */
