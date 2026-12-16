@@ -35,6 +35,8 @@ ul.words li.last{animation:pop .45s ease-out}
 @media (prefers-reduced-motion:reduce){ul.words li.last{animation:none}}
 .tip{display:none;position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);z-index:10;width:max-content;max-width:min(280px,80vw);padding:.45rem .6rem;border-radius:6px;background:var(--ink);color:var(--bg);font:400 .85rem/1.35 system-ui,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 3px 10px rgba(0,0,0,.25);pointer-events:none}
 .tip::after{content:"";position:absolute;top:100%;left:50%;margin-left:-6px;border:6px solid transparent;border-top-color:var(--ink)}
-ul.words li:hover .tip,ul.words li:focus .tip{display:block}
+/* Definitions appear after the pointer (or keyboard focus) has rested on a word for 1 second */
+ul.words li:hover .tip,ul.words li:focus .tip{display:block;animation:tip-delay 1s step-end}
+@keyframes tip-delay{from{visibility:hidden}}
 footer{margin-top:2rem;color:var(--muted);font-size:.85rem}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
