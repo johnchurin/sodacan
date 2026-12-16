@@ -53,7 +53,7 @@
   .chain { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
   .chain li { display: flex; align-items: center; gap: 1rem; }
   .chain .tile { font-size: 1.9rem; padding: .35rem .6rem .35rem .85rem; }
-  .chain .tile.end { background: #e3eefa; border-color: #8fb6d8; color: #1e3a5f; }
+  .chain .tile.first { background: #e3eefa; border-color: #8fb6d8; color: #1e3a5f; }
   .btn.small { font-size: 1.1rem; padding: .45rem 1.1rem; }
   .phrases { display: flex; flex-wrap: wrap; gap: .6rem; }
   .phrases .tile { letter-spacing: .02em; font-family: system-ui, sans-serif; }
@@ -73,7 +73,7 @@
 <div class="wc">
   <h1>🔗 Word Chain</h1>
   <p class="intro">Each word joins the next to make a compound word or phrase — BIRTH, DAY, DREAM, TEAM, WORK makes
-    birthday, daydream, dream team and teamwork. Guess the hidden words in the middle of the chain.
+    birthday, daydream, dream team and teamwork. The first word is shown — guess the rest of the chain.
     Hover over (or tap) a word to see what it means.</p>
   <button class="btn" id="new" type="button" disabled>Loading…</button>
 
@@ -127,9 +127,9 @@
 
   function newChain() {
     const c = chains[Math.floor(Math.random() * chains.length)];
-    const last = c.chain.length - 1;
     round = {
-      words: c.chain.map((w, i) => ({ word: w, shown: 0, state: i === 0 || i === last ? "end" : "hidden" })),   // end | hidden | found | revealed
+      // Only the first word is shown; every other word in the chain is guessed.
+      words: c.chain.map((w, i) => ({ word: w, shown: 0, state: i === 0 ? "first" : "hidden" })),   // first | hidden | found | revealed
       phrases: c.phrases.map(p => p.toLowerCase()),
       misses: [],
       last: null,
@@ -175,8 +175,8 @@
     }
 
     const left = round.words.filter(w => w.state === "hidden").length;
-    const middle = round.words.filter(w => w.state !== "end");
-    const found = middle.filter(w => w.state === "found").length;
+    const toGuess = round.words.filter(w => w.state !== "first");
+    const found = toGuess.filter(w => w.state === "found").length;
 
     // The phrases appear once every word in the chain is showing.
     $("phrases-panel").hidden = !!left;
@@ -190,8 +190,8 @@
     else round.misses.forEach(w => { const t = document.createElement("span"); t.className = "tile"; t.textContent = w; m.append(t); });
 
     const st = $("status");
-    if (!left && found === middle.length) { st.textContent = "🎉 You completed the chain! Press New Chain to play again."; st.className = "status win"; }
-    else if (!left) { st.textContent = (found ? `You found ${found} of ${middle.length}. ` : "") + "Press New Chain to play again."; st.className = "status"; }
+    if (!left && found === toGuess.length) { st.textContent = "🎉 You completed the chain! Press New Chain to play again."; st.className = "status win"; }
+    else if (!left) { st.textContent = (found ? `You found ${found} of ${toGuess.length}. ` : "") + "Press New Chain to play again."; st.className = "status"; }
     else { st.textContent = `${left} hidden word${left === 1 ? "" : "s"} to find`; st.className = "status"; }
 
     $("guess").disabled = $("reveal").disabled = !left;
