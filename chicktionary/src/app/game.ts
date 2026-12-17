@@ -7,6 +7,6 @@ import { GameConfig } from './game-config';
 export const GAME: GameConfig = {
   name: 'Chicktionary',
   wordList: 'wordlist.txt',
-  wordSource: 'Word source: NASPA School Word List 2023 edition (NSWL2023).',
+  wordSource: 'Word source: North American Scrabble Players Association (NASPA).',
   onlineDefinitions: false,
 };
