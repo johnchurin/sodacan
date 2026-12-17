@@ -14,4 +14,5 @@ window.GAMES = [
   { id: "nymwords", title: "NymWords", description: "Guess the word from its definitions, synonyms and antonyms.", emoji: "📖" },
   { id: "homonyms", title: "Homonyms", description: "Guess the words that sound the same as the one shown.", emoji: "👂" },
   { id: "word-chain", title: "Word Chain", description: "Find the hidden words that link a chain of compound words and phrases.", emoji: "🔗" },
+  { id: "famous-faces", title: "Famous Faces", description: "Name the Academy Award–nominated actor from a photo and a short biography.", emoji: "🎭" },
 ];

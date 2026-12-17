@@ -20,6 +20,7 @@ public/                 the deployed site
     nymwords/           NymWords (nymwords.json from johnchurin/nymwords)
     homonyms/           Homonyms (homonyms.json from johnchurin/homonyms)
     word-chain/         Word Chain (chains.json from johnchurin/word_chain)
+    famous-faces/       Famous Faces (actor list from johnchurin/actors)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
     peeptionary/        built copy of Peeptionary (generated — don't edit)
 chicktionary/           Chicktionary and Peeptionary source (Angular)
@@ -87,6 +88,13 @@ Hover definitions are looked up live from [dictionaryapi.dev](https://dictionary
 [johnchurin/word_chain](https://github.com/johnchurin/word_chain), whose README describes the game.
 To refresh it, copy the latest `chains.json` from that repo into the game folder.
 Hover definitions are looked up live from [dictionaryapi.dev](https://dictionaryapi.dev/).
+
+## Famous Faces
+
+`public/games/famous-faces/academy_award_nominated_actors_with_images.json` comes from
+[johnchurin/actors](https://github.com/johnchurin/actors), whose README describes the game.
+To refresh it, copy the latest file from that repo into the game folder. Photos are loaded
+from Wikimedia as 500-pixel-wide copies (`thumbUrl` in the page), falling back to the original.
 
 ## Slide shows
 

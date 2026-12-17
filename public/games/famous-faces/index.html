@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="stylesheet" href="../../style.css">
+<title>Famous Faces</title>
+<style>
+  /* Large text throughout: designed to be played by a group around one screen. */
+  .ff { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1.5rem 3rem; }
+  .ff h1 { margin: 0 0 .5rem; font-size: 2.2rem; }
+  .ff .intro { color: var(--muted); font-size: 1.3rem; margin: 0 0 1.25rem; }
+  .btn {
+    font-size: 1.3rem; font-weight: 700; padding: .7rem 1.6rem; border-radius: 12px; cursor: pointer;
+    border: 2px solid #1d5f9e; background: #1d5f9e; color: #fff;
+  }
+  .btn.alt { background: transparent; color: #1d5f9e; }
+  .btn:disabled { opacity: .35; cursor: default; }
+  .btn:focus-visible, .ff input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .seed { margin: 1.25rem 0 .25rem; font-size: 1.4rem; color: var(--muted); }
+  .seed strong { display: inline-block; margin-left: .4rem; font: 800 2.6rem ui-monospace, Menlo, Consolas, monospace;
+    letter-spacing: .12em; color: #1e3a5f; vertical-align: middle; }
+  .status { font-size: 1.25rem; font-weight: 700; margin: .25rem 0 0; min-height: 1.5em; }
+  .status.win { color: #1f7a3a; }
+  .panel {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(18,50,74,.08); padding: 1.25rem 1.5rem; margin-top: 1.25rem;
+  }
+  .panel h2 { margin: 0 0 .9rem; font-size: 1.4rem; }
+  .guess-row { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; }
+  .ff input {
+    flex: 1 1 260px; min-width: 0; box-sizing: border-box; font: 700 1.5rem ui-monospace, Menlo, Consolas, monospace; letter-spacing: .1em;
+    text-transform: uppercase; padding: .6rem .9rem; border: 2px solid var(--border); border-radius: 12px;
+  }
+  .feedback { margin: .7rem 0 0; min-height: 1.5em; font-size: 1.2rem; font-weight: 700; }
+  .feedback.ok { color: #1f7a3a; } .feedback.miss { color: #a33; }
+  .tiles { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .tile {
+    font: 700 1.45rem ui-monospace, Menlo, Consolas, monospace; letter-spacing: .25em;
+    padding: .4rem .5rem .4rem .75rem; border-radius: 10px; border: 2px solid var(--border); background: #f3f8fd;
+  }
+  .tile.found { background: #dff3e5; border-color: #8fcf9f; color: #155d2c; }
+  .tile.revealed { background: #fff4d6; border-color: #e6c66b; color: #6b5310; }
+  .tile.last { box-shadow: 0 0 0 3px #2b8be0; }
+  .misses .tile { background: #fbeaea; border-color: #e5b3b3; color: #8a2a2a; }
+  .none { color: var(--muted); font-style: italic; font-size: 1.15rem; }
+  .legend { margin: .9rem 0 0; color: var(--muted); font-size: 1rem; }
+  .legend span { display: inline-block; width: 1em; height: 1em; border-radius: 3px; vertical-align: -2px; margin: 0 .3rem 0 .8rem; }
+  /* Photo beside the biography; stacked on narrow screens */
+  .card-row { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+  .photo { flex: 0 0 auto; width: min(320px, 100%); aspect-ratio: 4 / 5; border-radius: 14px; overflow: hidden;
+    background: #e3eefa; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+  .photo .none { padding: 1rem; text-align: center; }
+  .bio { flex: 1 1 300px; font-size: 1.35rem; line-height: 1.6; margin: 0; }
+  /* Smaller letters on narrow screens; a very long part of a name wraps rather than spilling out */
+  .name { margin: 0 0 1rem; font: 800 clamp(1.1rem, 5vw, 2.2rem) ui-monospace, Menlo, Consolas, monospace; letter-spacing: .1em; color: #1e3a5f;
+    display: flex; flex-wrap: wrap; gap: .4rem 3.5rem; }
+  .name .part { min-width: 0; overflow-wrap: anywhere; }
+  .credit { color: var(--muted); font-size: .95rem; margin: .9rem 0 0; }
+  .credit a { color: #1d5f9e; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+<script src="../../fullscreen.js" defer></script>
+</head>
+<body>
+<nav class="navbar" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
+    <li><a href="../">Games for Seniors</a></li>
+    <li aria-current="page">Famous Faces</li>
+  </ol>
+</nav>
+<div class="ff">
+  <h1>🎭 Famous Faces</h1>
+  <p class="intro">Name the actor from their picture and a short biography. Every one of them has been
+    nominated for an Academy Award.</p>
+  <button class="btn" id="next" type="button" disabled>Loading…</button>
+
+  <div id="game" hidden>
+    <p class="status" id="status" aria-live="polite"></p>
+
+    <div class="panel">
+      <div class="name" id="name"></div>
+      <div class="card-row">
+        <div class="photo" id="photo"></div>
+        <p class="bio" id="bio"></p>
+      </div>
+      <p class="credit">Photo and biography from <a id="page-link" href="#" target="_blank" rel="noopener">Wikipedia</a>.</p>
+    </div>
+
+    <div class="panel">
+      <form class="guess-row" id="guess-form" autocomplete="off">
+        <label class="sr" for="guess">Your guess</label>
+        <input id="guess" spellcheck="false" autocapitalize="words" maxlength="60" placeholder="Actor's name">
+        <button class="btn" type="submit">Guess</button>
+        <button class="btn alt" id="hint" type="button">Hint</button>
+        <button class="btn alt" id="page" type="button">Page</button>
+        <button class="btn alt" id="reveal" type="button">Show Answer</button>
+      </form>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="panel misses">
+      <h2>Missed guesses</h2>
+      <div class="tiles" id="misses"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const $ = id => document.getElementById(id);
+  let actors = [], round = null;
+
+  // Clicking buttons with the mouse leaves the cursor in the guess box.
+  ["hint", "page", "reveal"].forEach(id => $(id).addEventListener("mousedown", e => e.preventDefault()));
+  function focusGuess() {
+    const box = $("guess");
+    if (!box.disabled) box.focus({ preventScroll: true }); else $("next").focus({ preventScroll: true });
+  }
+
+  function setFeedback(text, cls) { const f = $("feedback"); f.textContent = text; f.className = "feedback " + cls; }
+
+  // Wikipedia adds notes like "(actor)" or "(actor, born 1931)" to some names.
+  const cleanName = name => name.replace(/\s*\([^)]*\)\s*/g, " ").trim();
+  // For comparing guesses: no accents, punctuation, spaces or case ("Renée O'Neal" -> "RENEEONEAL").
+  const squash = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  const isLetter = c => /\p{L}/u.test(c);
+
+  // A 500-pixel-wide copy of a Wikimedia photo instead of the full-size original (often several MB).
+  function thumbUrl(url) {
+    const u = url.split("?")[0];
+    let m = u.match(/^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/([^/]+)\/thumb\/(\w\/\w\w)\/([^/]+)\/\d+px-[^/]+$/);
+    if (!m) m = u.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/([^/]+)\/(\w\/\w\w)\/([^/]+)$/);
+    if (!m) return u;
+    const [, wiki, dir, file] = m;
+    const ext = /\.(svg|tiff?)$/i.test(file) ? ".png" : "";
+    return `https://upload.wikimedia.org/wikipedia/${wiki}/thumb/${dir}/${file}/500px-${file}${ext}`;
+  }
+
+  function nextActor() {
+    const a = actors[Math.floor(Math.random() * actors.length)];
+    const name = cleanName(a.name);
+    round = {
+      actor: a,
+      name,
+      parts: name.split(/\s+/),
+      shown: 0,                // letters revealed at the start of each part of the name
+      misses: [],
+      state: "playing",        // playing | won | revealed
+    };
+    $("game").hidden = false;
+    $("next").textContent = "Next Actor";
+    setFeedback("", "");
+    showPhoto(a);
+    $("bio").textContent = a.biography;
+    $("page-link").href = a.url;
+    render();
+  }
+
+  function showPhoto(a) {
+    const box = $("photo");
+    const img = document.createElement("img");
+    img.alt = "Photo of the actor";
+    const full = a.image_url;
+    img.src = thumbUrl(full);
+    img.addEventListener("error", () => {
+      if (img.src !== full) img.src = full;   // no 500-pixel copy; use the original
+      else box.replaceChildren(Object.assign(document.createElement("span"), { className: "none", textContent: "No photo available" }));
+    });
+    box.replaceChildren(img);
+  }
+
+  // Each part of the name as letters and blanks; spaces, hyphens and apostrophes always show.
+  function render() {
+    const over = round.state !== "playing";
+    const el = $("name");
+    el.replaceChildren();
+    for (const part of round.parts) {
+      let letters = 0;
+      const shown = [...part].map(c => {
+        if (!isLetter(c) && !/\d/.test(c)) return c;
+        letters++;
+        return over || letters <= round.shown ? c.toUpperCase() : "_";
+      });
+      const s = document.createElement("span");
+      s.className = "part";
+      s.textContent = shown.join(" ");
+      el.append(s);
+    }
+    el.setAttribute("aria-label", over ? round.name : `hidden name, ${round.parts.length} part${round.parts.length === 1 ? "" : "s"}`);
+
+    const m = $("misses");
+    m.replaceChildren();
+    if (!round.misses.length) m.innerHTML = '<span class="none">No missed guesses</span>';
+    else round.misses.forEach(w => { const t = document.createElement("span"); t.className = "tile"; t.textContent = w; m.append(t); });
+
+    const st = $("status");
+    const sentence = round.name.endsWith(".") ? round.name : round.name + ".";   // "Cuba Gooding Jr." has its own full stop
+    if (round.state === "won") { st.textContent = `🎉 Yes! It's ${sentence} Press Next Actor to play again.`; st.className = "status win"; }
+    else if (round.state === "revealed") { st.textContent = `It's ${sentence} Press Next Actor to play again.`; st.className = "status"; }
+    else { st.textContent = ""; st.className = "status"; }
+
+    $("guess").disabled = $("hint").disabled = $("reveal").disabled = over;
+    focusGuess();
+  }
+
+  // A guess counts if it matches the whole name, or just the last name (ignoring "Jr.").
+  function isRight(guess) {
+    const g = squash(guess);
+    if (!g) return false;
+    const parts = round.parts.filter(p => !/^jr\.?$/i.test(p));
+    return g === squash(round.name) || g === squash(parts.join("")) || g === squash(parts[parts.length - 1]);
+  }
+
+  $("guess-form").addEventListener("submit", ev => {
+    ev.preventDefault();
+    const box = $("guess");
+    const g = box.value.trim().replace(/\s+/g, " ");
+    box.value = "";
+    if (!g || !round || round.state !== "playing") return;
+    if (isRight(g)) { round.state = "won"; setFeedback("", ""); }
+    else {
+      if (!round.misses.some(w => squash(w) === squash(g))) round.misses.push(g);
+      setFeedback(`✘ ${g} isn't right. Try again!`, "miss");
+    }
+    render();
+  });
+
+  $("hint").addEventListener("click", () => {
+    if (!round || round.state !== "playing") return;
+    round.shown++;
+    const longest = Math.max(...round.parts.map(p => [...p].filter(c => isLetter(c) || /\d/.test(c)).length));
+    if (round.shown >= longest) round.state = "revealed";
+    setFeedback("", "");
+    render();
+  });
+
+  $("reveal").addEventListener("click", () => {
+    round.state = "revealed";
+    setFeedback("", "");
+    render();
+  });
+
+  $("page").addEventListener("click", () => { if (round) window.open(round.actor.url, "_blank", "noopener"); });
+
+  $("next").addEventListener("click", nextActor);
+
+  fetch("academy_award_nominated_actors_with_images.json").then(r => r.json()).then(data => {
+    actors = data.filter(a => a.name && a.image_url && a.biography);
+    $("next").textContent = "Next Actor";
+    $("next").disabled = false;
+  }).catch(() => { $("next").textContent = "Couldn't load the actors — please refresh"; });
+</script>
+<footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>
+</body>
+</html>
