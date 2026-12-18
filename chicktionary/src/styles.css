@@ -31,6 +31,8 @@ ul.words li.found{background:var(--accent);border-color:var(--accent);color:#fff
 ul.words li.seed.found{outline-offset:2px}
 ul.words li.hidden{cursor:default;background:transparent;border-style:dashed;color:var(--muted)}
 ul.words li.last{animation:pop .45s ease-out}
+ul.words.missed li{cursor:default;background:transparent;border-color:var(--err);color:var(--err)}
+section.group .none{margin:0;color:var(--muted);font-style:italic}
 @keyframes pop{40%{transform:scale(1.25)}}
 @media (prefers-reduced-motion:reduce){ul.words li.last{animation:none}}
 .tip{display:none;position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);z-index:10;width:max-content;max-width:min(280px,80vw);padding:.45rem .6rem;border-radius:6px;background:var(--ink);color:var(--bg);font:400 .85rem/1.35 system-ui,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 3px 10px rgba(0,0,0,.25);pointer-events:none}

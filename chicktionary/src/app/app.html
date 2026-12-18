@@ -103,6 +103,18 @@
           }
         </ul>
       </section>
+      <section class="group" aria-labelledby="gmissed">
+        <h2 id="gmissed">Missed guesses</h2>
+        @if (missed().length) {
+          <ul class="words missed">
+            @for (w of missed(); track w) {
+              <li>{{ w }}</li>
+            }
+          </ul>
+        } @else {
+          <p class="none">None yet</p>
+        }
+      </section>
     }
   </div>
 

@@ -156,6 +156,26 @@ describe('App', () => {
     expect(found()).toEqual(['ACT', 'CAT']);
   });
 
+  it('lists missed guesses once each, and clears them for a new seed word', async () => {
+    const el = await setup();
+    search(el, 'cats');
+    await TestBed.inject(ApplicationRefToken).whenStable();
+    const missed = () => [...el.querySelectorAll('ul.missed li')].map((li) => li.textContent?.trim());
+    expect(missed()).toEqual([]);
+    expect(el.querySelector('#gmissed')?.parentElement?.textContent).toContain('None yet');
+
+    await check(el, 'dog'); // can't be made from the letters
+    await check(el, 'at'); // too short
+    await check(el, 'dog'); // already listed
+    await check(el, '12'); // not a word at all; not listed
+    await check(el, 'act'); // right
+    expect(missed()).toEqual(['DOG', 'AT']);
+
+    search(el, 'cat');
+    await TestBed.inject(ApplicationRefToken).whenStable();
+    expect(missed()).toEqual([]);
+  });
+
   it('clears highlights when a new seed word is searched', async () => {
     const el = await setup();
     search(el, 'cats');
