@@ -7,7 +7,7 @@
 //   url:         optional; link here instead of <id>/
 //                (for games hosted elsewhere)
 window.GAMES = [
-  { id: "holyballs", title: "Holyballs", description: "Push toys off of a table with a ball", emoji: "🎱", url: "https://holyballs.games" },
-  { id: "snake", title: "Snake", description: "Eat, grow, don't bite yourself.", emoji: "🐍" },
   { id: "about", title: "About this Site", description: "Designed by Seniors for Seniors", emoji: "ℹ️" },
+  { id: "snake", title: "Snake", description: "Eat, grow, don't bite yourself.", emoji: "🐍" },
+  { id: "holyballs", title: "Holyballs", description: "Push toys off of a table with a ball", emoji: "🎱", url: "https://holyballs.games" },
 ];
