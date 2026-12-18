@@ -49,6 +49,8 @@ export class App {
   /** Most recently found word, given extra emphasis. */
   protected readonly lastFound = signal('');
   protected readonly matchStatus = signal('');
+  /** Guesses that aren't in the matching list, in the order they were tried. */
+  protected readonly missed = signal<readonly string[]>([]);
   protected readonly matchError = signal(false);
   /** Words the user has to guess: every match except the seed, which is always shown. */
   protected readonly toGuess = computed(() => this.results().filter((r) => !r.seed).length);
@@ -130,6 +132,9 @@ export class App {
     const idx = this.idx;
     if (!idx || !this.results().length || this.revealed()) return;
     const r = checkMatch(idx, this.seedWord(), this.matchSet(), this.found(), input.value);
+    if (r.kind === 'miss' && !this.missed().includes(r.word)) {
+      this.missed.update((m) => [...m, r.word]);
+    }
     if (r.kind === 'invalid' || r.kind === 'miss') {
       this.matchError.set(true);
       this.matchStatus.set(r.msg);
@@ -210,6 +215,7 @@ export class App {
     this.lastFound.set('');
     this.matchStatus.set('');
     this.matchError.set(false);
+    this.missed.set([]);
     const m = this.matchInput();
     if (m) m.nativeElement.value = '';
   }
