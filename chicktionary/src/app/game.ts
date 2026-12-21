@@ -6,7 +6,7 @@ import { GameConfig } from './game-config';
 
 export const GAME: GameConfig = {
   name: 'Chicktionary',
-  wordList: 'wordlist.txt',
-  wordSource: 'Word source: North American Scrabble Players Association (NASPA).',
-  onlineDefinitions: false,
+  wordList: 'all_words.json',
+  wordSource:
+    'Word source: North American Scrabble Players Association (NASPA). Definitions from dictionaryapi.dev.',
 };

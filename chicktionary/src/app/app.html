@@ -91,7 +91,7 @@
                 @if (found().has(r.word)) {
                   <span class="sr"> (found)</span>
                 }
-                <span class="tip" role="tooltip" [id]="'d' + i">{{ tipText(r) }}</span>
+                <span class="tip" role="tooltip" [id]="'d' + i">{{ tipText(r.word, r.seed) }}</span>
               </li>
             } @else {
               <li class="hidden" [attr.data-length]="r.word.length">
@@ -107,10 +107,28 @@
         <h2 id="gmissed">Missed guesses</h2>
         @if (missed().length) {
           <ul class="words missed">
-            @for (w of missed(); track w) {
-              <li>{{ w }}</li>
+            @for (m of missed(); track m.word; let j = $index) {
+              <li
+                tabindex="0"
+                [class.real]="m.real"
+                [attr.aria-describedby]="'m' + j"
+                (mouseenter)="lookUpDefinition(m.word)"
+                (focus)="lookUpDefinition(m.word)"
+              >
+                {{ m.word }}
+                @if (m.real) {
+                  <span class="sr"> (a real word, but not one of this game’s words)</span>
+                }
+                <span class="tip" role="tooltip" [id]="'m' + j">{{ tipText(m.word) }}</span>
+              </li>
             }
           </ul>
+          @if (game.otherWords) {
+            <p class="legend">
+              <span class="key real"></span>green: a real word, but not one of this game’s common words
+              <span class="key"></span>red: not a word that counts here
+            </p>
+          }
         } @else {
           <p class="none">None yet</p>
         }

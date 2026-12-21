@@ -1,15 +1,6 @@
-import { buildIndex, canBuild, checkMatch, define, findSubWords, sig, validate } from './words';
+import { buildIndex, canBuild, checkMatch, findSubWords, sig, validate } from './words';
 
-const LIST = [
-  'AT\t(prep) at',
-  'CAT\t(noun) a small feline',
-  'CATS\t@CAT noun',
-  'ACT\t(verb) to do something',
-  'TAC',
-  'TACT\t(noun) diplomacy',
-  'SCAT\t(verb) to leave hastily',
-  'DOG\t(noun) a canine',
-].join('\n');
+const LIST = ['AT', 'CAT', 'CATS', 'ACT', 'TAC', 'TACT', 'SCAT', 'DOG'];
 
 describe('words', () => {
   const idx = buildIndex(LIST);
@@ -18,22 +9,16 @@ describe('words', () => {
     expect(sig('CAT')).toBe('ACT');
   });
 
-  it('buildIndex groups anagrams and keeps definitions', () => {
+  it('buildIndex groups anagrams, uppercases and skips blanks and repeats', () => {
     expect(idx.set.size).toBe(8);
     expect(idx.bySig.get('ACT')).toEqual(['CAT', 'ACT', 'TAC']);
-    expect(idx.defs.has('TAC')).toBe(false);
+    expect(buildIndex([' cat', 'CAT', '', 'act ']).set).toEqual(new Set(['CAT', 'ACT']));
   });
 
   it('findSubWords respects letter counts, min length, and sorts', () => {
     expect(findSubWords(idx, 'CATS')).toEqual(['ACT', 'CAT', 'CATS', 'SCAT', 'TAC']);
     // TACT needs two Ts; it only appears when the seed has two.
     expect(findSubWords(idx, 'TACT')).toEqual(['ACT', 'CAT', 'TAC', 'TACT']);
-  });
-
-  it('define resolves @BASE references', () => {
-    expect(define(idx, 'CAT')).toBe('(noun) a small feline');
-    expect(define(idx, 'CATS')).toBe('(noun) form of CAT: a small feline');
-    expect(define(idx, 'TAC')).toBe('');
   });
 
   it('validate checks empty, characters and membership', () => {
@@ -82,5 +67,22 @@ describe('matching', () => {
     expect(miss('dog')).toBe('“DOG” can’t be made from the letters of “CATS”.');
     expect(miss('at')).toBe('“AT” is too short. Only words of 3+ letters count.');
     expect(miss('sat')).toBe('“SAT” is not in the word list.');
+  });
+
+  it('checkMatch marks guesses from the other (hard) word list as real misses', () => {
+    const other = new Set(['SAT', 'DOGS', 'AS']);
+    const check = (s: string) => checkMatch(idx, 'CATS', matches, new Set(), s, other);
+    expect(check('sat')).toEqual({
+      kind: 'miss',
+      word: 'SAT',
+      msg: '“SAT” is a real word, but it isn’t one of the common words in this game.',
+      real: true,
+    });
+    // Only words that can be made from the seed, and are long enough, count as real.
+    expect(check('dogs')).toMatchObject({ kind: 'miss', real: false });
+    expect(check('as')).toMatchObject({ kind: 'miss', real: false });
+    expect(check('tsk')).toMatchObject({ kind: 'miss', real: false });
+    // Without the other list nothing is marked real.
+    expect(checkMatch(idx, 'CATS', matches, new Set(), 'sat')).toMatchObject({ real: false });
   });
 });

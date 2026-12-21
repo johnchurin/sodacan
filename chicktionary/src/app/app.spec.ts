@@ -2,13 +2,24 @@ import { ApplicationRef as ApplicationRefToken } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
 
-const LIST = 'CAT\t(noun) a small feline\nACT\t(verb) to do something\nCATS\t@CAT noun\nAT\n';
+const WORDS = ['CAT', 'ACT', 'CATS'];
+
+/** all_words.json, plus dictionaryapi.dev answers: CATS is defined, other words aren't found. */
+async function fakeFetch(url: string): Promise<Response> {
+  if (url.includes('dictionaryapi.dev')) {
+    if (url.endsWith('/cats')) {
+      return new Response(JSON.stringify([{ meanings: [{ partOfSpeech: 'noun', definitions: [{ definition: 'More than one cat.' }] }] }]));
+    }
+    return new Response('{}', { status: 404 });
+  }
+  return new Response(JSON.stringify(WORDS));
+}
 
 describe('App', () => {
   beforeEach(async () => {
     vi.stubGlobal(
       'fetch',
-      vi.fn(async () => new Response(LIST, { status: 200 })),
+      vi.fn(fakeFetch),
     );
     await TestBed.configureTestingModule({ imports: [App] }).compileComponents();
   });
@@ -33,7 +44,7 @@ describe('App', () => {
     const el = await setup();
     expect(el.querySelector('#status')?.textContent).toContain('Ready');
     expect(el.querySelector('button')!.disabled).toBe(false);
-    expect(el.querySelector('footer')?.textContent).toContain('4 words loaded');
+    expect(el.querySelector('footer')?.textContent).toContain('3 words loaded');
   });
 
   it('hides every word as a blank tile until guessed', async () => {
@@ -53,9 +64,12 @@ describe('App', () => {
     expect(items[2].getAttribute('data-word')).toBe('CATS');
     expect(items[2].classList).toContain('seed');
     expect(items[2].classList).not.toContain('found');
-    expect(items[2].querySelector('.tip')!.textContent).toBe(
-      'Seed word. (noun) form of CAT: a small feline',
-    );
+    // The definition is looked up from dictionaryapi.dev when the tooltip first opens.
+    expect(items[2].querySelector('.tip')!.textContent).toBe('Seed word. Looking up…');
+    items[2].dispatchEvent(new Event('mouseenter'));
+    await new Promise((r) => setTimeout(r));
+    await TestBed.inject(ApplicationRefToken).whenStable();
+    expect(items[2].querySelector('.tip')!.textContent).toBe('Seed word. (noun) More than one cat.');
     // No hidden answers leak into the hidden tiles.
     expect(
       items
@@ -82,9 +96,11 @@ describe('App', () => {
     expect(items.map((li) => li.getAttribute('data-word'))).toEqual(['ACT', 'CAT', 'CATS']);
     expect(items.map((li) => li.classList.contains('found'))).toEqual([false, true, false]);
     expect(items[2].classList).toContain('seed');
-    expect(items[2].querySelector('.tip')!.textContent).toBe(
-      'Seed word. (noun) form of CAT: a small feline',
-    );
+    expect(items[2].querySelector('.tip')!.textContent).toBe('Seed word. Looking up…');
+    items[0].dispatchEvent(new Event('focus'));
+    await new Promise((r) => setTimeout(r));
+    await TestBed.inject(ApplicationRefToken).whenStable();
+    expect(items[0].querySelector('.tip')!.textContent).toBe('No definition found.');
     expect(el.querySelector('#matchStatus')?.textContent).toContain('You found 1 of 2');
     expect(el.querySelector<HTMLInputElement>('#match')!.disabled).toBe(true);
     expect(el.querySelector<HTMLButtonElement>('button.secondary')!.disabled).toBe(true);
@@ -160,7 +176,7 @@ describe('App', () => {
     const el = await setup();
     search(el, 'cats');
     await TestBed.inject(ApplicationRefToken).whenStable();
-    const missed = () => [...el.querySelectorAll('ul.missed li')].map((li) => li.textContent?.trim());
+    const missed = () => [...el.querySelectorAll('ul.missed li')].map((li) => li.firstChild?.textContent?.trim());
     expect(missed()).toEqual([]);
     expect(el.querySelector('#gmissed')?.parentElement?.textContent).toContain('None yet');
 

@@ -2,10 +2,13 @@
 export interface GameConfig {
   /** Game name, shown in the breadcrumb and heading. */
   readonly name: string;
-  /** Word list to fetch: "WORD<TAB>definition" lines (the definition is optional). */
+  /** JSON list of the game's words (uppercase, 3+ letters): seed words and answers come from it. */
   readonly wordList: string;
+  /**
+   * Optional JSON list of other real words that aren't in the game's list. A guess that is one of
+   * them is shown in green in the missed guesses, rather than red.
+   */
+  readonly otherWords?: string;
   /** Credit for the word list, shown at the bottom of the page. */
   readonly wordSource: string;
-  /** Look definitions up on dictionaryapi.dev instead of using the word list's own. */
-  readonly onlineDefinitions: boolean;
 }

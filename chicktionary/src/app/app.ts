@@ -10,12 +10,23 @@ import {
 } from '@angular/core';
 import { lookUp } from './dictionary';
 import { GAME } from './game';
-import { WordIndex, buildIndex, checkMatch, define, findSubWords, validate } from './words';
+import { WordIndex, buildIndex, checkMatch, findSubWords, validate } from './words';
 
 interface Result {
   readonly word: string;
-  readonly tip: string;
   readonly seed: boolean;
+}
+
+interface Miss {
+  readonly word: string;
+  /** A real word that just isn't in this game's list (Peeptionary's hard words). */
+  readonly real: boolean;
+}
+
+async function fetchWords(url: string): Promise<string[]> {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(res.status + ' ' + res.statusText);
+  return res.json();
 }
 
 @Component({
@@ -29,8 +40,10 @@ export class App {
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly injector = inject(Injector);
   private idx: WordIndex | null = null;
+  /** Other real words (game.otherWords), loaded in the background; empty until then. */
+  private otherWords: ReadonlySet<string> = new Set();
   protected readonly game = GAME;
-  /** Online definitions looked up so far ('' = none found); only used when game.onlineDefinitions. */
+  /** Definitions from dictionaryapi.dev looked up so far ('' = none found). */
   protected readonly onlineDefs = signal<ReadonlyMap<string, string>>(new Map());
   /** Words whose last lookup couldn't reach the dictionary. */
   protected readonly lookupFailed = signal<ReadonlySet<string>>(new Set());
@@ -50,7 +63,7 @@ export class App {
   protected readonly lastFound = signal('');
   protected readonly matchStatus = signal('');
   /** Guesses that aren't in the matching list, in the order they were tried. */
-  protected readonly missed = signal<readonly string[]>([]);
+  protected readonly missed = signal<readonly Miss[]>([]);
   protected readonly matchError = signal(false);
   /** Words the user has to guess: every match except the seed, which is always shown. */
   protected readonly toGuess = computed(() => this.results().filter((r) => !r.seed).length);
@@ -79,15 +92,20 @@ export class App {
 
   private async load(): Promise<void> {
     try {
-      const res = await fetch(GAME.wordList);
-      if (!res.ok) throw new Error(res.status + ' ' + res.statusText);
-      this.idx = buildIndex(await res.text());
+      this.idx = buildIndex(await fetchWords(GAME.wordList));
     } catch (e) {
       this.error.set(true);
       this.status.set('Could not load the word list (' + (e as Error).message + ').');
       return;
     }
     this.wordCount.set('(' + this.idx.set.size.toLocaleString() + ' words loaded.)');
+    if (GAME.otherWords) {
+      // Only needed to colour missed guesses, so the game can start without it.
+      fetchWords(GAME.otherWords).then(
+        (words) => (this.otherWords = new Set(words)),
+        () => {},
+      );
+    }
     this.status.set('Ready. Enter a seed word.');
     this.ready.set(true);
     this.seedInput().nativeElement.focus();
@@ -114,13 +132,7 @@ export class App {
       `${total} word${total === 1 ? '' : 's'} of 3+ letters can be made from “${v.word}”.`,
     );
     this.results.set(
-      words.map((w) => ({
-        word: w,
-        seed: w === v.word,
-        tip:
-          (w === v.word ? 'Seed word. ' : '') +
-          (GAME.onlineDefinitions ? '' : define(idx, w) || 'No definition available.'),
-      })),
+      words.map((w) => ({ word: w, seed: w === v.word })),
     );
     if (total) {
       afterNextRender(() => this.matchInput()?.nativeElement.focus(), { injector: this.injector });
@@ -131,9 +143,9 @@ export class App {
     event.preventDefault();
     const idx = this.idx;
     if (!idx || !this.results().length || this.revealed()) return;
-    const r = checkMatch(idx, this.seedWord(), this.matchSet(), this.found(), input.value);
-    if (r.kind === 'miss' && !this.missed().includes(r.word)) {
-      this.missed.update((m) => [...m, r.word]);
+    const r = checkMatch(idx, this.seedWord(), this.matchSet(), this.found(), input.value, this.otherWords);
+    if (r.kind === 'miss' && !this.missed().some((m) => m.word === r.word)) {
+      this.missed.update((m) => [...m, { word: r.word, real: r.real }]);
     }
     if (r.kind === 'invalid' || r.kind === 'miss') {
       this.matchError.set(true);
@@ -171,19 +183,19 @@ export class App {
     this.matchStatus.set(`All words revealed. You found ${n} of ${total}.`);
   }
 
-  /** Tooltip text for a visible word. */
-  protected tipText(r: Result): string {
-    if (!GAME.onlineDefinitions) return r.tip;
-    const d = this.onlineDefs().get(r.word);
+  /** Tooltip text for a visible word: its definition from dictionaryapi.dev. */
+  protected tipText(word: string, seed = false): string {
+    const prefix = seed ? 'Seed word. ' : '';
+    const d = this.onlineDefs().get(word);
     if (d === undefined) {
-      return r.tip + (this.lookupFailed().has(r.word) ? 'Couldn’t reach the online dictionary. Try again later.' : 'Looking up…');
+      return prefix + (this.lookupFailed().has(word) ? 'Couldn’t reach the online dictionary. Try again later.' : 'Looking up…');
     }
-    return r.tip + (d || 'No definition found.');
+    return prefix + (d || 'No definition found.');
   }
 
-  /** With online definitions, fetches a word's definition the first time its tooltip opens. */
+  /** Fetches a word's definition the first time its tooltip opens. */
   protected lookUpDefinition(word: string): void {
-    if (!GAME.onlineDefinitions || this.onlineDefs().has(word) || this.lookingUp.has(word)) return;
+    if (this.onlineDefs().has(word) || this.lookingUp.has(word)) return;
     this.lookingUp.add(word);
     this.setFailed(word, false);
     lookUp(word)

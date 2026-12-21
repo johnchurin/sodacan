@@ -4,7 +4,6 @@ export interface WordIndex {
   /** Sorted-letter signature -> words with exactly those letters. */
   readonly bySig: ReadonlyMap<string, readonly string[]>;
   readonly set: ReadonlySet<string>;
-  readonly defs: ReadonlyMap<string, string>;
 }
 
 export type Validation = { ok: true; word: string } | { ok: false; msg: string };
@@ -16,35 +15,20 @@ export function sig(w: string): string {
   return w.split('').sort().join('');
 }
 
-/** Builds the index from "WORD<TAB>definition" lines (definition optional). */
-export function buildIndex(text: string): WordIndex {
+/** Builds the index from a list of words (e.g. the contents of all_words.json). */
+export function buildIndex(words: readonly string[]): WordIndex {
   const bySig = new Map<string, string[]>();
   const set = new Set<string>();
-  const defs = new Map<string, string>();
-  for (const line of text.split('\n')) {
-    const tab = line.indexOf('\t');
-    const w = (tab < 0 ? line : line.slice(0, tab)).trim().toUpperCase();
-    if (!w) continue;
-    if (tab >= 0) defs.set(w, line.slice(tab + 1));
+  for (const word of words) {
+    const w = word.trim().toUpperCase();
+    if (!w || set.has(w)) continue;
     set.add(w);
     const s = sig(w);
     const a = bySig.get(s);
     if (a) a.push(w);
     else bySig.set(s, [w]);
   }
-  return { bySig, set, defs };
-}
-
-/** Brief definition; "@BASE pos" entries point at the base word's definition. */
-export function define(idx: WordIndex, w: string): string {
-  let d = idx.defs.get(w);
-  if (d == null) return '';
-  const m = d.match(/^@([A-Z]+)\s*(.*)$/);
-  if (m) {
-    const base = (idx.defs.get(m[1]) || '').replace(/^@\S+\s*/, '').replace(/^\([^)]*\)\s*/, '');
-    d = (m[2] ? '(' + m[2] + ') ' : '') + 'form of ' + m[1] + (base ? ': ' + base : '');
-  }
-  return d;
+  return { bySig, set };
 }
 
 /**
@@ -104,16 +88,21 @@ export type MatchResult =
   | { kind: 'found'; word: string }
   | { kind: 'already'; word: string }
   | { kind: 'seed'; word: string }
-  | { kind: 'miss'; word: string; msg: string }
+  | { kind: 'miss'; word: string; msg: string; real: boolean }
   | { kind: 'invalid'; msg: string };
 
-/** Checks a guessed word against the seed's matching list, explaining why a miss missed. */
+/**
+ * Checks a guessed word against the seed's matching list, explaining why a miss missed.
+ * `otherWords` (Peeptionary's hard_words.json) are real words that aren't in the game's own
+ * list: a guess made from the seed's letters that is one of them is a "real" miss.
+ */
 export function checkMatch(
   idx: WordIndex,
   seed: string,
   matches: ReadonlySet<string>,
   found: ReadonlySet<string>,
   input: string | null | undefined,
+  otherWords?: ReadonlySet<string>,
 ): MatchResult {
   const w = (input || '').trim().toUpperCase();
   if (!w) return { kind: 'invalid', msg: 'Type a word to look for.' };
@@ -125,9 +114,13 @@ export function checkMatch(
     return { kind: found.has(w) ? 'already' : 'found', word: w };
   }
   let msg: string;
+  let real = false;
   if (!canBuild(seed, w)) msg = '“' + w + '” can’t be made from the letters of “' + seed + '”.';
   else if (w.length < MIN_LEN) msg = '“' + w + '” is too short. Only words of 3+ letters count.';
-  else if (!idx.set.has(w)) msg = '“' + w + '” is not in the word list.';
+  else if (otherWords?.has(w)) {
+    real = true;
+    msg = '“' + w + '” is a real word, but it isn’t one of the common words in this game.';
+  } else if (!idx.set.has(w)) msg = '“' + w + '” is not in the word list.';
   else msg = '“' + w + '” is not in the matching list.';
-  return { kind: 'miss', word: w, msg };
+  return { kind: 'miss', word: w, msg, real };
 }
