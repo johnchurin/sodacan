@@ -10,7 +10,7 @@ import {
 } from '@angular/core';
 import { lookUp } from './dictionary';
 import { GAME } from './game';
-import { WordIndex, buildIndex, checkMatch, findSubWords, validate } from './words';
+import { WordIndex, buildIndex, checkMatch, findSubWords, pickSeed, validate } from './words';
 
 interface Result {
   readonly word: string;
@@ -37,6 +37,9 @@ async function fetchWords(url: string): Promise<string[]> {
 export class App {
   private readonly seedInput = viewChild.required<ElementRef<HTMLInputElement>>('seedInput');
   private readonly matchInput = viewChild<ElementRef<HTMLInputElement>>('matchInput');
+  private readonly nextSeedButton = viewChild<ElementRef<HTMLButtonElement>>('nextSeedButton');
+  /** Seed words for the Next Seed Word button (game.seeds); empty when the player types seeds. */
+  private seeds: readonly string[] = [];
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly injector = inject(Injector);
   private idx: WordIndex | null = null;
@@ -92,7 +95,12 @@ export class App {
 
   private async load(): Promise<void> {
     try {
-      this.idx = buildIndex(await fetchWords(GAME.wordList));
+      const [words, seeds] = await Promise.all([
+        fetchWords(GAME.wordList),
+        GAME.seeds ? fetchWords(GAME.seeds) : Promise.resolve([]),
+      ]);
+      this.idx = buildIndex(words);
+      this.seeds = seeds.map((s) => s.trim().toUpperCase()).filter((s) => this.idx!.set.has(s));
     } catch (e) {
       this.error.set(true);
       this.status.set('Could not load the word list (' + (e as Error).message + ').');
@@ -106,13 +114,29 @@ export class App {
         () => {},
       );
     }
-    this.status.set('Ready. Enter a seed word.');
+    this.status.set(GAME.seeds ? 'Ready. Press Next Seed Word to start.' : 'Ready. Enter a seed word.');
     this.ready.set(true);
-    this.seedInput().nativeElement.focus();
+    if (GAME.seeds) {
+      afterNextRender(() => this.nextSeedButton()?.nativeElement.focus(), { injector: this.injector });
+    } else {
+      this.seedInput().nativeElement.focus();
+    }
+  }
+
+  /** Next Seed Word: starts a round with a random seed from game.seeds. */
+  protected nextSeed(event: Event): void {
+    event.preventDefault();
+    const seed = pickSeed(this.seeds, this.seedWord());
+    if (seed) this.start(seed);
   }
 
   protected submit(event: Event, value: string): void {
     event.preventDefault();
+    this.start(value);
+  }
+
+  /** Starts a round with the given seed word (if it's valid). */
+  private start(value: string): void {
     const idx = this.idx;
     if (!idx) return;
     this.results.set([]);

@@ -25,7 +25,7 @@ public/                 the deployed site
     peeptionary/        built copy of Peeptionary (generated — don't edit)
 chicktionary/           Chicktionary and Peeptionary source (Angular)
   public/all_words.json Chicktionary's words (from johnchurin/tionary)
-  peeptionary/          Peeptionary's easy_words.json and hard_words.json (from johnchurin/tionary)
+  peeptionary/          Peeptionary's easy_words.json, hard_words.json and good_seeds.json (from johnchurin/tionary)
 about-the-site.md       source text for the About this Site page (not deployed)
 slides/                 original slide decks (not deployed)
 ```
@@ -130,6 +130,8 @@ To refresh them, copy its `words/*.json` files here and rebuild both games:
 - `chicktionary/peeptionary/hard_words.json`: every other Scrabble word. In Peeptionary, a missed
   guess that can be made from the seed's letters and is in this list shows in green (a real
   word, just not a common one); other missed guesses show in red.
+- `chicktionary/peeptionary/good_seeds.json`: Peeptionary's seed words. Players don't type a seed;
+  the Next Seed Word button picks one of these at random.
 
 Both games look definitions up live from [dictionaryapi.dev](https://dictionaryapi.dev/) when a
 word's tooltip opens (`src/app/dictionary.ts`), after the pointer has rested on it for a second.

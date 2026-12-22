@@ -15,12 +15,27 @@
 <main>
   <h1>{{ game.name }}</h1>
   <p class="sub">
-    Enter a valid seed word, then guess every word that can be built from its letters (each letter
+    {{ game.seeds ? 'Press Next Seed Word' : 'Enter a valid seed word' }}, then guess every word that can be built from its letters (each letter
     used at most as many times as it appears). Only words of 3 or more letters count. Each blank
     tile is a hidden word, one dash per letter; the seed word itself is shown for you. Hover over
     (or tab to) a guessed word to see a brief definition.
   </p>
 
+  @if (game.seeds) {
+    <form class="seeds" novalidate (submit)="nextSeed($event)">
+      <button #nextSeedButton type="submit" [disabled]="!ready()">Next Seed Word</button>
+      <label for="seed">Seed word</label>
+      <input
+        #seedInput
+        id="seed"
+        name="seed"
+        readonly
+        [value]="seedWord()"
+        placeholder="—"
+        aria-describedby="status"
+      />
+    </form>
+  } @else {
   <form novalidate (submit)="submit($event, seedInput.value)">
     <label for="seed">Seed word</label>
     <input
@@ -37,6 +52,7 @@
     />
     <button type="submit" [disabled]="!ready()">Find words</button>
   </form>
+  }
 
   <p id="status" role="status" aria-live="polite" [class.err]="error()">{{ status() }}</p>
 

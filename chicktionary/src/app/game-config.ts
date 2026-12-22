@@ -9,6 +9,11 @@ export interface GameConfig {
    * them is shown in green in the missed guesses, rather than red.
    */
   readonly otherWords?: string;
+  /**
+   * Optional JSON list of seed words. When set, the player doesn't type a seed word: a
+   * "Next Seed Word" button picks one of these at random and shows it in a read-only field.
+   */
+  readonly seeds?: string;
   /** Credit for the word list, shown at the bottom of the page. */
   readonly wordSource: string;
 }

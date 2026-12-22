@@ -1,4 +1,4 @@
-import { buildIndex, canBuild, checkMatch, findSubWords, sig, validate } from './words';
+import { buildIndex, canBuild, checkMatch, findSubWords, pickSeed, sig, validate } from './words';
 
 const LIST = ['AT', 'CAT', 'CATS', 'ACT', 'TAC', 'TACT', 'SCAT', 'DOG'];
 
@@ -29,6 +29,18 @@ describe('words', () => {
       msg: '“ZZZ” is not in the word list. Please try another word.',
     });
     expect(validate(idx, ' cats ')).toEqual({ ok: true, word: 'CATS' });
+  });
+});
+
+describe('pickSeed', () => {
+  it('picks at random but never repeats the current seed', () => {
+    const seeds = ['ALPHA', 'BRAVO', 'CHARLIE'];
+    expect(pickSeed(seeds, '', () => 0)).toBe('ALPHA');
+    expect(pickSeed(seeds, '', () => 0.99)).toBe('CHARLIE');
+    expect(pickSeed(seeds, 'ALPHA', () => 0)).toBe('BRAVO');
+    for (let i = 0; i < 20; i++) expect(pickSeed(seeds, 'BRAVO')).not.toBe('BRAVO');
+    expect(pickSeed(['ONLY'], 'ONLY')).toBe('ONLY');
+    expect(pickSeed([], '')).toBe('');
   });
 });
 

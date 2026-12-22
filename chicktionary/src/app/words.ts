@@ -72,6 +72,12 @@ export function validate(idx: WordIndex, input: string | null | undefined): Vali
   return { ok: true, word: w };
 }
 
+/** A random seed word from `seeds`, other than `current` (so the same seed never comes up twice in a row). */
+export function pickSeed(seeds: readonly string[], current: string, random: () => number = Math.random): string {
+  const choices = seeds.length > 1 ? seeds.filter((s) => s !== current) : seeds;
+  return choices[Math.floor(random() * choices.length)] ?? '';
+}
+
 /** True if `word` can be built from the seed's letters (each used at most as often as it appears). */
 export function canBuild(seed: string, word: string): boolean {
   const counts = new Map<string, number>();
