@@ -26,8 +26,10 @@ public/                 the deployed site
 chicktionary/           Chicktionary and Peeptionary source (Angular)
   public/all_words.json Chicktionary's words (from johnchurin/tionary)
   peeptionary/          Peeptionary's easy_words.json, hard_words.json and good_seeds.json (from johnchurin/tionary)
+  peeptionary-blocklist.txt  words kept out of Peeptionary's answers and seeds
 about-the-site.md       source text for the About this Site page (not deployed)
 slides/                 original slide decks (not deployed)
+tools/                  update_peeptionary_words.py (not deployed)
 ```
 
 All links between pages are relative, so the site works from any host.
@@ -121,8 +123,16 @@ npm run build:peeptionary   # rebuild into public/games/peeptionary
 ```
 
 The word lists come from [johnchurin/tionary](https://github.com/johnchurin/tionary), which
-generates them from the Scrabble word list and the Google 10,000 common words (see its README).
-To refresh them, copy its `words/*.json` files here and rebuild both games:
+generates them from the Scrabble word list and Google's 20,000 most common words (see its README).
+To refresh them, copy `all_words.json` here for Chicktionary; for Peeptionary run
+
+```bash
+python3 tools/update_peeptionary_words.py /path/to/tionary/words
+```
+
+which copies the other three files, leaving out the crude words listed in
+`chicktionary/peeptionary-blocklist.txt` (the 20k list isn't cleaned of them). Then rebuild both games.
+
 
 - `chicktionary/public/all_words.json`: every valid Scrabble word of 3+ letters. Chicktionary's words.
 - `chicktionary/peeptionary/easy_words.json`: the common words that are valid Scrabble words.

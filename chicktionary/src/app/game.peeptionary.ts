@@ -10,5 +10,5 @@ export const GAME: GameConfig = {
   otherWords: 'hard_words.json',
   seeds: 'good_seeds.json',
   wordSource:
-    'Word source: the most common English words (google-10000-english, no swears) that are valid Scrabble words. Definitions from dictionaryapi.dev.',
+    'Word source: the 20,000 most common English words (google-10000-english) that are valid Scrabble words. Definitions from dictionaryapi.dev.',
 };

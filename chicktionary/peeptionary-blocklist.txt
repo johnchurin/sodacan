@@ -1,0 +1,75 @@
+# Words kept out of Peeptionary's answers and seed words (one per line; # starts a comment).
+# The tionary lists come from a 20,000-word list that isn't cleaned of crude words.
+# Blocked words move to the "hard" list, so guessing one counts as a real word that isn't in the game.
+# Edit this file, then run:  python3 tools/update_peeptionary_words.py /path/to/tionary/words
+
+# Swears and insults
+ASS
+ASSES
+BASTARD
+BITCH
+BITCHES
+CRAP
+DAMN
+DAMNED
+HELL
+
+# Sexual or explicit
+ANAL
+BONDAGE
+BOOB
+BOOBS
+BOOTY
+COCK
+COCKS
+CONDOM
+CONDOMS
+CUM
+DICK
+DICKS
+EJACULATION
+ERECTION
+EROTIC
+EROTICA
+FETISH
+HOOKER
+HORNY
+MASTURBATING
+MASTURBATION
+NIPPLE
+NIPPLES
+NUDE
+NUDES
+ORGASM
+ORGASMS
+PENIS
+PIMP
+PORN
+PORNO
+PORNOGRAPHY
+PROSTITUTION
+PUSSIES
+PUSSY
+RAPE
+RAPED
+SEX
+SEXES
+SEXY
+SPERM
+STRIPPER
+STRIPPERS
+THONG
+TIT
+TITS
+VAGINA
+VAGINAL
+VAGINAS
+
+# Slurs and outdated terms
+DYKE
+HOMO
+QUEER
+TRANNY
+TRANSEXUAL
+TRANSEXUALS
+TRANSSEXUAL
