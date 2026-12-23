@@ -21,7 +21,7 @@ public/                 the deployed site
     homonyms/           Homonyms (homonyms.json from johnchurin/homonyms)
     word-chain/         Word Chain (chains.json from johnchurin/word_chain)
     famous-faces/       Famous Faces (actor list from johnchurin/actors)
-    choices/            Choices (questions.json from johnchurin/choices)
+    choices/            Choices (general_questions.json and spelling_questions.json from johnchurin/choices)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
     peeptionary/        built copy of Peeptionary (generated — don't edit)
 chicktionary/           Chicktionary and Peeptionary source (Angular)
@@ -100,9 +100,10 @@ from Wikimedia as 500-pixel-wide copies (`thumbUrl` in the page), falling back t
 
 ## Choices
 
-`public/games/choices/questions.json` comes from
+`public/games/choices/general_questions.json` and `spelling_questions.json` come from
 [johnchurin/choices](https://github.com/johnchurin/choices), whose README describes the game.
-To refresh it, copy the latest `questions.json` from that repo into the game folder.
+The game combines both files into one pool of questions. To refresh them, copy the latest
+files from that repo into the game folder.
 Questions with more than four choices are skipped, since the page always shows four cards.
 The optional live-voting mode and backend described in that repo's `VOTING.md` aren't built yet.
 

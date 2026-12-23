@@ -19,7 +19,7 @@
   .btn.alt { background: transparent; color: #1d5f9e; }
   .btn:disabled { opacity: .35; cursor: default; }
   .btn:focus-visible, .choice:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-  .question { margin: 1.5rem 0 .3rem; font-size: 2.2rem; font-weight: 800; line-height: 1.25; }
+  .question { margin: 1.5rem 0 .3rem; font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.25; }
   .pick { margin: 0 0 1rem; font-size: 1.25rem; color: var(--muted); }
   /* Always four cards in one row, to match the four buttons of a voting device. */
   .choices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.35rem, 1.5vw, 1rem); }
@@ -44,7 +44,7 @@
   .letter { font-size: 1.1rem; font-weight: 700; color: var(--muted); }
   .answer {
     font-weight: 800; font-size: clamp(.8rem, 2.3vw, 1.6rem); line-height: 1.2;
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;   /* no hyphens: they would misspell the spelling answers */
   }
   .status { font-size: 1.35rem; font-weight: 700; margin: 1.2rem 0 0; min-height: 1.5em; }
   .status.win { color: #1f7a3a; } .status.miss { color: #a33; }
@@ -184,9 +184,11 @@
   $("next").addEventListener("click", nextQuestion);
   $("reveal").addEventListener("click", reveal);
 
-  fetch("questions.json").then(r => r.json()).then(data => {
+  // Both question files are combined into one pool.
+  const FILES = ["general_questions.json", "spelling_questions.json"];
+  Promise.all(FILES.map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); }))).then(lists => {
     // At most four choices fit the cards.
-    questions = data.filter(q => q.choices.length >= 2 && q.choices.length <= CARDS);
+    questions = lists.flat().filter(q => q.choices.length >= 2 && q.choices.length <= CARDS);
     $("next").textContent = "Next Question";
     $("next").disabled = false;
   }).catch(() => { $("next").textContent = "Couldn't load the questions — please refresh"; });

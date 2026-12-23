@@ -1,0 +1,4402 @@
+[
+  {
+    "question": "Which planet is closest to the sun?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Venus",
+        "correct": false
+      },
+      {
+        "answer": "Mercury",
+        "correct": true
+      },
+      {
+        "answer": "Mars",
+        "correct": false
+      },
+      {
+        "answer": "Earth",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "How many continents are there?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "6",
+        "correct": false
+      },
+      {
+        "answer": "7",
+        "correct": true
+      },
+      {
+        "answer": "8",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the largest organ of the human body?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Liver",
+        "correct": false
+      },
+      {
+        "answer": "Brain",
+        "correct": false
+      },
+      {
+        "answer": "Skin",
+        "correct": true
+      },
+      {
+        "answer": "Lungs",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which country hosted the first modern Olympics in 1896?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "France",
+        "correct": false
+      },
+      {
+        "answer": "Greece",
+        "correct": true
+      },
+      {
+        "answer": "England",
+        "correct": false
+      },
+      {
+        "answer": "Italy",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the capital of Canada?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Toronto",
+        "correct": false
+      },
+      {
+        "answer": "Vancouver",
+        "correct": false
+      },
+      {
+        "answer": "Montreal",
+        "correct": false
+      },
+      {
+        "answer": "Ottawa",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "What does CPU stand for?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Central Processing Unit",
+        "correct": true
+      },
+      {
+        "answer": "Computer Personal Unit",
+        "correct": false
+      },
+      {
+        "answer": "Central Program Utility",
+        "correct": false
+      },
+      {
+        "answer": "Core Processing Unit",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which ocean is the deepest?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Atlantic",
+        "correct": false
+      },
+      {
+        "answer": "Indian",
+        "correct": false
+      },
+      {
+        "answer": "Arctic",
+        "correct": false
+      },
+      {
+        "answer": "Pacific",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "In what year did the Titanic sink?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1905",
+        "correct": false
+      },
+      {
+        "answer": "1912",
+        "correct": true
+      },
+      {
+        "answer": "1918",
+        "correct": false
+      },
+      {
+        "answer": "1923",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the currency of Mexico?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Peso",
+        "correct": true
+      },
+      {
+        "answer": "Real",
+        "correct": false
+      },
+      {
+        "answer": "Bolívar",
+        "correct": false
+      },
+      {
+        "answer": "Colón",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Who wrote 'The Great Gatsby'?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Ernest Hemingway",
+        "correct": false
+      },
+      {
+        "answer": "F. Scott Fitzgerald",
+        "correct": true
+      },
+      {
+        "answer": "John Steinbeck",
+        "correct": false
+      },
+      {
+        "answer": "Mark Twain",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which vitamin does sunlight help your body produce?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A",
+        "correct": false
+      },
+      {
+        "answer": "B12",
+        "correct": false
+      },
+      {
+        "answer": "C",
+        "correct": false
+      },
+      {
+        "answer": "D",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which US state was an independent republic for nearly 10 years?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "California",
+        "correct": false
+      },
+      {
+        "answer": "Hawaii",
+        "correct": false
+      },
+      {
+        "answer": "Texas",
+        "correct": true
+      },
+      {
+        "answer": "Vermont",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What gas gives soda its fizz?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Oxygen",
+        "correct": false
+      },
+      {
+        "answer": "Nitrogen",
+        "correct": false
+      },
+      {
+        "answer": "Carbon dioxide",
+        "correct": true
+      },
+      {
+        "answer": "Helium",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which candy bar shares its name with our galaxy?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mars",
+        "correct": false
+      },
+      {
+        "answer": "Milky Way",
+        "correct": true
+      },
+      {
+        "answer": "Orbit",
+        "correct": false
+      },
+      {
+        "answer": "Eclipse",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is a group of lions called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A pack",
+        "correct": false
+      },
+      {
+        "answer": "A pride",
+        "correct": true
+      },
+      {
+        "answer": "A herd",
+        "correct": false
+      },
+      {
+        "answer": "A gang",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In which city is the Colosseum?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Athens",
+        "correct": false
+      },
+      {
+        "answer": "Rome",
+        "correct": true
+      },
+      {
+        "answer": "Istanbul",
+        "correct": false
+      },
+      {
+        "answer": "Naples",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which board game features Colonel Mustard?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Monopoly",
+        "correct": false
+      },
+      {
+        "answer": "Risk",
+        "correct": false
+      },
+      {
+        "answer": "Clue",
+        "correct": true
+      },
+      {
+        "answer": "Sorry!",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "How many stripes are on the US flag?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "11",
+        "correct": false
+      },
+      {
+        "answer": "13",
+        "correct": true
+      },
+      {
+        "answer": "15",
+        "correct": false
+      },
+      {
+        "answer": "50",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the main ingredient of hummus?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lentils",
+        "correct": false
+      },
+      {
+        "answer": "Chickpeas",
+        "correct": true
+      },
+      {
+        "answer": "Fava beans",
+        "correct": false
+      },
+      {
+        "answer": "Peanuts",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which of these is NOT a primary color of light?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Red",
+        "correct": false
+      },
+      {
+        "answer": "Green",
+        "correct": false
+      },
+      {
+        "answer": "Blue",
+        "correct": false
+      },
+      {
+        "answer": "Yellow",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "What is the fastest land animal?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Pronghorn",
+        "correct": false
+      },
+      {
+        "answer": "Cheetah",
+        "correct": true
+      },
+      {
+        "answer": "Greyhound",
+        "correct": false
+      },
+      {
+        "answer": "Lion",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which country gifted the US the Statue of Liberty?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "England",
+        "correct": false
+      },
+      {
+        "answer": "France",
+        "correct": true
+      },
+      {
+        "answer": "Spain",
+        "correct": false
+      },
+      {
+        "answer": "Italy",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What does 'E' stand for in E=mc²?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Electricity",
+        "correct": false
+      },
+      {
+        "answer": "Energy",
+        "correct": true
+      },
+      {
+        "answer": "Element",
+        "correct": false
+      },
+      {
+        "answer": "Emission",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which city hosted the 2016 Summer Olympics?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "London",
+        "correct": false
+      },
+      {
+        "answer": "Tokyo",
+        "correct": false
+      },
+      {
+        "answer": "Rio de Janeiro",
+        "correct": true
+      },
+      {
+        "answer": "Beijing",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which fruit has its seeds on the outside?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Kiwi",
+        "correct": false
+      },
+      {
+        "answer": "Strawberry",
+        "correct": true
+      },
+      {
+        "answer": "Fig",
+        "correct": false
+      },
+      {
+        "answer": "Pomegranate",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which artist painted 'Girl with a Pearl Earring'?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rembrandt",
+        "correct": false
+      },
+      {
+        "answer": "Vermeer",
+        "correct": true
+      },
+      {
+        "answer": "Van Gogh",
+        "correct": false
+      },
+      {
+        "answer": "Monet",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which of these instruments has 47 strings?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Violin",
+        "correct": false
+      },
+      {
+        "answer": "Harp",
+        "correct": true
+      },
+      {
+        "answer": "Cello",
+        "correct": false
+      },
+      {
+        "answer": "Banjo",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which element has the symbol Na?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Nitrogen",
+        "correct": false
+      },
+      {
+        "answer": "Nickel",
+        "correct": false
+      },
+      {
+        "answer": "Sodium",
+        "correct": true
+      },
+      {
+        "answer": "Neon",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which US president appears on the $50 bill?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lincoln",
+        "correct": false
+      },
+      {
+        "answer": "Grant",
+        "correct": true
+      },
+      {
+        "answer": "Jackson",
+        "correct": false
+      },
+      {
+        "answer": "Hamilton",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which country invented paper?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Egypt",
+        "correct": false
+      },
+      {
+        "answer": "Greece",
+        "correct": false
+      },
+      {
+        "answer": "China",
+        "correct": true
+      },
+      {
+        "answer": "India",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "How many players are on a baseball team's field defense?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "8",
+        "correct": false
+      },
+      {
+        "answer": "9",
+        "correct": true
+      },
+      {
+        "answer": "10",
+        "correct": false
+      },
+      {
+        "answer": "11",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the smallest bone in the human body?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Stapes (in the ear)",
+        "correct": true
+      },
+      {
+        "answer": "Pinky toe bone",
+        "correct": false
+      },
+      {
+        "answer": "Coccyx",
+        "correct": false
+      },
+      {
+        "answer": "Hyoid",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which novel opens with 'Call me Ishmael'?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Great Expectations",
+        "correct": false
+      },
+      {
+        "answer": "Moby-Dick",
+        "correct": true
+      },
+      {
+        "answer": "Treasure Island",
+        "correct": false
+      },
+      {
+        "answer": "Dracula",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "After a 2023 batch of discoveries, which planet reclaimed the record for most known moons?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Jupiter",
+        "correct": false
+      },
+      {
+        "answer": "Saturn",
+        "correct": true
+      },
+      {
+        "answer": "Neptune",
+        "correct": false
+      },
+      {
+        "answer": "Uranus",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the tallest mountain in the world measured base-to-peak (not sea level)?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Everest",
+        "correct": false
+      },
+      {
+        "answer": "K2",
+        "correct": false
+      },
+      {
+        "answer": "Mauna Kea",
+        "correct": true
+      },
+      {
+        "answer": "Denali",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which country has the most natural lakes?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Russia",
+        "correct": false
+      },
+      {
+        "answer": "Canada",
+        "correct": true
+      },
+      {
+        "answer": "USA",
+        "correct": false
+      },
+      {
+        "answer": "Finland",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What was the first feature-length animated film?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Pinocchio",
+        "correct": false
+      },
+      {
+        "answer": "Snow White and the Seven Dwarfs",
+        "correct": true
+      },
+      {
+        "answer": "Fantasia",
+        "correct": false
+      },
+      {
+        "answer": "Steamboat Willie",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "An earthworm's \"hearts\" are its aortic arches. How many pairs does it have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1",
+        "correct": false
+      },
+      {
+        "answer": "3",
+        "correct": false
+      },
+      {
+        "answer": "5",
+        "correct": true
+      },
+      {
+        "answer": "7",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which sea creature has three hearts?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Dolphin",
+        "correct": false
+      },
+      {
+        "answer": "Octopus",
+        "correct": true
+      },
+      {
+        "answer": "Shark",
+        "correct": false
+      },
+      {
+        "answer": "Sea turtle",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Who was the first woman to fly solo across the Atlantic?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Amelia Earhart",
+        "correct": true
+      },
+      {
+        "answer": "Bessie Coleman",
+        "correct": false
+      },
+      {
+        "answer": "Harriet Quimby",
+        "correct": false
+      },
+      {
+        "answer": "Sally Ride",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which language has the most native speakers?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "English",
+        "correct": false
+      },
+      {
+        "answer": "Hindi",
+        "correct": false
+      },
+      {
+        "answer": "Spanish",
+        "correct": false
+      },
+      {
+        "answer": "Mandarin Chinese",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which blood type is the 'universal donor'?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "AB+",
+        "correct": false
+      },
+      {
+        "answer": "O-",
+        "correct": true
+      },
+      {
+        "answer": "A+",
+        "correct": false
+      },
+      {
+        "answer": "B-",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the world's longest river by most measurements?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Congo",
+        "correct": false
+      },
+      {
+        "answer": "Nile",
+        "correct": true
+      },
+      {
+        "answer": "Yangtze",
+        "correct": false
+      },
+      {
+        "answer": "Mississippi",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which composer was deaf when he wrote his Ninth Symphony?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mozart",
+        "correct": false
+      },
+      {
+        "answer": "Bach",
+        "correct": false
+      },
+      {
+        "answer": "Beethoven",
+        "correct": true
+      },
+      {
+        "answer": "Haydn",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which planet is the hottest?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mercury",
+        "correct": false
+      },
+      {
+        "answer": "Venus",
+        "correct": true
+      },
+      {
+        "answer": "Mars",
+        "correct": false
+      },
+      {
+        "answer": "Jupiter",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which country's flag is square rather than rectangular?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Japan",
+        "correct": false
+      },
+      {
+        "answer": "Canada",
+        "correct": false
+      },
+      {
+        "answer": "Switzerland",
+        "correct": true
+      },
+      {
+        "answer": "Poland",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In 2023, which artist broke conductor Georg Solti's record for the most Grammy wins ever?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Quincy Jones",
+        "correct": false
+      },
+      {
+        "answer": "Beyoncé",
+        "correct": true
+      },
+      {
+        "answer": "Stevie Wonder",
+        "correct": false
+      },
+      {
+        "answer": "Taylor Swift",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The Great Wall of China was built mainly to defend against whom?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mongols/northern nomads",
+        "correct": true
+      },
+      {
+        "answer": "Japanese",
+        "correct": false
+      },
+      {
+        "answer": "Russians",
+        "correct": false
+      },
+      {
+        "answer": "Persians",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which human sense is most closely linked to memory?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Sight",
+        "correct": false
+      },
+      {
+        "answer": "Hearing",
+        "correct": false
+      },
+      {
+        "answer": "Smell",
+        "correct": true
+      },
+      {
+        "answer": "Touch",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "How many bones are in an adult human hand?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "19",
+        "correct": false
+      },
+      {
+        "answer": "23",
+        "correct": false
+      },
+      {
+        "answer": "27",
+        "correct": true
+      },
+      {
+        "answer": "31",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which singer released the 2014 album \"1989,\" named after her birth year?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Katy Perry",
+        "correct": false
+      },
+      {
+        "answer": "Taylor Swift",
+        "correct": true
+      },
+      {
+        "answer": "Adele",
+        "correct": false
+      },
+      {
+        "answer": "Lady Gaga",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In bowling, what is it called when you knock down all ten pins with your first ball?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A spare",
+        "correct": false
+      },
+      {
+        "answer": "A strike",
+        "correct": true
+      },
+      {
+        "answer": "A turkey",
+        "correct": false
+      },
+      {
+        "answer": "A split",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The city of Marrakech is in which North African country?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Egypt",
+        "correct": false
+      },
+      {
+        "answer": "Tunisia",
+        "correct": false
+      },
+      {
+        "answer": "Morocco",
+        "correct": true
+      },
+      {
+        "answer": "Algeria",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "On the sitcom \"Friends,\" what is the name of the coffee shop where the gang hangs out?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Monk's Café",
+        "correct": false
+      },
+      {
+        "answer": "Central Perk",
+        "correct": true
+      },
+      {
+        "answer": "The Daily Grind",
+        "correct": false
+      },
+      {
+        "answer": "Java Joe's",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In American football, how many points is a touchdown worth before the extra point?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "3",
+        "correct": false
+      },
+      {
+        "answer": "6",
+        "correct": true
+      },
+      {
+        "answer": "7",
+        "correct": false
+      },
+      {
+        "answer": "2",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which Italian city is built on a lagoon and famous for its gondolas?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Florence",
+        "correct": false
+      },
+      {
+        "answer": "Naples",
+        "correct": false
+      },
+      {
+        "answer": "Milan",
+        "correct": false
+      },
+      {
+        "answer": "Venice",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which fruit is the main ingredient in guacamole?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lime",
+        "correct": false
+      },
+      {
+        "answer": "Avocado",
+        "correct": true
+      },
+      {
+        "answer": "Tomato",
+        "correct": false
+      },
+      {
+        "answer": "Mango",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which actor played the title role in the 1994 film \"Forrest Gump\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Kevin Costner",
+        "correct": false
+      },
+      {
+        "answer": "Robin Williams",
+        "correct": false
+      },
+      {
+        "answer": "Tom Hanks",
+        "correct": true
+      },
+      {
+        "answer": "Bill Murray",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is the only US state whose name has just one syllable?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Utah",
+        "correct": false
+      },
+      {
+        "answer": "Maine",
+        "correct": true
+      },
+      {
+        "answer": "Ohio",
+        "correct": false
+      },
+      {
+        "answer": "Iowa",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Steve Jobs and Steve Wozniak co-founded which company in 1976?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Microsoft",
+        "correct": false
+      },
+      {
+        "answer": "IBM",
+        "correct": false
+      },
+      {
+        "answer": "Hewlett-Packard",
+        "correct": false
+      },
+      {
+        "answer": "Apple",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "On the standard US Monopoly board, which property costs the most to buy?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Park Place",
+        "correct": false
+      },
+      {
+        "answer": "Boardwalk",
+        "correct": true
+      },
+      {
+        "answer": "Marvin Gardens",
+        "correct": false
+      },
+      {
+        "answer": "Illinois Avenue",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "How many sides does an octagon have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "6",
+        "correct": false
+      },
+      {
+        "answer": "7",
+        "correct": false
+      },
+      {
+        "answer": "8",
+        "correct": true
+      },
+      {
+        "answer": "10",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the official language of Brazil?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Spanish",
+        "correct": false
+      },
+      {
+        "answer": "French",
+        "correct": false
+      },
+      {
+        "answer": "Portuguese",
+        "correct": true
+      },
+      {
+        "answer": "Italian",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In DC Comics, billionaire Bruce Wayne is the secret identity of which superhero?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Superman",
+        "correct": false
+      },
+      {
+        "answer": "Batman",
+        "correct": true
+      },
+      {
+        "answer": "Green Arrow",
+        "correct": false
+      },
+      {
+        "answer": "Iron Man",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The spice saffron comes from which part of the crocus flower?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The petals",
+        "correct": false
+      },
+      {
+        "answer": "The roots",
+        "correct": false
+      },
+      {
+        "answer": "The seeds",
+        "correct": false
+      },
+      {
+        "answer": "The stigmas",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Japanese sushi rice is seasoned with sugar, salt and what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Soy sauce",
+        "correct": false
+      },
+      {
+        "answer": "Vinegar",
+        "correct": true
+      },
+      {
+        "answer": "Lime juice",
+        "correct": false
+      },
+      {
+        "answer": "Sesame oil",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which band released the 1968 hit single \"Hey Jude\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Rolling Stones",
+        "correct": false
+      },
+      {
+        "answer": "The Who",
+        "correct": false
+      },
+      {
+        "answer": "The Beatles",
+        "correct": true
+      },
+      {
+        "answer": "The Kinks",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which US city is nicknamed \"The Windy City\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Boston",
+        "correct": false
+      },
+      {
+        "answer": "Chicago",
+        "correct": true
+      },
+      {
+        "answer": "Denver",
+        "correct": false
+      },
+      {
+        "answer": "Seattle",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In tennis, what is a score of zero called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Nil",
+        "correct": false
+      },
+      {
+        "answer": "Love",
+        "correct": true
+      },
+      {
+        "answer": "Zip",
+        "correct": false
+      },
+      {
+        "answer": "Duck",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In chess, which piece can only ever move diagonally?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The rook",
+        "correct": false
+      },
+      {
+        "answer": "The knight",
+        "correct": false
+      },
+      {
+        "answer": "The queen",
+        "correct": false
+      },
+      {
+        "answer": "The bishop",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "In Disney's 1953 animated film \"Peter Pan,\" what is the name of the fairy?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tinker Bell",
+        "correct": true
+      },
+      {
+        "answer": "Fauna",
+        "correct": false
+      },
+      {
+        "answer": "Silvermist",
+        "correct": false
+      },
+      {
+        "answer": "Navi",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which Mexican pepper becomes a chipotle when it's smoked and dried?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Habanero",
+        "correct": false
+      },
+      {
+        "answer": "Jalapeño",
+        "correct": true
+      },
+      {
+        "answer": "Serrano",
+        "correct": false
+      },
+      {
+        "answer": "Poblano",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In which sport would you perform a slam dunk?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Volleyball",
+        "correct": false
+      },
+      {
+        "answer": "Water polo",
+        "correct": false
+      },
+      {
+        "answer": "Basketball",
+        "correct": true
+      },
+      {
+        "answer": "Tennis",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which author wrote the Harry Potter books?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Roald Dahl",
+        "correct": false
+      },
+      {
+        "answer": "C.S. Lewis",
+        "correct": false
+      },
+      {
+        "answer": "Philip Pullman",
+        "correct": false
+      },
+      {
+        "answer": "J.K. Rowling",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which alcoholic drink is made by fermenting honey and water?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mead",
+        "correct": true
+      },
+      {
+        "answer": "Cider",
+        "correct": false
+      },
+      {
+        "answer": "Sake",
+        "correct": false
+      },
+      {
+        "answer": "Kombucha",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Ag",
+        "correct": false
+      },
+      {
+        "answer": "Au",
+        "correct": true
+      },
+      {
+        "answer": "Go",
+        "correct": false
+      },
+      {
+        "answer": "Gd",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which of these is the hardest natural mineral?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Quartz",
+        "correct": false
+      },
+      {
+        "answer": "Topaz",
+        "correct": false
+      },
+      {
+        "answer": "Diamond",
+        "correct": true
+      },
+      {
+        "answer": "Corundum",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In a plant cell, which part carries out photosynthesis?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The nucleus",
+        "correct": false
+      },
+      {
+        "answer": "The chloroplast",
+        "correct": true
+      },
+      {
+        "answer": "The mitochondrion",
+        "correct": false
+      },
+      {
+        "answer": "The ribosome",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "At sea level, water boils at what temperature in Fahrenheit?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "100°F",
+        "correct": false
+      },
+      {
+        "answer": "180°F",
+        "correct": false
+      },
+      {
+        "answer": "212°F",
+        "correct": true
+      },
+      {
+        "answer": "250°F",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which organ in the human body makes insulin?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The liver",
+        "correct": false
+      },
+      {
+        "answer": "The kidney",
+        "correct": false
+      },
+      {
+        "answer": "The spleen",
+        "correct": false
+      },
+      {
+        "answer": "The pancreas",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Roughly how long does sunlight take to reach Earth?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "8 seconds",
+        "correct": false
+      },
+      {
+        "answer": "8 minutes",
+        "correct": true
+      },
+      {
+        "answer": "8 hours",
+        "correct": false
+      },
+      {
+        "answer": "8 days",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Oxygen",
+        "correct": false
+      },
+      {
+        "answer": "Nitrogen",
+        "correct": true
+      },
+      {
+        "answer": "Carbon dioxide",
+        "correct": false
+      },
+      {
+        "answer": "Argon",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the largest living land animal?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The white rhinoceros",
+        "correct": false
+      },
+      {
+        "answer": "The hippopotamus",
+        "correct": false
+      },
+      {
+        "answer": "The African elephant",
+        "correct": true
+      },
+      {
+        "answer": "The giraffe",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What kind of animal is a Komodo dragon?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A lizard",
+        "correct": true
+      },
+      {
+        "answer": "A snake",
+        "correct": false
+      },
+      {
+        "answer": "A crocodile",
+        "correct": false
+      },
+      {
+        "answer": "A salamander",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is a baby kangaroo called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A kit",
+        "correct": false
+      },
+      {
+        "answer": "A cub",
+        "correct": false
+      },
+      {
+        "answer": "A calf",
+        "correct": false
+      },
+      {
+        "answer": "A joey",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "What is the closest star to Earth?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Proxima Centauri",
+        "correct": false
+      },
+      {
+        "answer": "Sirius",
+        "correct": false
+      },
+      {
+        "answer": "The Sun",
+        "correct": true
+      },
+      {
+        "answer": "Polaris",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Who wrote the 1859 book \"On the Origin of Species\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Gregor Mendel",
+        "correct": false
+      },
+      {
+        "answer": "Charles Darwin",
+        "correct": true
+      },
+      {
+        "answer": "Isaac Newton",
+        "correct": false
+      },
+      {
+        "answer": "Jean-Baptiste Lamarck",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the pH of pure water at room temperature?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "0",
+        "correct": false
+      },
+      {
+        "answer": "7",
+        "correct": true
+      },
+      {
+        "answer": "10",
+        "correct": false
+      },
+      {
+        "answer": "14",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which part of the human eye changes the size of the pupil to control how much light gets in?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The retina",
+        "correct": false
+      },
+      {
+        "answer": "The cornea",
+        "correct": false
+      },
+      {
+        "answer": "The iris",
+        "correct": true
+      },
+      {
+        "answer": "The lens",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The ozone layer sits in which layer of Earth's atmosphere?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The troposphere",
+        "correct": false
+      },
+      {
+        "answer": "The stratosphere",
+        "correct": true
+      },
+      {
+        "answer": "The mesosphere",
+        "correct": false
+      },
+      {
+        "answer": "The thermosphere",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Counting cold deserts, what is the largest desert on Earth?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Sahara",
+        "correct": false
+      },
+      {
+        "answer": "The Gobi",
+        "correct": false
+      },
+      {
+        "answer": "The Arabian",
+        "correct": false
+      },
+      {
+        "answer": "Antarctica",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Acorns are the nuts of which tree?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Maple",
+        "correct": false
+      },
+      {
+        "answer": "Oak",
+        "correct": true
+      },
+      {
+        "answer": "Elm",
+        "correct": false
+      },
+      {
+        "answer": "Ash",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Sailors once got scurvy from a lack of which vitamin?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Vitamin A",
+        "correct": false
+      },
+      {
+        "answer": "Vitamin B12",
+        "correct": false
+      },
+      {
+        "answer": "Vitamin C",
+        "correct": true
+      },
+      {
+        "answer": "Vitamin K",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "How many chambers does the human heart have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "2",
+        "correct": false
+      },
+      {
+        "answer": "3",
+        "correct": false
+      },
+      {
+        "answer": "4",
+        "correct": true
+      },
+      {
+        "answer": "6",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Cows burp out large amounts of which planet-warming gas?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Methane",
+        "correct": true
+      },
+      {
+        "answer": "Helium",
+        "correct": false
+      },
+      {
+        "answer": "Ozone",
+        "correct": false
+      },
+      {
+        "answer": "Hydrogen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which scientist's polio vaccine was declared safe and effective in 1955?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Louis Pasteur",
+        "correct": false
+      },
+      {
+        "answer": "Jonas Salk",
+        "correct": true
+      },
+      {
+        "answer": "Edward Jenner",
+        "correct": false
+      },
+      {
+        "answer": "Alexander Fleming",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What do you call an animal that eats both plants and meat?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A herbivore",
+        "correct": false
+      },
+      {
+        "answer": "A carnivore",
+        "correct": false
+      },
+      {
+        "answer": "An omnivore",
+        "correct": true
+      },
+      {
+        "answer": "An insectivore",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "NASA's Perseverance rover landed on which planet in February 2021?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Venus",
+        "correct": false
+      },
+      {
+        "answer": "Mars",
+        "correct": true
+      },
+      {
+        "answer": "Jupiter",
+        "correct": false
+      },
+      {
+        "answer": "Mercury",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Bats find insects in the dark by bouncing sound off them. What is this called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Echolocation",
+        "correct": true
+      },
+      {
+        "answer": "Infrared vision",
+        "correct": false
+      },
+      {
+        "answer": "Magnetoreception",
+        "correct": false
+      },
+      {
+        "answer": "Photosynthesis",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What does a seismograph record?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Wind speed",
+        "correct": false
+      },
+      {
+        "answer": "Rainfall",
+        "correct": false
+      },
+      {
+        "answer": "Air pressure",
+        "correct": false
+      },
+      {
+        "answer": "Earthquakes",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Before it became a kids' toy, Play-Doh was sold in the 1930s as what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A wallpaper cleaner",
+        "correct": true
+      },
+      {
+        "answer": "Denture glue",
+        "correct": false
+      },
+      {
+        "answer": "Fish bait",
+        "correct": false
+      },
+      {
+        "answer": "Window caulk",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In the 1780s, two Scottish surgeons devised an early chain saw to help with what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Clearing forests",
+        "correct": false
+      },
+      {
+        "answer": "Difficult childbirths",
+        "correct": true
+      },
+      {
+        "answer": "Carving ice sculptures",
+        "correct": false
+      },
+      {
+        "answer": "Shearing sheep",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "A group of ferrets has an oddly corporate collective name. What is it?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A meeting",
+        "correct": false
+      },
+      {
+        "answer": "A committee",
+        "correct": false
+      },
+      {
+        "answer": "A business",
+        "correct": true
+      },
+      {
+        "answer": "A board",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Sea cucumbers pull in water to breathe through which opening?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A blowhole",
+        "correct": false
+      },
+      {
+        "answer": "Their nostrils",
+        "correct": false
+      },
+      {
+        "answer": "Gills on their head",
+        "correct": false
+      },
+      {
+        "answer": "Their rear end",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Thanks to a broken taste-receptor gene, which common pet can't taste sweetness?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Cat",
+        "correct": true
+      },
+      {
+        "answer": "Dog",
+        "correct": false
+      },
+      {
+        "answer": "Rabbit",
+        "correct": false
+      },
+      {
+        "answer": "Hamster",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the baby of the orange-beaked Atlantic seabird nicknamed the \"sea parrot\" called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A fluffkin",
+        "correct": false
+      },
+      {
+        "answer": "A puffling",
+        "correct": true
+      },
+      {
+        "answer": "A beakling",
+        "correct": false
+      },
+      {
+        "answer": "A chicklet",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which country did Hawaiian (ham-and-pineapple) pizza come from, at a restaurant run by a Greek immigrant?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "United States",
+        "correct": false
+      },
+      {
+        "answer": "Canada",
+        "correct": true
+      },
+      {
+        "answer": "Italy",
+        "correct": false
+      },
+      {
+        "answer": "Greece",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "A 2017 study in Botswana found which pack hunters \"vote\" on starting a hunt by sneezing?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Spotted hyenas",
+        "correct": false
+      },
+      {
+        "answer": "Lions",
+        "correct": false
+      },
+      {
+        "answer": "Meerkats",
+        "correct": false
+      },
+      {
+        "answer": "African wild dogs",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Scientists found which animal makes ultrasonic \"laughing\" chirps when it's tickled?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rats",
+        "correct": true
+      },
+      {
+        "answer": "Goldfish",
+        "correct": false
+      },
+      {
+        "answer": "Snakes",
+        "correct": false
+      },
+      {
+        "answer": "Tortoises",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Botanically, peanuts aren't nuts at all. What are they?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Root vegetables",
+        "correct": false
+      },
+      {
+        "answer": "Grains",
+        "correct": false
+      },
+      {
+        "answer": "Legumes",
+        "correct": true
+      },
+      {
+        "answer": "Mushrooms",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "German chocolate cake has nothing to do with Germany. What is it actually named after?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A Berlin bakery",
+        "correct": false
+      },
+      {
+        "answer": "A Bavarian king",
+        "correct": false
+      },
+      {
+        "answer": "A World War I army ration",
+        "correct": false
+      },
+      {
+        "answer": "A 19th-century confectioner's surname",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "The Popsicle's origin story credits an 11-year-old who left what outside on a freezing night in 1905?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A soda drink with a stirring stick in it",
+        "correct": true
+      },
+      {
+        "answer": "A bowl of ice cream",
+        "correct": false
+      },
+      {
+        "answer": "A jar of jam",
+        "correct": false
+      },
+      {
+        "answer": "A banana",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which country's animal-welfare law makes it illegal to keep just one guinea pig, because they get lonely?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Japan",
+        "correct": false
+      },
+      {
+        "answer": "Peru",
+        "correct": false
+      },
+      {
+        "answer": "Switzerland",
+        "correct": true
+      },
+      {
+        "answer": "Canada",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In 1992, which country banned the sale of chewing gum, partly because vandals stuck it on train doors?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Japan",
+        "correct": false
+      },
+      {
+        "answer": "Singapore",
+        "correct": true
+      },
+      {
+        "answer": "South Korea",
+        "correct": false
+      },
+      {
+        "answer": "Malaysia",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In 1932, Australian soldiers armed with machine guns fought a \"war\" against which bird — and failed?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Cockatoos",
+        "correct": false
+      },
+      {
+        "answer": "Kookaburras",
+        "correct": false
+      },
+      {
+        "answer": "Penguins",
+        "correct": false
+      },
+      {
+        "answer": "Emus",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "The sandwich is named after an 18th-century British nobleman who held what rank?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Earl",
+        "correct": true
+      },
+      {
+        "answer": "Duke",
+        "correct": false
+      },
+      {
+        "answer": "Baron",
+        "correct": false
+      },
+      {
+        "answer": "Viscount",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In 1919, a burst storage tank sent a deadly wave of what sticky liquid through Boston's North End?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Maple syrup",
+        "correct": false
+      },
+      {
+        "answer": "Molasses",
+        "correct": true
+      },
+      {
+        "answer": "Honey",
+        "correct": false
+      },
+      {
+        "answer": "Chocolate",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Cleopatra lived closer in time to the Moon landing than to the building of which landmark?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Colosseum",
+        "correct": false
+      },
+      {
+        "answer": "The Parthenon",
+        "correct": false
+      },
+      {
+        "answer": "The Great Pyramid of Giza",
+        "correct": true
+      },
+      {
+        "answer": "Hadrian's Wall",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Founded in Kyoto in 1889, the video game giant Nintendo originally made what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Bicycles",
+        "correct": false
+      },
+      {
+        "answer": "Umbrellas",
+        "correct": false
+      },
+      {
+        "answer": "Sewing machines",
+        "correct": false
+      },
+      {
+        "answer": "Playing cards",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Namco's yellow, dot-gobbling 1980 arcade hero was originally released in Japan under what name?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Puck Man",
+        "correct": true
+      },
+      {
+        "answer": "Chomp Man",
+        "correct": false
+      },
+      {
+        "answer": "Pizza Man",
+        "correct": false
+      },
+      {
+        "answer": "Gobble Man",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In 1947, what were the first animals ever sent into space, aboard a captured German V-2 rocket?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mice",
+        "correct": false
+      },
+      {
+        "answer": "Fruit flies",
+        "correct": true
+      },
+      {
+        "answer": "Monkeys",
+        "correct": false
+      },
+      {
+        "answer": "Dogs",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the little plastic tip on the end of a shoelace called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A grommet",
+        "correct": false
+      },
+      {
+        "answer": "A nib",
+        "correct": false
+      },
+      {
+        "answer": "An aglet",
+        "correct": true
+      },
+      {
+        "answer": "A doohickey",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the name of the little groove between your nose and your upper lip?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The glabella",
+        "correct": false
+      },
+      {
+        "answer": "The septum",
+        "correct": false
+      },
+      {
+        "answer": "The uvula",
+        "correct": false
+      },
+      {
+        "answer": "The philtrum",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Silly Putty was discovered by accident during World War II while scientists tried to make a substitute for what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rubber",
+        "correct": true
+      },
+      {
+        "answer": "Chewing gum",
+        "correct": false
+      },
+      {
+        "answer": "Toothpaste",
+        "correct": false
+      },
+      {
+        "answer": "Glue",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The toy brand LEGO takes its name from a Danish phrase meaning what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Build big",
+        "correct": false
+      },
+      {
+        "answer": "Little bricks",
+        "correct": false
+      },
+      {
+        "answer": "Play well",
+        "correct": true
+      },
+      {
+        "answer": "Have fun",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which chemical element is named after a lead-mining village in the Scottish Highlands?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Strontium",
+        "correct": true
+      },
+      {
+        "answer": "Yttrium",
+        "correct": false
+      },
+      {
+        "answer": "Selenium",
+        "correct": false
+      },
+      {
+        "answer": "Cadmium",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which African country's national flag features an AK-47 rifle with a bayonet?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Angola",
+        "correct": false
+      },
+      {
+        "answer": "Mozambique",
+        "correct": true
+      },
+      {
+        "answer": "Zimbabwe",
+        "correct": false
+      },
+      {
+        "answer": "Eritrea",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The 1494 Treaty of Tordesillas split newly found lands outside Europe between Spain and which country?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "France",
+        "correct": false
+      },
+      {
+        "answer": "England",
+        "correct": false
+      },
+      {
+        "answer": "Portugal",
+        "correct": true
+      },
+      {
+        "answer": "The Netherlands",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which Russian author wrote the 1842 novel \"Dead Souls,\" about a schemer who buys up dead serfs?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Ivan Turgenev",
+        "correct": false
+      },
+      {
+        "answer": "Anton Chekhov",
+        "correct": false
+      },
+      {
+        "answer": "Alexander Pushkin",
+        "correct": false
+      },
+      {
+        "answer": "Nikolai Gogol",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which French composer premiered his opium-dream \"Symphonie fantastique\" in Paris in 1830?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Hector Berlioz",
+        "correct": true
+      },
+      {
+        "answer": "Georges Bizet",
+        "correct": false
+      },
+      {
+        "answer": "Camille Saint-Saëns",
+        "correct": false
+      },
+      {
+        "answer": "Claude Debussy",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In 1932, British physicist James Chadwick discovered which subatomic particle?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Positron",
+        "correct": false
+      },
+      {
+        "answer": "Neutron",
+        "correct": true
+      },
+      {
+        "answer": "Muon",
+        "correct": false
+      },
+      {
+        "answer": "Proton",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The word \"robot\" first appeared in \"R.U.R.,\" a 1920 Czech play written by whom?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Franz Kafka",
+        "correct": false
+      },
+      {
+        "answer": "Jaroslav Hašek",
+        "correct": false
+      },
+      {
+        "answer": "Karel Čapek",
+        "correct": true
+      },
+      {
+        "answer": "Milan Kundera",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In golf, what is the bird-themed name for a score of three under par on a single hole?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Condor",
+        "correct": false
+      },
+      {
+        "answer": "Eagle",
+        "correct": false
+      },
+      {
+        "answer": "Birdie",
+        "correct": false
+      },
+      {
+        "answer": "Albatross",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "In cricket, what is it called when a batter is out for zero on the very first ball they face?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A golden duck",
+        "correct": true
+      },
+      {
+        "answer": "A diamond duck",
+        "correct": false
+      },
+      {
+        "answer": "A pair",
+        "correct": false
+      },
+      {
+        "answer": "A maiden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The political term for rigging electoral district maps is named after an 1812 governor of which US state?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Virginia",
+        "correct": false
+      },
+      {
+        "answer": "Massachusetts",
+        "correct": true
+      },
+      {
+        "answer": "New York",
+        "correct": false
+      },
+      {
+        "answer": "Pennsylvania",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The United States bought Alaska from Russia in 1867, during which president's term?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "James Buchanan",
+        "correct": false
+      },
+      {
+        "answer": "Rutherford B. Hayes",
+        "correct": false
+      },
+      {
+        "answer": "Andrew Johnson",
+        "correct": true
+      },
+      {
+        "answer": "Franklin Pierce",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Lake Titicaca, high in the Andes, straddles the border between Peru and which country?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Chile",
+        "correct": false
+      },
+      {
+        "answer": "Ecuador",
+        "correct": false
+      },
+      {
+        "answer": "Paraguay",
+        "correct": false
+      },
+      {
+        "answer": "Bolivia",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which river flows directly through Iraq's capital, Baghdad?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tigris",
+        "correct": true
+      },
+      {
+        "answer": "Euphrates",
+        "correct": false
+      },
+      {
+        "answer": "Jordan",
+        "correct": false
+      },
+      {
+        "answer": "Karun",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which North Atlantic sea, named for a floating seaweed and bounded only by ocean currents, has no coastline at all?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Labrador Sea",
+        "correct": false
+      },
+      {
+        "answer": "Sargasso Sea",
+        "correct": true
+      },
+      {
+        "answer": "Norwegian Sea",
+        "correct": false
+      },
+      {
+        "answer": "Caribbean Sea",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Named for a Croatian seismologist, what is the boundary between Earth's crust and mantle called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Gutenberg discontinuity",
+        "correct": false
+      },
+      {
+        "answer": "Lehmann discontinuity",
+        "correct": false
+      },
+      {
+        "answer": "Mohorovičić discontinuity",
+        "correct": true
+      },
+      {
+        "answer": "Conrad discontinuity",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which Irish playwright first wrote \"Waiting for Godot\" in French, premiering it in Paris in 1953?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Eugène Ionesco",
+        "correct": false
+      },
+      {
+        "answer": "Harold Pinter",
+        "correct": false
+      },
+      {
+        "answer": "Jean-Paul Sartre",
+        "correct": false
+      },
+      {
+        "answer": "Samuel Beckett",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which architect designed the titanium-clad Guggenheim Museum in Bilbao, Spain, which opened in 1997?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Frank Gehry",
+        "correct": true
+      },
+      {
+        "answer": "Frank Lloyd Wright",
+        "correct": false
+      },
+      {
+        "answer": "Zaha Hadid",
+        "correct": false
+      },
+      {
+        "answer": "Renzo Piano",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In the 24-letter Greek alphabet, which letter comes immediately after omicron?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rho",
+        "correct": false
+      },
+      {
+        "answer": "Pi",
+        "correct": true
+      },
+      {
+        "answer": "Xi",
+        "correct": false
+      },
+      {
+        "answer": "Sigma",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The math word \"algebra\" comes from the title of a 9th-century Baghdad book written in which language?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Greek",
+        "correct": false
+      },
+      {
+        "answer": "Persian",
+        "correct": false
+      },
+      {
+        "answer": "Arabic",
+        "correct": true
+      },
+      {
+        "answer": "Latin",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In a standard water polo match, how many players per team are in the pool at once, including the goalkeeper?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "6",
+        "correct": false
+      },
+      {
+        "answer": "8",
+        "correct": false
+      },
+      {
+        "answer": "7",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "After a decade of digging that began in 1859, in what year did Egypt's Suez Canal officially open?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1869",
+        "correct": true
+      },
+      {
+        "answer": "1859",
+        "correct": false
+      },
+      {
+        "answer": "1882",
+        "correct": false
+      },
+      {
+        "answer": "1956",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is the only country on mainland South America with English as its official language?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Suriname",
+        "correct": false
+      },
+      {
+        "answer": "Guyana",
+        "correct": true
+      },
+      {
+        "answer": "Belize",
+        "correct": false
+      },
+      {
+        "answer": "Venezuela",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which teenager reigned as England's \"Nine Days' Queen\" in July 1553 before being deposed?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mary I",
+        "correct": false
+      },
+      {
+        "answer": "Anne Boleyn",
+        "correct": false
+      },
+      {
+        "answer": "Lady Jane Grey",
+        "correct": true
+      },
+      {
+        "answer": "Catherine Howard",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In Norse mythology, what is the name of the giant ash tree that connects the nine worlds?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Bifröst",
+        "correct": false
+      },
+      {
+        "answer": "Valhalla",
+        "correct": false
+      },
+      {
+        "answer": "Asgard",
+        "correct": false
+      },
+      {
+        "answer": "Yggdrasil",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which Dutch painter created the surreal triptych \"The Garden of Earthly Delights,\" now in Madrid's Prado?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Hieronymus Bosch",
+        "correct": true
+      },
+      {
+        "answer": "Pieter Bruegel the Elder",
+        "correct": false
+      },
+      {
+        "answer": "Jan van Eyck",
+        "correct": false
+      },
+      {
+        "answer": "Albrecht Dürer",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "On \"Sesame Street,\" where does Oscar the Grouch live?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A trash can",
+        "correct": true
+      },
+      {
+        "answer": "A mailbox",
+        "correct": false
+      },
+      {
+        "answer": "A tree house",
+        "correct": false
+      },
+      {
+        "answer": "A cardboard box",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "On \"SpongeBob SquarePants,\" SpongeBob's house under the sea is shaped like which fruit?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A coconut",
+        "correct": false
+      },
+      {
+        "answer": "A pineapple",
+        "correct": true
+      },
+      {
+        "answer": "A watermelon",
+        "correct": false
+      },
+      {
+        "answer": "A mango",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In \"The Wizard of Oz\" (1939), what is the name of Dorothy's little dog?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Max",
+        "correct": false
+      },
+      {
+        "answer": "Bingo",
+        "correct": false
+      },
+      {
+        "answer": "Toto",
+        "correct": true
+      },
+      {
+        "answer": "Rex",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the name of the van the Scooby-Doo gang drives around in?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Ghost Wagon",
+        "correct": false
+      },
+      {
+        "answer": "The Clue Cruiser",
+        "correct": false
+      },
+      {
+        "answer": "The Spook Bus",
+        "correct": false
+      },
+      {
+        "answer": "The Mystery Machine",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "In \"Toy Story\" (1995), Woody and Buzz end up inside a claw machine at which restaurant?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Pizza Planet",
+        "correct": true
+      },
+      {
+        "answer": "Burger Galaxy",
+        "correct": false
+      },
+      {
+        "answer": "Taco Moon",
+        "correct": false
+      },
+      {
+        "answer": "Space Diner",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In \"Finding Nemo\" (2003), what kind of fish is the forgetful Dory?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A clownfish",
+        "correct": false
+      },
+      {
+        "answer": "A blue tang",
+        "correct": true
+      },
+      {
+        "answer": "An angelfish",
+        "correct": false
+      },
+      {
+        "answer": "A pufferfish",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "On \"The Brady Bunch\" (1969–74), how many kids are in the blended Brady family?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "4",
+        "correct": false
+      },
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "6",
+        "correct": true
+      },
+      {
+        "answer": "8",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In \"Star Wars\" (1977), Han Solo's furry co-pilot Chewbacca belongs to which species?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Ewok",
+        "correct": false
+      },
+      {
+        "answer": "Jawa",
+        "correct": false
+      },
+      {
+        "answer": "Hutt",
+        "correct": false
+      },
+      {
+        "answer": "Wookiee",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "On \"I Love Lucy,\" what is the name of Lucy's bandleader husband?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Ricky Ricardo",
+        "correct": true
+      },
+      {
+        "answer": "Fred Mertz",
+        "correct": false
+      },
+      {
+        "answer": "Desi Ramirez",
+        "correct": false
+      },
+      {
+        "answer": "Ricky Ramos",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In \"Mary Poppins\" (1964), what job does Dick Van Dyke's character Bert do in the rooftop \"Step in Time\" number?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lamplighter",
+        "correct": false
+      },
+      {
+        "answer": "Chimney sweep",
+        "correct": true
+      },
+      {
+        "answer": "Window washer",
+        "correct": false
+      },
+      {
+        "answer": "Roofer",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The classic sitcom \"Cheers\" (1982–93) is set in a bar in which city?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Chicago",
+        "correct": false
+      },
+      {
+        "answer": "New York",
+        "correct": false
+      },
+      {
+        "answer": "Boston",
+        "correct": true
+      },
+      {
+        "answer": "Philadelphia",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "On \"Gilligan's Island,\" what is the name of the little tour boat that gets shipwrecked?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Sea Breeze",
+        "correct": false
+      },
+      {
+        "answer": "The Mayflower",
+        "correct": false
+      },
+      {
+        "answer": "The Pelican",
+        "correct": false
+      },
+      {
+        "answer": "The S.S. Minnow",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "In \"Willy Wonka & the Chocolate Factory\" (1971), how many golden tickets does Wonka hide in his candy bars?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "5",
+        "correct": true
+      },
+      {
+        "answer": "3",
+        "correct": false
+      },
+      {
+        "answer": "7",
+        "correct": false
+      },
+      {
+        "answer": "10",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In the original \"Star Trek\" TV series (1966–69), who is captain of the starship Enterprise?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Jean-Luc Picard",
+        "correct": false
+      },
+      {
+        "answer": "James T. Kirk",
+        "correct": true
+      },
+      {
+        "answer": "Kathryn Janeway",
+        "correct": false
+      },
+      {
+        "answer": "Benjamin Sisko",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The 1970s sitcom \"Happy Days,\" starring Henry Winkler as the Fonz, is set in which Wisconsin city?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Madison",
+        "correct": false
+      },
+      {
+        "answer": "Green Bay",
+        "correct": false
+      },
+      {
+        "answer": "Milwaukee",
+        "correct": true
+      },
+      {
+        "answer": "Kenosha",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In \"The Sound of Music\" (1965), Maria becomes governess to the seven children of which captain?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Captain von Schiller",
+        "correct": false
+      },
+      {
+        "answer": "Captain Bauer",
+        "correct": false
+      },
+      {
+        "answer": "Captain Zeller",
+        "correct": false
+      },
+      {
+        "answer": "Captain von Trapp",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "In \"Jurassic Park\" (1993), the dinosaur park is built on which fictional island off Costa Rica?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Isla Nublar",
+        "correct": true
+      },
+      {
+        "answer": "Isla Sorna",
+        "correct": false
+      },
+      {
+        "answer": "Isla Bonita",
+        "correct": false
+      },
+      {
+        "answer": "Isla Verde",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which Italian pasta's name means \"little tongues\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Linguine",
+        "correct": true
+      },
+      {
+        "answer": "Penne",
+        "correct": false
+      },
+      {
+        "answer": "Farfalle",
+        "correct": false
+      },
+      {
+        "answer": "Rigatoni",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Pigs and trained dogs are used to sniff out which prized underground fungus?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Morels",
+        "correct": false
+      },
+      {
+        "answer": "Truffles",
+        "correct": true
+      },
+      {
+        "answer": "Chanterelles",
+        "correct": false
+      },
+      {
+        "answer": "Porcini",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Prunes are the dried version of which fruit?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Apricots",
+        "correct": false
+      },
+      {
+        "answer": "Figs",
+        "correct": false
+      },
+      {
+        "answer": "Plums",
+        "correct": true
+      },
+      {
+        "answer": "Grapes",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which spice gives curry powder its bright yellow color?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Paprika",
+        "correct": false
+      },
+      {
+        "answer": "Cumin",
+        "correct": false
+      },
+      {
+        "answer": "Saffron",
+        "correct": false
+      },
+      {
+        "answer": "Turmeric",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which Italian dessert's name translates to \"pick me up\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tiramisu",
+        "correct": true
+      },
+      {
+        "answer": "Cannoli",
+        "correct": false
+      },
+      {
+        "answer": "Panna cotta",
+        "correct": false
+      },
+      {
+        "answer": "Gelato",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Sauerkraut is made by fermenting which vegetable?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lettuce",
+        "correct": false
+      },
+      {
+        "answer": "Cabbage",
+        "correct": true
+      },
+      {
+        "answer": "Cucumber",
+        "correct": false
+      },
+      {
+        "answer": "Turnip",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The tart green Granny Smith apple was first grown in 1868 in which country?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "England",
+        "correct": false
+      },
+      {
+        "answer": "New Zealand",
+        "correct": false
+      },
+      {
+        "answer": "Australia",
+        "correct": true
+      },
+      {
+        "answer": "Canada",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which herb is the main ingredient in a traditional Lebanese tabbouleh salad?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Basil",
+        "correct": false
+      },
+      {
+        "answer": "Cilantro",
+        "correct": false
+      },
+      {
+        "answer": "Mint",
+        "correct": false
+      },
+      {
+        "answer": "Parsley",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Medjool is a big, sweet variety of which fruit?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Date",
+        "correct": true
+      },
+      {
+        "answer": "Fig",
+        "correct": false
+      },
+      {
+        "answer": "Apricot",
+        "correct": false
+      },
+      {
+        "answer": "Olive",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Italian immigrant Caesar Cardini is credited with inventing Caesar salad in 1924 at his restaurant in which country?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Italy",
+        "correct": false
+      },
+      {
+        "answer": "Mexico",
+        "correct": true
+      },
+      {
+        "answer": "United States",
+        "correct": false
+      },
+      {
+        "answer": "Spain",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Italian gnocchi dumplings are usually made from flour and which mashed vegetable?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Carrot",
+        "correct": false
+      },
+      {
+        "answer": "Pumpkin",
+        "correct": false
+      },
+      {
+        "answer": "Potato",
+        "correct": true
+      },
+      {
+        "answer": "Cauliflower",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Earl Grey tea gets its flavor from the oil of which citrus fruit?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lemon",
+        "correct": false
+      },
+      {
+        "answer": "Lime",
+        "correct": false
+      },
+      {
+        "answer": "Grapefruit",
+        "correct": false
+      },
+      {
+        "answer": "Bergamot orange",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "The Bing, first bred in Oregon in 1875, is a variety of which fruit?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Cherry",
+        "correct": true
+      },
+      {
+        "answer": "Plum",
+        "correct": false
+      },
+      {
+        "answer": "Pear",
+        "correct": false
+      },
+      {
+        "answer": "Peach",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Pho, a soup of beef broth and rice noodles, comes from which country?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Thailand",
+        "correct": false
+      },
+      {
+        "answer": "Vietnam",
+        "correct": true
+      },
+      {
+        "answer": "Korea",
+        "correct": false
+      },
+      {
+        "answer": "Japan",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Basmati, a long-grain variety prized in India and Pakistan, is a type of what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lentil",
+        "correct": false
+      },
+      {
+        "answer": "Wheat",
+        "correct": false
+      },
+      {
+        "answer": "Rice",
+        "correct": true
+      },
+      {
+        "answer": "Bean",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Tahini, a creamy Middle Eastern paste, is made by grinding which seeds?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Sunflower seeds",
+        "correct": false
+      },
+      {
+        "answer": "Pumpkin seeds",
+        "correct": false
+      },
+      {
+        "answer": "Flax seeds",
+        "correct": false
+      },
+      {
+        "answer": "Sesame seeds",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Georgia's famous sweet Vidalia is a type of what?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Onion",
+        "correct": true
+      },
+      {
+        "answer": "Peach",
+        "correct": false
+      },
+      {
+        "answer": "Pecan",
+        "correct": false
+      },
+      {
+        "answer": "Tomato",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which of these states is NOT one of the four that meet at the Four Corners?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Nevada",
+        "correct": true
+      },
+      {
+        "answer": "Utah",
+        "correct": false
+      },
+      {
+        "answer": "Colorado",
+        "correct": false
+      },
+      {
+        "answer": "New Mexico",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which city is Vermont's capital and the least populous state capital in the US?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Burlington",
+        "correct": false
+      },
+      {
+        "answer": "Montpelier",
+        "correct": true
+      },
+      {
+        "answer": "Concord",
+        "correct": false
+      },
+      {
+        "answer": "Augusta",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The Mississippi River is traditionally said to begin at which Minnesota lake?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lake Superior",
+        "correct": false
+      },
+      {
+        "answer": "Leech Lake",
+        "correct": false
+      },
+      {
+        "answer": "Lake Itasca",
+        "correct": true
+      },
+      {
+        "answer": "Mille Lacs Lake",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "At 282 feet below sea level, what is the lowest point in North America?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Salton Sea",
+        "correct": false
+      },
+      {
+        "answer": "Great Salt Lake",
+        "correct": false
+      },
+      {
+        "answer": "New Orleans",
+        "correct": false
+      },
+      {
+        "answer": "Badwater Basin",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "The 1853 Gadsden Purchase bought what is now southern Arizona and New Mexico from which country?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mexico",
+        "correct": true
+      },
+      {
+        "answer": "Spain",
+        "correct": false
+      },
+      {
+        "answer": "France",
+        "correct": false
+      },
+      {
+        "answer": "Britain",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Crater Lake, the deepest lake in the United States, is in which state?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Washington",
+        "correct": false
+      },
+      {
+        "answer": "Oregon",
+        "correct": true
+      },
+      {
+        "answer": "Idaho",
+        "correct": false
+      },
+      {
+        "answer": "California",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which state is nicknamed the \"Beehive State\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Idaho",
+        "correct": false
+      },
+      {
+        "answer": "Montana",
+        "correct": false
+      },
+      {
+        "answer": "Utah",
+        "correct": true
+      },
+      {
+        "answer": "Wyoming",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Pierre, on the Missouri River, is the capital of which state?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "North Dakota",
+        "correct": false
+      },
+      {
+        "answer": "Nebraska",
+        "correct": false
+      },
+      {
+        "answer": "Montana",
+        "correct": false
+      },
+      {
+        "answer": "South Dakota",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "Nearly all of the Okefenokee Swamp lies in which state?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Georgia",
+        "correct": true
+      },
+      {
+        "answer": "Florida",
+        "correct": false
+      },
+      {
+        "answer": "Louisiana",
+        "correct": false
+      },
+      {
+        "answer": "South Carolina",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Hoover Dam spans the Colorado River on the border between Nevada and which state?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "California",
+        "correct": false
+      },
+      {
+        "answer": "Arizona",
+        "correct": true
+      },
+      {
+        "answer": "Utah",
+        "correct": false
+      },
+      {
+        "answer": "New Mexico",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is the only state that lies entirely within the Appalachian region?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Kentucky",
+        "correct": false
+      },
+      {
+        "answer": "Tennessee",
+        "correct": false
+      },
+      {
+        "answer": "West Virginia",
+        "correct": true
+      },
+      {
+        "answer": "Pennsylvania",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Frankfort is the capital of which state?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Indiana",
+        "correct": false
+      },
+      {
+        "answer": "Tennessee",
+        "correct": false
+      },
+      {
+        "answer": "Ohio",
+        "correct": false
+      },
+      {
+        "answer": "Kentucky",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "question": "The geographic center of the lower 48 states is marked near the small town of Lebanon in which state?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Kansas",
+        "correct": true
+      },
+      {
+        "answer": "Nebraska",
+        "correct": false
+      },
+      {
+        "answer": "Missouri",
+        "correct": false
+      },
+      {
+        "answer": "Oklahoma",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "With a mean elevation of about 6,800 feet, which state sits highest on average?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Wyoming",
+        "correct": false
+      },
+      {
+        "answer": "Colorado",
+        "correct": true
+      },
+      {
+        "answer": "Utah",
+        "correct": false
+      },
+      {
+        "answer": "Montana",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "With 254 of them, which state has the most counties?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "California",
+        "correct": false
+      },
+      {
+        "answer": "Georgia",
+        "correct": false
+      },
+      {
+        "answer": "Texas",
+        "correct": true
+      },
+      {
+        "answer": "Kentucky",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "The 630-foot Gateway Arch stands in which city?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Kansas City",
+        "correct": false
+      },
+      {
+        "answer": "Chicago",
+        "correct": false
+      },
+      {
+        "answer": "Memphis",
+        "correct": false
+      },
+      {
+        "answer": "St. Louis",
+        "correct": true
+      }
+    ]
+  }
+]
