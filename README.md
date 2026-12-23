@@ -21,6 +21,7 @@ public/                 the deployed site
     homonyms/           Homonyms (homonyms.json from johnchurin/homonyms)
     word-chain/         Word Chain (chains.json from johnchurin/word_chain)
     famous-faces/       Famous Faces (actor list from johnchurin/actors)
+    choices/            Choices (questions.json from johnchurin/choices)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
     peeptionary/        built copy of Peeptionary (generated — don't edit)
 chicktionary/           Chicktionary and Peeptionary source (Angular)
@@ -96,6 +97,14 @@ Hover definitions are looked up live from [dictionaryapi.dev](https://dictionary
 [johnchurin/actors](https://github.com/johnchurin/actors), whose README describes the game.
 To refresh it, copy the latest file from that repo into the game folder. Photos are loaded
 from Wikimedia as 500-pixel-wide copies (`thumbUrl` in the page), falling back to the original.
+
+## Choices
+
+`public/games/choices/questions.json` comes from
+[johnchurin/choices](https://github.com/johnchurin/choices), whose README describes the game.
+To refresh it, copy the latest `questions.json` from that repo into the game folder.
+Questions with more than four choices are skipped, since the page always shows four cards.
+The optional live-voting mode and backend described in that repo's `VOTING.md` aren't built yet.
 
 ## Slide shows
 

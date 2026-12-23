@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="stylesheet" href="../../style.css">
+<title>Choices</title>
+<style>
+  /* Large text throughout: designed to be played by a group around one screen. */
+  .ch { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1.5rem 3rem; }
+  .ch h1 { margin: 0 0 .5rem; font-size: 2.2rem; }
+  .ch .intro { color: var(--muted); font-size: 1.3rem; margin: 0 0 1.25rem; }
+  .bar { display: flex; flex-wrap: wrap; gap: .7rem; }
+  .btn {
+    font-size: 1.3rem; font-weight: 700; padding: .7rem 1.6rem; border-radius: 12px; cursor: pointer;
+    border: 2px solid #1d5f9e; background: #1d5f9e; color: #fff;
+  }
+  .btn.alt { background: transparent; color: #1d5f9e; }
+  .btn:disabled { opacity: .35; cursor: default; }
+  .btn:focus-visible, .choice:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .question { margin: 1.5rem 0 .3rem; font-size: 2.2rem; font-weight: 800; line-height: 1.25; }
+  .pick { margin: 0 0 1rem; font-size: 1.25rem; color: var(--muted); }
+  /* Always four cards in one row, to match the four buttons of a voting device. */
+  .choices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.35rem, 1.5vw, 1rem); }
+  /* Outer "answer" border: transparent until Show Answer, then green (correct) or red (incorrect). */
+  .choice {
+    display: flex; padding: 0; margin: 0; font: inherit; color: inherit; text-align: center; cursor: pointer;
+    background: transparent; border: 6px solid transparent; border-radius: 20px;
+  }
+  .choice:disabled { cursor: default; }
+  .choices.answered .choice.correct { border-color: #1f9a45; }
+  .choices.answered .choice.incorrect { border-color: #c73a3a; }
+  .choices.answered .choice.empty { border-color: transparent; }
+  /* Inner "select" border: light grey, black when selected. */
+  .choice .inner {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem;
+    min-height: 9rem; padding: .9rem .4rem; border-radius: 14px;
+    background: var(--panel); border: 4px solid #d3d9de; box-shadow: 0 2px 8px rgba(18,50,74,.08);
+  }
+  .choice.selected .inner { border-color: #000; background: #f2f7fc; }
+  .choice.empty .inner { background: rgba(255,255,255,.45); box-shadow: none; }
+  .choice:not(:disabled):hover .inner { background: var(--panel-hi); }
+  .letter { font-size: 1.1rem; font-weight: 700; color: var(--muted); }
+  .answer {
+    font-weight: 800; font-size: clamp(.8rem, 2.3vw, 1.6rem); line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .status { font-size: 1.35rem; font-weight: 700; margin: 1.2rem 0 0; min-height: 1.5em; }
+  .status.win { color: #1f7a3a; } .status.miss { color: #a33; }
+</style>
+<script src="../../fullscreen.js" defer></script>
+</head>
+<body>
+<nav class="navbar" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../../"><img class="logo" src="../../small-sodacan.png" alt="" width="30" height="30">Sodacan</a></li>
+    <li><a href="../">Games for Seniors</a></li>
+    <li aria-current="page">Choices</li>
+  </ol>
+</nav>
+<div class="ch">
+  <h1>☑️ Choices</h1>
+  <p class="intro">A multiple-choice quiz. Press Next Question, then click a card to choose your answer (click it again to unchoose it). Press Show Answer to see which answers are right: green is correct, red is wrong.</p>
+  <div class="bar">
+    <button class="btn" id="next" type="button" disabled>Loading…</button>
+    <button class="btn alt" id="reveal" type="button" disabled>Show Answer</button>
+  </div>
+
+  <div id="game" hidden>
+    <p class="question" id="question"></p>
+    <p class="pick" id="pick"></p>
+    <div class="choices" id="choices" role="group" aria-labelledby="question"></div>
+    <p class="status" id="status" aria-live="polite"></p>
+  </div>
+</div>
+
+<script>
+  const CARDS = 4;
+  const LETTERS = "ABCD";
+  const $ = id => document.getElementById(id);
+  let questions = [], deck = [], round = null;
+
+  function shuffle(a) {
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+
+  // Deal questions from a shuffled deck so none repeats until all have been asked,
+  // and the first of a new deck is never the question just asked.
+  function drawQuestion() {
+    if (!deck.length) {
+      deck = shuffle([...questions]);
+      if (round && deck.length > 1 && deck[deck.length - 1] === round.q) deck.unshift(deck.pop());
+    }
+    return deck.pop();
+  }
+
+  function nextQuestion() {
+    const q = drawQuestion();
+    round = { q, choices: shuffle([...q.choices]), selected: [], answered: false };
+    $("game").hidden = false;
+    $("next").textContent = "Next Question";
+    $("reveal").disabled = false;
+    render();
+  }
+
+  function toggle(i) {
+    if (!round || round.answered || i >= round.choices.length) return;
+    const s = round.selected, at = s.indexOf(i);
+    if (at >= 0) s.splice(at, 1);
+    else {
+      s.push(i);
+      // Choosing more than "pick" answers drops the earliest choice.
+      if (s.length > round.q.pick) s.shift();
+    }
+    render();
+  }
+
+  function reveal() {
+    if (!round || round.answered) return;
+    round.answered = true;
+    render();
+    $("next").focus();
+  }
+
+  function render() {
+    const { q, choices, selected, answered } = round;
+    $("question").textContent = q.question;
+    const n = q.pick;
+    $("pick").textContent = n === 1 ? "Choose 1 answer." : `Choose ${n} answers.`;
+
+    const box = $("choices");
+    box.classList.toggle("answered", answered);
+    const focused = document.activeElement?.dataset?.i;
+    box.replaceChildren();
+    for (let i = 0; i < CARDS; i++) {
+      const c = choices[i];
+      const b = document.createElement("button");
+      b.type = "button";
+      b.dataset.i = i;
+      b.className = "choice";
+      const inner = document.createElement("span");
+      inner.className = "inner";
+      const letter = document.createElement("span");
+      letter.className = "letter";
+      letter.textContent = LETTERS[i];
+      const ans = document.createElement("span");
+      ans.className = "answer";
+      inner.append(letter, ans);
+      b.append(inner);
+      if (!c) {
+        b.classList.add("empty");
+        b.disabled = true;
+        b.setAttribute("aria-label", `${LETTERS[i]}: no answer`);
+      } else {
+        ans.textContent = c.answer;
+        const sel = selected.includes(i);
+        b.classList.toggle("selected", sel);
+        b.classList.add(c.correct ? "correct" : "incorrect");
+        b.setAttribute("aria-pressed", sel);
+        b.setAttribute("aria-label", `${LETTERS[i]}: ${c.answer}` + (answered ? (c.correct ? ", correct" : ", incorrect") : ""));
+        b.disabled = answered;
+        b.addEventListener("click", () => toggle(i));
+      }
+      box.append(b);
+    }
+    if (focused !== undefined && !answered) box.children[focused]?.focus();
+
+    const st = $("status");
+    if (!answered) {
+      st.textContent = ""; st.className = "status";
+    } else {
+      const right = choices.map((c, i) => c.correct ? i : -1).filter(i => i >= 0);
+      const names = right.map(i => choices[i].answer).join(" and ");
+      if (!selected.length) { st.textContent = `The answer is ${names}.`; st.className = "status"; }
+      else if (selected.length === right.length && selected.every(i => choices[i].correct)) {
+        st.textContent = `🎉 Correct! The answer is ${names}.`; st.className = "status win";
+      } else { st.textContent = `Not quite. The answer is ${names}.`; st.className = "status miss"; }
+    }
+    $("reveal").disabled = answered;
+  }
+
+  $("next").addEventListener("click", nextQuestion);
+  $("reveal").addEventListener("click", reveal);
+
+  fetch("questions.json").then(r => r.json()).then(data => {
+    // At most four choices fit the cards.
+    questions = data.filter(q => q.choices.length >= 2 && q.choices.length <= CARDS);
+    $("next").textContent = "Next Question";
+    $("next").disabled = false;
+  }).catch(() => { $("next").textContent = "Couldn't load the questions — please refresh"; });
+</script>
+<footer class="site-footer">Questions or feedback? Email <a href="mailto:support@sodacan.io">support@sodacan.io</a></footer>
+</body>
+</html>

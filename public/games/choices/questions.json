@@ -1,0 +1,560 @@
+[
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ABSENCE",
+        "correct": true
+      },
+      {
+        "answer": "ABSENSE",
+        "correct": false
+      },
+      {
+        "answer": "ABSENTSE",
+        "correct": false
+      },
+      {
+        "answer": "ABCENSE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACCEPTABLE",
+        "correct": true
+      },
+      {
+        "answer": "ACCEPTIBLE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACCIDENTALLY",
+        "correct": true
+      },
+      {
+        "answer": "ACCIDENTALY",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACCOMMODATE",
+        "correct": true
+      },
+      {
+        "answer": "ACCOMODATE",
+        "correct": false
+      },
+      {
+        "answer": "ACOMMODATE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACHIEVE",
+        "correct": true
+      },
+      {
+        "answer": "ACHEIVE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACKNOWLEDGE",
+        "correct": true
+      },
+      {
+        "answer": "ACKNOWLEGE",
+        "correct": false
+      },
+      {
+        "answer": "AKNOWLEDGE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACQUAINTANCE",
+        "correct": true
+      },
+      {
+        "answer": "ACQUAINTENCE",
+        "correct": false
+      },
+      {
+        "answer": "AQUAINTANCE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACQUIRE",
+        "correct": true
+      },
+      {
+        "answer": "AQUIRE",
+        "correct": false
+      },
+      {
+        "answer": "ADQUIRE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACQUIT",
+        "correct": true
+      },
+      {
+        "answer": "AQUIT",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ACREAGE",
+        "correct": true
+      },
+      {
+        "answer": "ACRAGE",
+        "correct": false
+      },
+      {
+        "answer": "ACERAGE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ADDRESS",
+        "correct": true
+      },
+      {
+        "answer": "ADRESS",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ADULTERY",
+        "correct": true
+      },
+      {
+        "answer": "ADULTARY",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ADVISABLE",
+        "correct": true
+      },
+      {
+        "answer": "ADVISEABLE",
+        "correct": false
+      },
+      {
+        "answer": "ADVIZABLE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "AFFECT",
+        "correct": true
+      },
+      {
+        "answer": "EFFECT",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "AGGRESSION",
+        "correct": true
+      },
+      {
+        "answer": "AGRESSION",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "AGGRESSIVE",
+        "correct": true
+      },
+      {
+        "answer": "AGRESSIVE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ALLEGIANCE",
+        "correct": true
+      },
+      {
+        "answer": "ALLEGAINCE",
+        "correct": false
+      },
+      {
+        "answer": "ALLEGIENCE",
+        "correct": false
+      },
+      {
+        "answer": "ALEGIANCE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ALMOST",
+        "correct": true
+      },
+      {
+        "answer": "ALLMOST",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "AMATEUR",
+        "correct": true
+      },
+      {
+        "answer": "AMATUER",
+        "correct": false
+      },
+      {
+        "answer": "AMATURE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ANNUALLY",
+        "correct": true
+      },
+      {
+        "answer": "ANUALLY",
+        "correct": false
+      },
+      {
+        "answer": "ANNUALY",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "APPARENT",
+        "correct": true
+      },
+      {
+        "answer": "APPARANT",
+        "correct": false
+      },
+      {
+        "answer": "APARENT",
+        "correct": false
+      },
+      {
+        "answer": "APPARRENT",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ARCTIC",
+        "correct": true
+      },
+      {
+        "answer": "ARTIC",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ARGUMENT",
+        "correct": true
+      },
+      {
+        "answer": "ARGUEMENT",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "ATHEIST",
+        "correct": true
+      },
+      {
+        "answer": "ATHIEST",
+        "correct": false
+      },
+      {
+        "answer": "ATHIST",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "AWFUL",
+        "correct": true
+      },
+      {
+        "answer": "AWFULL",
+        "correct": false
+      },
+      {
+        "answer": "AWEFUL",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BECAUSE",
+        "correct": true
+      },
+      {
+        "answer": "BECUASE",
+        "correct": false
+      },
+      {
+        "answer": "BECASUE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BEAUTIFUL",
+        "correct": true
+      },
+      {
+        "answer": "BEATIFUL",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BECOMING",
+        "correct": true
+      },
+      {
+        "answer": "BECOMEING",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BEGINNING",
+        "correct": true
+      },
+      {
+        "answer": "BEGINING",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BELIEVE",
+        "correct": true
+      },
+      {
+        "answer": "BELEIVE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BELLWETHER",
+        "correct": true
+      },
+      {
+        "answer": "BELLWEATHER",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BENEFIT",
+        "correct": true
+      },
+      {
+        "answer": "BENIFIT",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BUOY",
+        "correct": true
+      },
+      {
+        "answer": "BOUY",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BUOYANT",
+        "correct": true
+      },
+      {
+        "answer": "BOUYANT",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is correct?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "BUSINESS",
+        "correct": true
+      },
+      {
+        "answer": "BUISNESS",
+        "correct": false
+      }
+    ]
+  }
+]

@@ -15,4 +15,5 @@ window.GAMES = [
   { id: "homonyms", title: "Homonyms", description: "Guess the words that sound the same as the one shown.", emoji: "👂" },
   { id: "word-chain", title: "Word Chain", description: "Find the hidden words that link a chain of compound words and phrases.", emoji: "🔗" },
   { id: "famous-faces", title: "Famous Faces", description: "Name the Oscar- and Emmy-honored actor from a photo and a short biography.", emoji: "🎭" },
+  { id: "choices", title: "Choices", description: "A multiple-choice quiz: pick the right answer, then reveal it.", emoji: "☑️" },
 ];
