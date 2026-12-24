@@ -1,0 +1,3797 @@
+[
+  {
+    "question": "What is a group of flamingos officially called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A flock",
+        "correct": false
+      },
+      {
+        "answer": "A flamboyance",
+        "correct": true
+      },
+      {
+        "answer": "A flamingle",
+        "correct": false
+      },
+      {
+        "answer": "A flutter",
+        "correct": false
+      }
+    ],
+    "also": "The collective noun is real — \"a flamboyance of flamingos.\""
+  },
+  {
+    "question": "Which animal has rectangular pupils?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Cat",
+        "correct": false
+      },
+      {
+        "answer": "Horse",
+        "correct": false
+      },
+      {
+        "answer": "Goat",
+        "correct": true
+      },
+      {
+        "answer": "Rabbit",
+        "correct": false
+      }
+    ],
+    "also": "Goats, octopuses, and many prey animals have rectangular pupils for a wider field of view."
+  },
+  {
+    "question": "How many hearts does an octopus have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1",
+        "correct": false
+      },
+      {
+        "answer": "2",
+        "correct": false
+      },
+      {
+        "answer": "3",
+        "correct": true
+      },
+      {
+        "answer": "8",
+        "correct": false
+      }
+    ],
+    "also": "Two pump blood to the gills; one pumps it to the rest of the body."
+  },
+  {
+    "question": "A group of crows is called a…",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Murder",
+        "correct": true
+      },
+      {
+        "answer": "Gang",
+        "correct": false
+      },
+      {
+        "answer": "Pack",
+        "correct": false
+      },
+      {
+        "answer": "Conspiracy",
+        "correct": false
+      }
+    ],
+    "also": "A group of ravens is called an \"unkindness.\" Birds have the best collective nouns."
+  },
+  {
+    "question": "What is the only food that never expires?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "White rice",
+        "correct": false
+      },
+      {
+        "answer": "Vinegar",
+        "correct": false
+      },
+      {
+        "answer": "Honey",
+        "correct": true
+      },
+      {
+        "answer": "Dark chocolate",
+        "correct": false
+      }
+    ],
+    "also": "Archaeologists have eaten 3,000-year-old honey from Egyptian tombs and reported it was perfectly fine."
+  },
+  {
+    "question": "Which animal cannot stick its tongue out?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Cat",
+        "correct": false
+      },
+      {
+        "answer": "Crocodile",
+        "correct": true
+      },
+      {
+        "answer": "Snake",
+        "correct": false
+      },
+      {
+        "answer": "Chameleon",
+        "correct": false
+      }
+    ],
+    "also": "Crocodiles have their tongues fused to the roof of their mouths — they cannot protrude them."
+  },
+  {
+    "question": "What animal has fingerprints virtually identical to humans?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Gorilla",
+        "correct": false
+      },
+      {
+        "answer": "Chimpanzee",
+        "correct": false
+      },
+      {
+        "answer": "Koala",
+        "correct": true
+      },
+      {
+        "answer": "Orangutan",
+        "correct": false
+      }
+    ],
+    "also": "Koala fingerprints have even fooled forensic scientists in the past."
+  },
+  {
+    "question": "How long can a snail sleep?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "24 hours",
+        "correct": false
+      },
+      {
+        "answer": "1 week",
+        "correct": false
+      },
+      {
+        "answer": "3 years",
+        "correct": true
+      },
+      {
+        "answer": "6 months",
+        "correct": false
+      }
+    ],
+    "also": "During drought, snails hibernate for up to 3 years until conditions improve."
+  },
+  {
+    "question": "What is the fear of beards called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Beardiaphobia",
+        "correct": false
+      },
+      {
+        "answer": "Pogonophobia",
+        "correct": true
+      },
+      {
+        "answer": "Facialphobia",
+        "correct": false
+      },
+      {
+        "answer": "Hirsutophobia",
+        "correct": false
+      }
+    ],
+    "also": "\"Pogon\" is Greek for beard. Pogonophobia is the real clinical term."
+  },
+  {
+    "question": "Which body part has unique prints in addition to your fingers?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tongue",
+        "correct": true
+      },
+      {
+        "answer": "Elbow",
+        "correct": false
+      },
+      {
+        "answer": "Ear",
+        "correct": false
+      },
+      {
+        "answer": "Nose",
+        "correct": false
+      }
+    ],
+    "also": "Every human tongue has a unique print — researchers have proposed it as a biometric identifier."
+  },
+  {
+    "question": "The average person walks the equivalent of how many times around the Earth in their lifetime?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1",
+        "correct": false
+      },
+      {
+        "answer": "3",
+        "correct": true
+      },
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "10",
+        "correct": false
+      }
+    ],
+    "also": "The average person takes about 7,000–8,000 steps a day. That adds up to roughly 3 circumnavigations of the Earth."
+  },
+  {
+    "question": "A group of pandas is called a(n)…",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Pack",
+        "correct": false
+      },
+      {
+        "answer": "Bamboo",
+        "correct": false
+      },
+      {
+        "answer": "Embarrassment",
+        "correct": true
+      },
+      {
+        "answer": "Bundle",
+        "correct": false
+      }
+    ],
+    "also": "Other great collective nouns: a parliament of owls, a tower of giraffes."
+  },
+  {
+    "question": "Which letter does NOT appear in any element name on the periodic table?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Q",
+        "correct": true
+      },
+      {
+        "answer": "X",
+        "correct": false
+      },
+      {
+        "answer": "Z",
+        "correct": false
+      },
+      {
+        "answer": "V",
+        "correct": false
+      }
+    ],
+    "also": "The letters J and Q never appear in any element name or symbol."
+  },
+  {
+    "question": "What is the only fruit with seeds on the outside?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Kiwi",
+        "correct": false
+      },
+      {
+        "answer": "Strawberry",
+        "correct": true
+      },
+      {
+        "answer": "Raspberry",
+        "correct": false
+      },
+      {
+        "answer": "Lychee",
+        "correct": false
+      }
+    ],
+    "also": "What look like seeds on a strawberry are actually the fruit itself — the red fleshy part is the swollen receptacle."
+  },
+  {
+    "question": "Which animal cannot taste sweetness?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Dog",
+        "correct": false
+      },
+      {
+        "answer": "Cat",
+        "correct": true
+      },
+      {
+        "answer": "Horse",
+        "correct": false
+      },
+      {
+        "answer": "Rabbit",
+        "correct": false
+      }
+    ],
+    "also": "Cats lack the taste receptor gene for sweetness — which may explain their indifference to cake."
+  },
+  {
+    "question": "How many noses does a slug have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "0",
+        "correct": false
+      },
+      {
+        "answer": "2",
+        "correct": false
+      },
+      {
+        "answer": "4",
+        "correct": true
+      },
+      {
+        "answer": "1",
+        "correct": false
+      }
+    ],
+    "also": "Slugs have 4 noses — two pairs of tentacles, each pair with a different sensory purpose."
+  },
+  {
+    "question": "A day on Venus is longer than a year on Venus. Is this true?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      },
+      {
+        "answer": "Only in summer",
+        "correct": false
+      },
+      {
+        "answer": "It depends on the year",
+        "correct": false
+      }
+    ],
+    "also": "Venus rotates so slowly that it takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun."
+  },
+  {
+    "question": "What is the world's oldest known recipe?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Bread",
+        "correct": false
+      },
+      {
+        "answer": "Wine",
+        "correct": false
+      },
+      {
+        "answer": "Beer",
+        "correct": true
+      },
+      {
+        "answer": "Soup",
+        "correct": false
+      }
+    ],
+    "also": "A 4,000-year-old Sumerian clay tablet describes making beer from barley."
+  },
+  {
+    "question": "Which president kept an alligator in the White House bathtub?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Abraham Lincoln",
+        "correct": false
+      },
+      {
+        "answer": "Theodore Roosevelt",
+        "correct": false
+      },
+      {
+        "answer": "John Quincy Adams",
+        "correct": true
+      },
+      {
+        "answer": "Calvin Coolidge",
+        "correct": false
+      }
+    ],
+    "also": "Lafayette gifted Adams a live alligator. Adams housed it in the White House bathtub to \"frighten\" visitors — allegedly."
+  },
+  {
+    "question": "What was Coca-Cola's original color?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Red",
+        "correct": false
+      },
+      {
+        "answer": "Brown",
+        "correct": false
+      },
+      {
+        "answer": "Green",
+        "correct": true
+      },
+      {
+        "answer": "Clear",
+        "correct": false
+      }
+    ],
+    "also": "Early Coca-Cola contained caramel, which made it green. The brown came later as the formula evolved."
+  },
+  {
+    "question": "The inventor of Pringles was buried in a Pringles can. True?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": false
+      },
+      {
+        "answer": "Only half of him",
+        "correct": false
+      },
+      {
+        "answer": "His ashes were, not his body",
+        "correct": true
+      }
+    ],
+    "also": "Fredric Baur invented the Pringles can. His family honored his wishes to have part of his ashes stored in one."
+  },
+  {
+    "question": "What is the technical name for the # symbol?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Hashtag",
+        "correct": false
+      },
+      {
+        "answer": "Pound sign",
+        "correct": false
+      },
+      {
+        "answer": "Octothorpe",
+        "correct": true
+      },
+      {
+        "answer": "Number sign",
+        "correct": false
+      }
+    ],
+    "also": "\"Octothorpe\" was coined by Bell Telephone engineers. The \"octo-\" refers to the eight points of the symbol."
+  },
+  {
+    "question": "How many chickens are there in the world per human?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1 chicken per person",
+        "correct": false
+      },
+      {
+        "answer": "2 chickens per person",
+        "correct": false
+      },
+      {
+        "answer": "3 chickens per person",
+        "correct": true
+      },
+      {
+        "answer": "10 chickens per person",
+        "correct": false
+      }
+    ],
+    "also": "There are roughly 3 chickens for every person on Earth — about 23–24 billion chickens worldwide."
+  },
+  {
+    "question": "Which country has the most natural lakes?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Russia",
+        "correct": false
+      },
+      {
+        "answer": "USA",
+        "correct": false
+      },
+      {
+        "answer": "Finland",
+        "correct": false
+      },
+      {
+        "answer": "Canada",
+        "correct": true
+      }
+    ],
+    "also": "Canada contains about 60% of the world's fresh water in lakes — roughly 879,000 lakes."
+  },
+  {
+    "question": "What is a \"moment\" as an actual medieval unit of time?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "30 seconds",
+        "correct": false
+      },
+      {
+        "answer": "90 seconds",
+        "correct": true
+      },
+      {
+        "answer": "60 seconds",
+        "correct": false
+      },
+      {
+        "answer": "2 minutes",
+        "correct": false
+      }
+    ],
+    "also": "Medieval scholars divided an hour into 40 moments, making each moment exactly 90 seconds."
+  },
+  {
+    "question": "What is the largest organ in the human body?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Heart",
+        "correct": false
+      },
+      {
+        "answer": "Liver",
+        "correct": false
+      },
+      {
+        "answer": "Skin",
+        "correct": true
+      },
+      {
+        "answer": "Brain",
+        "correct": false
+      }
+    ],
+    "also": "The skin accounts for about 15% of total body weight."
+  },
+  {
+    "question": "How many elements are on the periodic table?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "108",
+        "correct": false
+      },
+      {
+        "answer": "118",
+        "correct": true
+      },
+      {
+        "answer": "112",
+        "correct": false
+      },
+      {
+        "answer": "96",
+        "correct": false
+      }
+    ],
+    "also": "Element 118, Oganesson, was confirmed in 2016."
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Sydney",
+        "correct": false
+      },
+      {
+        "answer": "Melbourne",
+        "correct": false
+      },
+      {
+        "answer": "Canberra",
+        "correct": true
+      },
+      {
+        "answer": "Brisbane",
+        "correct": false
+      }
+    ],
+    "also": "Most people guess Sydney. Canberra was chosen as a compromise between the rival cities of Sydney and Melbourne."
+  },
+  {
+    "question": "In what year was the World Wide Web publicly introduced?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1984",
+        "correct": false
+      },
+      {
+        "answer": "1989",
+        "correct": false
+      },
+      {
+        "answer": "1991",
+        "correct": true
+      },
+      {
+        "answer": "1993",
+        "correct": false
+      }
+    ],
+    "also": "Tim Berners-Lee published the first website on 6 August 1991."
+  },
+  {
+    "question": "What is the smallest country in the world?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Monaco",
+        "correct": false
+      },
+      {
+        "answer": "San Marino",
+        "correct": false
+      },
+      {
+        "answer": "Vatican City",
+        "correct": true
+      },
+      {
+        "answer": "Liechtenstein",
+        "correct": false
+      }
+    ],
+    "also": "Vatican City is 0.44 km² — smaller than many city parks."
+  },
+  {
+    "question": "How many bones does an adult human have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "196",
+        "correct": false
+      },
+      {
+        "answer": "206",
+        "correct": true
+      },
+      {
+        "answer": "216",
+        "correct": false
+      },
+      {
+        "answer": "186",
+        "correct": false
+      }
+    ],
+    "also": "Babies are born with about 270 bones; many fuse together as we grow."
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Go",
+        "correct": false
+      },
+      {
+        "answer": "Gd",
+        "correct": false
+      },
+      {
+        "answer": "Au",
+        "correct": true
+      },
+      {
+        "answer": "Ag",
+        "correct": false
+      }
+    ],
+    "also": "\"Au\" comes from the Latin word \"aurum.\" Ag (silver) comes from \"argentum.\""
+  },
+  {
+    "question": "How many stripes are on the American flag?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "50",
+        "correct": false
+      },
+      {
+        "answer": "13",
+        "correct": true
+      },
+      {
+        "answer": "12",
+        "correct": false
+      },
+      {
+        "answer": "15",
+        "correct": false
+      }
+    ],
+    "also": "The 13 stripes represent the original 13 colonies. The 50 stars represent the states."
+  },
+  {
+    "question": "What is the hardest natural substance on Earth?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Platinum",
+        "correct": false
+      },
+      {
+        "answer": "Ruby",
+        "correct": false
+      },
+      {
+        "answer": "Diamond",
+        "correct": true
+      },
+      {
+        "answer": "Titanium",
+        "correct": false
+      }
+    ],
+    "also": "Diamond scores 10 on the Mohs scale. The only thing that can scratch a diamond is another diamond."
+  },
+  {
+    "question": "How many legs does a lobster have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "6",
+        "correct": false
+      },
+      {
+        "answer": "8",
+        "correct": false
+      },
+      {
+        "answer": "10",
+        "correct": true
+      },
+      {
+        "answer": "12",
+        "correct": false
+      }
+    ],
+    "also": "Lobsters have 10 legs total — 8 walking legs and 2 large claws (chelipeds)."
+  },
+  {
+    "question": "What is the most spoken language in the world by total speakers?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "English",
+        "correct": false
+      },
+      {
+        "answer": "Spanish",
+        "correct": false
+      },
+      {
+        "answer": "Mandarin Chinese",
+        "correct": true
+      },
+      {
+        "answer": "Hindi",
+        "correct": false
+      }
+    ],
+    "also": "Mandarin has about 1.1 billion native speakers. English leads in total speakers including second-language."
+  },
+  {
+    "question": "What is the square root of 144?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "11",
+        "correct": false
+      },
+      {
+        "answer": "12",
+        "correct": true
+      },
+      {
+        "answer": "13",
+        "correct": false
+      },
+      {
+        "answer": "14",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "How many players are on a standard soccer/football team on the field?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "10",
+        "correct": false
+      },
+      {
+        "answer": "11",
+        "correct": true
+      },
+      {
+        "answer": "12",
+        "correct": false
+      },
+      {
+        "answer": "9",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the fastest land animal?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Lion",
+        "correct": false
+      },
+      {
+        "answer": "Pronghorn",
+        "correct": false
+      },
+      {
+        "answer": "Cheetah",
+        "correct": true
+      },
+      {
+        "answer": "Greyhound",
+        "correct": false
+      }
+    ],
+    "also": "A cheetah can accelerate from 0 to 60 mph in 3 seconds — faster than most sports cars."
+  },
+  {
+    "question": "What is the most common blood type?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A+",
+        "correct": false
+      },
+      {
+        "answer": "B+",
+        "correct": false
+      },
+      {
+        "answer": "O+",
+        "correct": true
+      },
+      {
+        "answer": "AB+",
+        "correct": false
+      }
+    ],
+    "also": "O+ is the most common (about 38% of the population) and the most in demand at blood banks."
+  },
+  {
+    "question": "How many time zones does Russia span?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "9",
+        "correct": false
+      },
+      {
+        "answer": "11",
+        "correct": true
+      },
+      {
+        "answer": "13",
+        "correct": false
+      },
+      {
+        "answer": "7",
+        "correct": false
+      }
+    ],
+    "also": "Russia spans 11 time zones — more than any other country."
+  },
+  {
+    "question": "The Great Wall of China is visible from space. True or false?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False — it's a myth",
+        "correct": true
+      },
+      {
+        "answer": "Only with binoculars",
+        "correct": false
+      },
+      {
+        "answer": "Only from the ISS",
+        "correct": false
+      }
+    ],
+    "also": "The Great Wall is very long but extremely thin (15–30 feet). Astronauts have confirmed it cannot be seen with the naked eye from orbit."
+  },
+  {
+    "question": "What is the longest river in the world?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Amazon",
+        "correct": false
+      },
+      {
+        "answer": "Nile",
+        "correct": true
+      },
+      {
+        "answer": "Mississippi",
+        "correct": false
+      },
+      {
+        "answer": "Yangtze",
+        "correct": false
+      }
+    ],
+    "also": "The Nile is ~6,650 km long. The Amazon is longer by volume of water but slightly shorter in length."
+  },
+  {
+    "question": "What is the rarest blood type?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "AB−",
+        "correct": true
+      },
+      {
+        "answer": "O−",
+        "correct": false
+      },
+      {
+        "answer": "B−",
+        "correct": false
+      },
+      {
+        "answer": "A−",
+        "correct": false
+      }
+    ],
+    "also": "AB− is the rarest common blood type, found in less than 1% of the population."
+  },
+  {
+    "question": "Which planet has the most moons?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Jupiter",
+        "correct": false
+      },
+      {
+        "answer": "Saturn",
+        "correct": true
+      },
+      {
+        "answer": "Uranus",
+        "correct": false
+      },
+      {
+        "answer": "Neptune",
+        "correct": false
+      }
+    ],
+    "also": "Saturn currently leads with 146 confirmed moons as of 2024, overtaking Jupiter's 95."
+  },
+  {
+    "question": "What year did World War II end?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1943",
+        "correct": false
+      },
+      {
+        "answer": "1944",
+        "correct": false
+      },
+      {
+        "answer": "1945",
+        "correct": true
+      },
+      {
+        "answer": "1946",
+        "correct": false
+      }
+    ],
+    "also": "V-E Day (Victory in Europe) was May 8, 1945. V-J Day (Victory over Japan) was September 2, 1945."
+  },
+  {
+    "question": "What is the chemical formula for water?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "HO",
+        "correct": false
+      },
+      {
+        "answer": "H2O",
+        "correct": true
+      },
+      {
+        "answer": "H2O2",
+        "correct": false
+      },
+      {
+        "answer": "HO2",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Michelangelo",
+        "correct": false
+      },
+      {
+        "answer": "Raphael",
+        "correct": false
+      },
+      {
+        "answer": "Leonardo da Vinci",
+        "correct": true
+      },
+      {
+        "answer": "Caravaggio",
+        "correct": false
+      }
+    ],
+    "also": "Da Vinci likely started the painting around 1503 and may have worked on it for four years."
+  },
+  {
+    "question": "How many continents are there?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "6",
+        "correct": false
+      },
+      {
+        "answer": "7",
+        "correct": true
+      },
+      {
+        "answer": "8",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the speed of light (approximate)?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "100,000 km/s",
+        "correct": false
+      },
+      {
+        "answer": "200,000 km/s",
+        "correct": false
+      },
+      {
+        "answer": "300,000 km/s",
+        "correct": true
+      },
+      {
+        "answer": "400,000 km/s",
+        "correct": false
+      }
+    ],
+    "also": "Light travels 299,792 km per second — about 7.5 times around the Earth in one second."
+  },
+  {
+    "question": "How many Infinity Stones are there in the Marvel Cinematic Universe?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "4",
+        "correct": false
+      },
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "6",
+        "correct": true
+      },
+      {
+        "answer": "7",
+        "correct": false
+      }
+    ],
+    "also": "Space, Mind, Reality, Power, Time, and Soul — six Infinity Stones total."
+  },
+  {
+    "question": "Which Disney princess has a pet chameleon?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rapunzel",
+        "correct": true
+      },
+      {
+        "answer": "Moana",
+        "correct": false
+      },
+      {
+        "answer": "Merida",
+        "correct": false
+      },
+      {
+        "answer": "Tiana",
+        "correct": false
+      }
+    ],
+    "also": "Pascal the chameleon is Rapunzel's best friend in Tangled (2010)."
+  },
+  {
+    "question": "What is the highest-grossing film of all time (not adjusted for inflation)?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Titanic",
+        "correct": false
+      },
+      {
+        "answer": "Avengers: Endgame",
+        "correct": false
+      },
+      {
+        "answer": "Avatar",
+        "correct": true
+      },
+      {
+        "answer": "Avatar: The Way of Water",
+        "correct": false
+      }
+    ],
+    "also": "Avatar (2009) reclaimed the top spot from Avengers: Endgame after a 2021 re-release, with over $2.9 billion."
+  },
+  {
+    "question": "Which TV show features a chemistry teacher who becomes a drug lord?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Narcos",
+        "correct": false
+      },
+      {
+        "answer": "Ozark",
+        "correct": false
+      },
+      {
+        "answer": "Breaking Bad",
+        "correct": true
+      },
+      {
+        "answer": "The Wire",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "In which year was the first iPhone released?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "2005",
+        "correct": false
+      },
+      {
+        "answer": "2006",
+        "correct": false
+      },
+      {
+        "answer": "2007",
+        "correct": true
+      },
+      {
+        "answer": "2008",
+        "correct": false
+      }
+    ],
+    "also": "Steve Jobs unveiled the original iPhone on January 9, 2007."
+  },
+  {
+    "question": "What is the name of the coffee shop in Friends?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Percolator",
+        "correct": false
+      },
+      {
+        "answer": "Central Perk",
+        "correct": true
+      },
+      {
+        "answer": "Java Hut",
+        "correct": false
+      },
+      {
+        "answer": "The Beanery",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which video game franchise features a character called \"Master Chief\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Call of Duty",
+        "correct": false
+      },
+      {
+        "answer": "Destiny",
+        "correct": false
+      },
+      {
+        "answer": "Halo",
+        "correct": true
+      },
+      {
+        "answer": "Gears of War",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What animal does Simba become the king of in The Lion King?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Elephants",
+        "correct": false
+      },
+      {
+        "answer": "Hyenas",
+        "correct": false
+      },
+      {
+        "answer": "Lions",
+        "correct": false
+      },
+      {
+        "answer": "All animals in the Pride Lands",
+        "correct": true
+      }
+    ],
+    "also": "Mufasa's kingdom covers all animals in the Pride Lands, not just lions."
+  },
+  {
+    "question": "In Harry Potter, what form does Harry's Patronus take?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Stag",
+        "correct": true
+      },
+      {
+        "answer": "Doe",
+        "correct": false
+      },
+      {
+        "answer": "Phoenix",
+        "correct": false
+      },
+      {
+        "answer": "Owl",
+        "correct": false
+      }
+    ],
+    "also": "Harry's Patronus is a stag, matching his father's Animagus form."
+  },
+  {
+    "question": "What is the name of Tony Stark's AI assistant in Iron Man?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Cortana",
+        "correct": false
+      },
+      {
+        "answer": "JARVIS",
+        "correct": true
+      },
+      {
+        "answer": "FRIDAY",
+        "correct": false
+      },
+      {
+        "answer": "ULTRON",
+        "correct": false
+      }
+    ],
+    "also": "JARVIS stands for Just A Rather Very Intelligent System. It was later replaced by FRIDAY."
+  },
+  {
+    "question": "Which game involves placing colored discs in a grid to get four in a row?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Checkers",
+        "correct": false
+      },
+      {
+        "answer": "Connect 4",
+        "correct": true
+      },
+      {
+        "answer": "Battleship",
+        "correct": false
+      },
+      {
+        "answer": "Othello",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What was the first toy advertised on television in the US?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Barbie",
+        "correct": false
+      },
+      {
+        "answer": "Mr. Potato Head",
+        "correct": true
+      },
+      {
+        "answer": "LEGO",
+        "correct": false
+      },
+      {
+        "answer": "Tonka Truck",
+        "correct": false
+      }
+    ],
+    "also": "Mr. Potato Head became the first toy to be advertised on TV in 1952."
+  },
+  {
+    "question": "Which music artist has the most Grammy wins of all time?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Adele",
+        "correct": false
+      },
+      {
+        "answer": "Jay-Z",
+        "correct": false
+      },
+      {
+        "answer": "Beyoncé",
+        "correct": true
+      },
+      {
+        "answer": "Paul McCartney",
+        "correct": false
+      }
+    ],
+    "also": "Beyoncé has won 32 Grammy Awards — more than any other artist in Grammy history."
+  },
+  {
+    "question": "What is the name of the pub in The Simpsons?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Rusty Nail",
+        "correct": false
+      },
+      {
+        "answer": "Moe's Tavern",
+        "correct": true
+      },
+      {
+        "answer": "The Springfield Arms",
+        "correct": false
+      },
+      {
+        "answer": "Barney's Bar",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which Netflix series is set in Hawkins, Indiana?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Dark",
+        "correct": false
+      },
+      {
+        "answer": "The OA",
+        "correct": false
+      },
+      {
+        "answer": "Stranger Things",
+        "correct": true
+      },
+      {
+        "answer": "Mindhunter",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "In which fictional city does Batman operate?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Metropolis",
+        "correct": false
+      },
+      {
+        "answer": "Star City",
+        "correct": false
+      },
+      {
+        "answer": "Central City",
+        "correct": false
+      },
+      {
+        "answer": "Gotham City",
+        "correct": true
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What color is the loading screen of Netflix?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Black",
+        "correct": true
+      },
+      {
+        "answer": "Red",
+        "correct": false
+      },
+      {
+        "answer": "White with red logo",
+        "correct": false
+      },
+      {
+        "answer": "Dark red",
+        "correct": false
+      }
+    ],
+    "also": "Netflix's intro is a black screen with a red \"N\" that collapses into the logo."
+  },
+  {
+    "question": "Who voiced Woody in Toy Story?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tim Allen",
+        "correct": false
+      },
+      {
+        "answer": "Tom Hanks",
+        "correct": true
+      },
+      {
+        "answer": "Bill Murray",
+        "correct": false
+      },
+      {
+        "answer": "Jim Carrey",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the best-selling video game of all time?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tetris",
+        "correct": false
+      },
+      {
+        "answer": "Minecraft",
+        "correct": true
+      },
+      {
+        "answer": "GTA V",
+        "correct": false
+      },
+      {
+        "answer": "Super Mario Bros",
+        "correct": false
+      }
+    ],
+    "also": "Minecraft has sold over 238 million copies across all platforms."
+  },
+  {
+    "question": "Which streaming service produced Squid Game?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Hulu",
+        "correct": false
+      },
+      {
+        "answer": "Disney+",
+        "correct": false
+      },
+      {
+        "answer": "Amazon Prime",
+        "correct": false
+      },
+      {
+        "answer": "Netflix",
+        "correct": true
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What planet is known as the Red Planet?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Venus",
+        "correct": false
+      },
+      {
+        "answer": "Jupiter",
+        "correct": false
+      },
+      {
+        "answer": "Mars",
+        "correct": true
+      },
+      {
+        "answer": "Saturn",
+        "correct": false
+      }
+    ],
+    "also": "Mars gets its red color from iron oxide (rust) on its surface."
+  },
+  {
+    "question": "What is the powerhouse of the cell?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Nucleus",
+        "correct": false
+      },
+      {
+        "answer": "Ribosome",
+        "correct": false
+      },
+      {
+        "answer": "Mitochondria",
+        "correct": true
+      },
+      {
+        "answer": "Golgi Apparatus",
+        "correct": false
+      }
+    ],
+    "also": "Every biology student knows this one."
+  },
+  {
+    "question": "How many chromosomes do humans have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "23",
+        "correct": false
+      },
+      {
+        "answer": "46",
+        "correct": true
+      },
+      {
+        "answer": "48",
+        "correct": false
+      },
+      {
+        "answer": "44",
+        "correct": false
+      }
+    ],
+    "also": "46 total — 23 pairs. Gorillas have 48."
+  },
+  {
+    "question": "What is the most abundant gas in Earth's atmosphere?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Oxygen",
+        "correct": false
+      },
+      {
+        "answer": "Carbon dioxide",
+        "correct": false
+      },
+      {
+        "answer": "Argon",
+        "correct": false
+      },
+      {
+        "answer": "Nitrogen",
+        "correct": true
+      }
+    ],
+    "also": "Nitrogen makes up ~78% of Earth's atmosphere. Oxygen is ~21%."
+  },
+  {
+    "question": "Which planet rotates on its side?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Saturn",
+        "correct": false
+      },
+      {
+        "answer": "Neptune",
+        "correct": false
+      },
+      {
+        "answer": "Uranus",
+        "correct": true
+      },
+      {
+        "answer": "Jupiter",
+        "correct": false
+      }
+    ],
+    "also": "Uranus has a 97.8° axial tilt — it essentially rolls around the Sun on its side."
+  },
+  {
+    "question": "What is the boiling point of water at sea level in Celsius?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "90°C",
+        "correct": false
+      },
+      {
+        "answer": "95°C",
+        "correct": false
+      },
+      {
+        "answer": "100°C",
+        "correct": true
+      },
+      {
+        "answer": "105°C",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "How many bones are in the adult human body?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "196",
+        "correct": false
+      },
+      {
+        "answer": "206",
+        "correct": true
+      },
+      {
+        "answer": "216",
+        "correct": false
+      },
+      {
+        "answer": "186",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is DNA short for?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Deoxyribonucleic Acid",
+        "correct": true
+      },
+      {
+        "answer": "Deoxyribose Nucleic Atom",
+        "correct": false
+      },
+      {
+        "answer": "Diabolic Nucleic Acid",
+        "correct": false
+      },
+      {
+        "answer": "Dynamic Nucleotide Array",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the largest planet in our solar system?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Saturn",
+        "correct": false
+      },
+      {
+        "answer": "Neptune",
+        "correct": false
+      },
+      {
+        "answer": "Uranus",
+        "correct": false
+      },
+      {
+        "answer": "Jupiter",
+        "correct": true
+      }
+    ],
+    "also": "Jupiter is so large that all other planets in the solar system could fit inside it."
+  },
+  {
+    "question": "At what temperature are Celsius and Fahrenheit the same?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "−32°",
+        "correct": false
+      },
+      {
+        "answer": "−40°",
+        "correct": true
+      },
+      {
+        "answer": "−48°",
+        "correct": false
+      },
+      {
+        "answer": "0°",
+        "correct": false
+      }
+    ],
+    "also": "−40°C = −40°F. It's the only point where the two scales converge."
+  },
+  {
+    "question": "How long does it take light from the Sun to reach Earth?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "4 minutes",
+        "correct": false
+      },
+      {
+        "answer": "8 minutes",
+        "correct": true
+      },
+      {
+        "answer": "20 minutes",
+        "correct": false
+      },
+      {
+        "answer": "2 hours",
+        "correct": false
+      }
+    ],
+    "also": "About 8 minutes and 20 seconds — which means we always see the Sun as it was 8 minutes ago."
+  },
+  {
+    "question": "What is the smallest planet in our solar system?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Mars",
+        "correct": false
+      },
+      {
+        "answer": "Mercury",
+        "correct": true
+      },
+      {
+        "answer": "Pluto",
+        "correct": false
+      },
+      {
+        "answer": "Venus",
+        "correct": false
+      }
+    ],
+    "also": "Mercury is slightly larger than Earth's Moon."
+  },
+  {
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Oxygen",
+        "correct": false
+      },
+      {
+        "answer": "Nitrogen",
+        "correct": false
+      },
+      {
+        "answer": "Carbon Dioxide",
+        "correct": true
+      },
+      {
+        "answer": "Hydrogen",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the symbol for the element Iron?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Ir",
+        "correct": false
+      },
+      {
+        "answer": "Fe",
+        "correct": true
+      },
+      {
+        "answer": "I",
+        "correct": false
+      },
+      {
+        "answer": "In",
+        "correct": false
+      }
+    ],
+    "also": "\"Fe\" comes from the Latin \"ferrum.\""
+  },
+  {
+    "question": "How many teeth does an adult human have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "28",
+        "correct": false
+      },
+      {
+        "answer": "30",
+        "correct": false
+      },
+      {
+        "answer": "32",
+        "correct": true
+      },
+      {
+        "answer": "34",
+        "correct": false
+      }
+    ],
+    "also": "32 teeth including the four wisdom teeth. Without wisdom teeth: 28."
+  },
+  {
+    "question": "What is the process by which water turns into vapor called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Condensation",
+        "correct": false
+      },
+      {
+        "answer": "Precipitation",
+        "correct": false
+      },
+      {
+        "answer": "Evaporation",
+        "correct": true
+      },
+      {
+        "answer": "Sublimation",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which blood cells carry oxygen around the body?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "White blood cells",
+        "correct": false
+      },
+      {
+        "answer": "Platelets",
+        "correct": false
+      },
+      {
+        "answer": "Red blood cells",
+        "correct": true
+      },
+      {
+        "answer": "Plasma",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the closest star to Earth (after the Sun)?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Barnard's Star",
+        "correct": false
+      },
+      {
+        "answer": "Betelgeuse",
+        "correct": false
+      },
+      {
+        "answer": "Proxima Centauri",
+        "correct": true
+      },
+      {
+        "answer": "Sirius",
+        "correct": false
+      }
+    ],
+    "also": "Proxima Centauri is about 4.24 light-years away."
+  },
+  {
+    "question": "What is the chemical formula for table salt?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "NaOH",
+        "correct": false
+      },
+      {
+        "answer": "NaCl",
+        "correct": true
+      },
+      {
+        "answer": "KCl",
+        "correct": false
+      },
+      {
+        "answer": "CaCl2",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the unit used to measure frequency?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Volt",
+        "correct": false
+      },
+      {
+        "answer": "Watt",
+        "correct": false
+      },
+      {
+        "answer": "Hertz",
+        "correct": true
+      },
+      {
+        "answer": "Newton",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What year did the Berlin Wall fall?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1985",
+        "correct": false
+      },
+      {
+        "answer": "1987",
+        "correct": false
+      },
+      {
+        "answer": "1989",
+        "correct": true
+      },
+      {
+        "answer": "1991",
+        "correct": false
+      }
+    ],
+    "also": "November 9, 1989 — one of the most dramatic moments of the 20th century."
+  },
+  {
+    "question": "Which country has the largest land area?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Canada",
+        "correct": false
+      },
+      {
+        "answer": "China",
+        "correct": false
+      },
+      {
+        "answer": "USA",
+        "correct": false
+      },
+      {
+        "answer": "Russia",
+        "correct": true
+      }
+    ],
+    "also": "Russia is about 17.1 million km² — almost twice the size of Antarctica."
+  },
+  {
+    "question": "What ancient wonder was located in Alexandria, Egypt?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Colossus of Rhodes",
+        "correct": false
+      },
+      {
+        "answer": "The Lighthouse",
+        "correct": true
+      },
+      {
+        "answer": "The Hanging Gardens",
+        "correct": false
+      },
+      {
+        "answer": "The Mausoleum",
+        "correct": false
+      }
+    ],
+    "also": "The Lighthouse of Alexandria was one of the tallest man-made structures for centuries."
+  },
+  {
+    "question": "What is the capital of Canada?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Toronto",
+        "correct": false
+      },
+      {
+        "answer": "Vancouver",
+        "correct": false
+      },
+      {
+        "answer": "Ottawa",
+        "correct": true
+      },
+      {
+        "answer": "Montreal",
+        "correct": false
+      }
+    ],
+    "also": "Most people guess Toronto. Ottawa has been the capital since 1857."
+  },
+  {
+    "question": "In which year did the Titanic sink?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1910",
+        "correct": false
+      },
+      {
+        "answer": "1912",
+        "correct": true
+      },
+      {
+        "answer": "1914",
+        "correct": false
+      },
+      {
+        "answer": "1908",
+        "correct": false
+      }
+    ],
+    "also": "April 15, 1912. The ship sank after hitting an iceberg on its maiden voyage."
+  },
+  {
+    "question": "Who was the first person to walk on the Moon?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Buzz Aldrin",
+        "correct": false
+      },
+      {
+        "answer": "Yuri Gagarin",
+        "correct": false
+      },
+      {
+        "answer": "Neil Armstrong",
+        "correct": true
+      },
+      {
+        "answer": "John Glenn",
+        "correct": false
+      }
+    ],
+    "also": "Neil Armstrong stepped onto the Moon on July 20, 1969 at 02:56 UTC."
+  },
+  {
+    "question": "What is the most populous country in the world?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "USA",
+        "correct": false
+      },
+      {
+        "answer": "India",
+        "correct": true
+      },
+      {
+        "answer": "China",
+        "correct": false
+      },
+      {
+        "answer": "Indonesia",
+        "correct": false
+      }
+    ],
+    "also": "India surpassed China in 2023 to become the world's most populous country."
+  },
+  {
+    "question": "In which city is the Colosseum located?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Athens",
+        "correct": false
+      },
+      {
+        "answer": "Florence",
+        "correct": false
+      },
+      {
+        "answer": "Rome",
+        "correct": true
+      },
+      {
+        "answer": "Venice",
+        "correct": false
+      }
+    ],
+    "also": "The Colosseum was completed in 80 AD and could hold 50,000–80,000 spectators."
+  },
+  {
+    "question": "What is the longest wall in the world?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Hadrian's Wall",
+        "correct": false
+      },
+      {
+        "answer": "Great Wall of China",
+        "correct": true
+      },
+      {
+        "answer": "Aurelian Wall",
+        "correct": false
+      },
+      {
+        "answer": "Berlin Wall",
+        "correct": false
+      }
+    ],
+    "also": "The Great Wall stretches over 21,000 km if all branches are counted."
+  },
+  {
+    "question": "Which empire was the largest in history by land area?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Roman Empire",
+        "correct": false
+      },
+      {
+        "answer": "Mongol Empire",
+        "correct": false
+      },
+      {
+        "answer": "British Empire",
+        "correct": true
+      },
+      {
+        "answer": "Ottoman Empire",
+        "correct": false
+      }
+    ],
+    "also": "At its peak in 1920, the British Empire covered ~24% of the Earth's total land area."
+  },
+  {
+    "question": "Where were the first modern Olympic Games held?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Paris",
+        "correct": false
+      },
+      {
+        "answer": "London",
+        "correct": false
+      },
+      {
+        "answer": "Athens",
+        "correct": true
+      },
+      {
+        "answer": "Stockholm",
+        "correct": false
+      }
+    ],
+    "also": "The 1896 Athens Olympics were the first modern Games, organized by Pierre de Coubertin."
+  },
+  {
+    "question": "What is the smallest continent?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Antarctica",
+        "correct": false
+      },
+      {
+        "answer": "Europe",
+        "correct": false
+      },
+      {
+        "answer": "Australia",
+        "correct": true
+      },
+      {
+        "answer": "South America",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Who invented the printing press?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Thomas Edison",
+        "correct": false
+      },
+      {
+        "answer": "Johannes Gutenberg",
+        "correct": true
+      },
+      {
+        "answer": "Leonardo da Vinci",
+        "correct": false
+      },
+      {
+        "answer": "Isaac Newton",
+        "correct": false
+      }
+    ],
+    "also": "Gutenberg's press (~1440) is considered one of the most important inventions in human history."
+  },
+  {
+    "question": "Which African country was never colonized by a European power?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Kenya",
+        "correct": false
+      },
+      {
+        "answer": "Nigeria",
+        "correct": false
+      },
+      {
+        "answer": "Ethiopia",
+        "correct": true
+      },
+      {
+        "answer": "Ghana",
+        "correct": false
+      }
+    ],
+    "also": "Ethiopia successfully resisted Italian colonization at the Battle of Adwa in 1896."
+  },
+  {
+    "question": "What is the capital of Brazil?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rio de Janeiro",
+        "correct": false
+      },
+      {
+        "answer": "São Paulo",
+        "correct": false
+      },
+      {
+        "answer": "Salvador",
+        "correct": false
+      },
+      {
+        "answer": "Brasília",
+        "correct": true
+      }
+    ],
+    "also": "Brasília replaced Rio de Janeiro as the capital in 1960 — it was purpose-built."
+  },
+  {
+    "question": "In which decade did the Cold War end?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1970s",
+        "correct": false
+      },
+      {
+        "answer": "1980s",
+        "correct": false
+      },
+      {
+        "answer": "1990s",
+        "correct": true
+      },
+      {
+        "answer": "2000s",
+        "correct": false
+      }
+    ],
+    "also": "The Cold War is generally considered to have ended with the dissolution of the USSR in December 1991."
+  },
+  {
+    "question": "What is the world's largest ocean?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Atlantic",
+        "correct": false
+      },
+      {
+        "answer": "Indian",
+        "correct": false
+      },
+      {
+        "answer": "Southern",
+        "correct": false
+      },
+      {
+        "answer": "Pacific",
+        "correct": true
+      }
+    ],
+    "also": "The Pacific Ocean covers more area than all of Earth's landmasses combined."
+  },
+  {
+    "question": "Which river flows through Egypt?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Congo",
+        "correct": false
+      },
+      {
+        "answer": "Niger",
+        "correct": false
+      },
+      {
+        "answer": "Nile",
+        "correct": true
+      },
+      {
+        "answer": "Zambezi",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Who wrote the Declaration of Independence?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "George Washington",
+        "correct": false
+      },
+      {
+        "answer": "Benjamin Franklin",
+        "correct": false
+      },
+      {
+        "answer": "Thomas Jefferson",
+        "correct": true
+      },
+      {
+        "answer": "John Adams",
+        "correct": false
+      }
+    ],
+    "also": "Jefferson was the primary author, though the document was revised by the Continental Congress."
+  },
+  {
+    "question": "What is the tallest mountain in the world?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "K2",
+        "correct": false
+      },
+      {
+        "answer": "Kangchenjunga",
+        "correct": false
+      },
+      {
+        "answer": "Mount Everest",
+        "correct": true
+      },
+      {
+        "answer": "Lhotse",
+        "correct": false
+      }
+    ],
+    "also": "Everest is 8,849 m above sea level. If measured from Earth's core, Chimborazo in Ecuador wins."
+  },
+  {
+    "question": "Which country invented pizza?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "USA",
+        "correct": false
+      },
+      {
+        "answer": "France",
+        "correct": false
+      },
+      {
+        "answer": "Italy",
+        "correct": true
+      },
+      {
+        "answer": "Greece",
+        "correct": false
+      }
+    ],
+    "also": "Modern pizza originated in Naples, Italy in the late 18th century."
+  },
+  {
+    "question": "How many calories does a plain glass of water contain?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "0",
+        "correct": true
+      },
+      {
+        "answer": "1–2",
+        "correct": false
+      },
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "10",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What country is home to the most UNESCO-recognized culinary traditions?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "France",
+        "correct": true
+      },
+      {
+        "answer": "Italy",
+        "correct": false
+      },
+      {
+        "answer": "Japan",
+        "correct": false
+      },
+      {
+        "answer": "Mexico",
+        "correct": false
+      }
+    ],
+    "also": "French gastronomy was added to UNESCO's Intangible Cultural Heritage list in 2010."
+  },
+  {
+    "question": "Where did chocolate originate?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Switzerland",
+        "correct": false
+      },
+      {
+        "answer": "Belgium",
+        "correct": false
+      },
+      {
+        "answer": "Mexico",
+        "correct": true
+      },
+      {
+        "answer": "Ghana",
+        "correct": false
+      }
+    ],
+    "also": "Chocolate comes from the cacao tree, cultivated for at least 3,000 years by Mesoamerican civilizations."
+  },
+  {
+    "question": "Which fruit has the highest water content?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Watermelon",
+        "correct": false
+      },
+      {
+        "answer": "Cucumber",
+        "correct": true
+      },
+      {
+        "answer": "Strawberry",
+        "correct": false
+      },
+      {
+        "answer": "Tomato",
+        "correct": false
+      }
+    ],
+    "also": "Cucumbers are 96.7% water — even more than watermelon (92%). Though botanically, cucumbers are fruits."
+  },
+  {
+    "question": "What is tofu made from?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rice",
+        "correct": false
+      },
+      {
+        "answer": "Coconut",
+        "correct": false
+      },
+      {
+        "answer": "Soy milk",
+        "correct": true
+      },
+      {
+        "answer": "Almond milk",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which nut is used to make marzipan?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Peanuts",
+        "correct": false
+      },
+      {
+        "answer": "Cashews",
+        "correct": false
+      },
+      {
+        "answer": "Almonds",
+        "correct": true
+      },
+      {
+        "answer": "Walnuts",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the most expensive spice in the world by weight?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Vanilla",
+        "correct": false
+      },
+      {
+        "answer": "Cardamom",
+        "correct": false
+      },
+      {
+        "answer": "Saffron",
+        "correct": true
+      },
+      {
+        "answer": "Truffle",
+        "correct": false
+      }
+    ],
+    "also": "Saffron costs up to $5,000 per pound — each strand must be hand-harvested from a crocus flower."
+  },
+  {
+    "question": "Which country consumes the most coffee per capita?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Italy",
+        "correct": false
+      },
+      {
+        "answer": "USA",
+        "correct": false
+      },
+      {
+        "answer": "Finland",
+        "correct": true
+      },
+      {
+        "answer": "Brazil",
+        "correct": false
+      }
+    ],
+    "also": "Finland consumes about 12 kg of coffee per person per year — nearly double the next country."
+  },
+  {
+    "question": "What vitamin is produced when your skin is exposed to sunlight?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Vitamin A",
+        "correct": false
+      },
+      {
+        "answer": "Vitamin B12",
+        "correct": false
+      },
+      {
+        "answer": "Vitamin C",
+        "correct": false
+      },
+      {
+        "answer": "Vitamin D",
+        "correct": true
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Peanut butter was invented as a source of protein for people with no teeth. True?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      },
+      {
+        "answer": "Partially — it was for dental patients",
+        "correct": false
+      },
+      {
+        "answer": "It was invented for athletes",
+        "correct": false
+      }
+    ],
+    "also": "Dr. John Harvey Kellogg (yes, that Kellogg) patented a peanut butter process in 1895 for patients who couldn't chew."
+  },
+  {
+    "question": "Which country produces the most coffee?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Colombia",
+        "correct": false
+      },
+      {
+        "answer": "Vietnam",
+        "correct": false
+      },
+      {
+        "answer": "Ethiopia",
+        "correct": false
+      },
+      {
+        "answer": "Brazil",
+        "correct": true
+      }
+    ],
+    "also": "Brazil accounts for about 35% of the world's coffee production."
+  },
+  {
+    "question": "What is the main ingredient in guacamole?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tomato",
+        "correct": false
+      },
+      {
+        "answer": "Onion",
+        "correct": false
+      },
+      {
+        "answer": "Avocado",
+        "correct": true
+      },
+      {
+        "answer": "Lime",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "How many seeds does an average strawberry have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "100",
+        "correct": false
+      },
+      {
+        "answer": "200",
+        "correct": true
+      },
+      {
+        "answer": "400",
+        "correct": false
+      },
+      {
+        "answer": "600",
+        "correct": false
+      }
+    ],
+    "also": "A strawberry has about 200 seeds — though technically they are achenes, not seeds."
+  },
+  {
+    "question": "What is the most popular pizza topping in the USA?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Sausage",
+        "correct": false
+      },
+      {
+        "answer": "Pepperoni",
+        "correct": true
+      },
+      {
+        "answer": "Mushrooms",
+        "correct": false
+      },
+      {
+        "answer": "Extra cheese",
+        "correct": false
+      }
+    ],
+    "also": "Pepperoni appears on about 36% of all pizzas ordered in the US."
+  },
+  {
+    "question": "Which country did croissants originate from?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "France",
+        "correct": false
+      },
+      {
+        "answer": "Belgium",
+        "correct": false
+      },
+      {
+        "answer": "Austria",
+        "correct": true
+      },
+      {
+        "answer": "Switzerland",
+        "correct": false
+      }
+    ],
+    "also": "The croissant's predecessor, the kipferl, came from Vienna, Austria. French bakers adopted and refined it in the 19th century."
+  },
+  {
+    "question": "What is the world's most consumed fish?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Salmon",
+        "correct": false
+      },
+      {
+        "answer": "Tuna",
+        "correct": true
+      },
+      {
+        "answer": "Herring",
+        "correct": false
+      },
+      {
+        "answer": "Cod",
+        "correct": false
+      }
+    ],
+    "also": "Tuna is the most commercially caught and consumed fish globally."
+  },
+  {
+    "question": "Apples are more effective at waking you up in the morning than coffee. True?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      },
+      {
+        "answer": "Only organic apples",
+        "correct": false
+      },
+      {
+        "answer": "Only in large amounts",
+        "correct": false
+      }
+    ],
+    "also": "Apples contain natural sugars and quercetin that provide a slow-release energy boost without caffeine crash."
+  },
+  {
+    "question": "What color is a ripe olive before it's processed?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Black",
+        "correct": false
+      },
+      {
+        "answer": "Green",
+        "correct": false
+      },
+      {
+        "answer": "Purple",
+        "correct": false
+      },
+      {
+        "answer": "It depends on the variety",
+        "correct": true
+      }
+    ],
+    "also": "Black olives are simply fully ripe green olives — the color indicates ripeness, not type."
+  },
+  {
+    "question": "Which country is the world's largest producer of rice?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "India",
+        "correct": false
+      },
+      {
+        "answer": "Japan",
+        "correct": false
+      },
+      {
+        "answer": "China",
+        "correct": true
+      },
+      {
+        "answer": "Thailand",
+        "correct": false
+      }
+    ],
+    "also": "China produces about 200 million metric tons of rice per year — roughly 30% of global production."
+  },
+  {
+    "question": "How many strings does a standard acoustic guitar have?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "4",
+        "correct": false
+      },
+      {
+        "answer": "5",
+        "correct": false
+      },
+      {
+        "answer": "6",
+        "correct": true
+      },
+      {
+        "answer": "7",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which band performed at the most Super Bowl halftime shows?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "The Rolling Stones",
+        "correct": false
+      },
+      {
+        "answer": "Bruno Mars",
+        "correct": false
+      },
+      {
+        "answer": "Madonna",
+        "correct": true
+      },
+      {
+        "answer": "Prince",
+        "correct": false
+      }
+    ],
+    "also": "Madonna's 2012 halftime show still holds the record for most-watched Super Bowl halftime performance at that time."
+  },
+  {
+    "question": "What year was the first Star Wars film released?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "1975",
+        "correct": false
+      },
+      {
+        "answer": "1976",
+        "correct": false
+      },
+      {
+        "answer": "1977",
+        "correct": true
+      },
+      {
+        "answer": "1978",
+        "correct": false
+      }
+    ],
+    "also": "Star Wars (Episode IV: A New Hope) was released on May 25, 1977."
+  },
+  {
+    "question": "Which artist has the most RIAA certified album sales of all time?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Michael Jackson",
+        "correct": false
+      },
+      {
+        "answer": "The Beatles",
+        "correct": false
+      },
+      {
+        "answer": "Elvis Presley",
+        "correct": true
+      },
+      {
+        "answer": "Led Zeppelin",
+        "correct": false
+      }
+    ],
+    "also": "Elvis Presley has sold over 500 million albums worldwide — more than any other artist."
+  },
+  {
+    "question": "Who directed Pulp Fiction?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Martin Scorsese",
+        "correct": false
+      },
+      {
+        "answer": "Quentin Tarantino",
+        "correct": true
+      },
+      {
+        "answer": "David Fincher",
+        "correct": false
+      },
+      {
+        "answer": "Coen Brothers",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What was the first music video ever played on MTV?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Thriller — Michael Jackson",
+        "correct": false
+      },
+      {
+        "answer": "Video Killed the Radio Star — Buggles",
+        "correct": true
+      },
+      {
+        "answer": "Like a Virgin — Madonna",
+        "correct": false
+      },
+      {
+        "answer": "Jump — Van Halen",
+        "correct": false
+      }
+    ],
+    "also": "MTV launched on August 1, 1981, and the very first video played was \"Video Killed the Radio Star.\""
+  },
+  {
+    "question": "How many keys are on a standard piano?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "76",
+        "correct": false
+      },
+      {
+        "answer": "82",
+        "correct": false
+      },
+      {
+        "answer": "88",
+        "correct": true
+      },
+      {
+        "answer": "92",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which film features the line \"I'll be back\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Predator",
+        "correct": false
+      },
+      {
+        "answer": "Commando",
+        "correct": false
+      },
+      {
+        "answer": "The Terminator",
+        "correct": true
+      },
+      {
+        "answer": "RoboCop",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What country does K-pop originate from?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Japan",
+        "correct": false
+      },
+      {
+        "answer": "China",
+        "correct": false
+      },
+      {
+        "answer": "South Korea",
+        "correct": true
+      },
+      {
+        "answer": "Taiwan",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which musical instrument was Jimi Hendrix known for?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Bass guitar",
+        "correct": false
+      },
+      {
+        "answer": "Drums",
+        "correct": false
+      },
+      {
+        "answer": "Electric guitar",
+        "correct": true
+      },
+      {
+        "answer": "Piano",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the best-selling album of all time?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Thriller — Michael Jackson",
+        "correct": true
+      },
+      {
+        "answer": "Back in Black — AC/DC",
+        "correct": false
+      },
+      {
+        "answer": "The Dark Side of the Moon — Pink Floyd",
+        "correct": false
+      },
+      {
+        "answer": "Hotel California — Eagles",
+        "correct": false
+      }
+    ],
+    "also": "Thriller has sold an estimated 66–70 million copies worldwide since 1982."
+  },
+  {
+    "question": "Who played Forrest Gump in the 1994 film?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Tom Cruise",
+        "correct": false
+      },
+      {
+        "answer": "John Travolta",
+        "correct": false
+      },
+      {
+        "answer": "Tom Hanks",
+        "correct": true
+      },
+      {
+        "answer": "Robin Williams",
+        "correct": false
+      }
+    ],
+    "also": "Tom Hanks won the Academy Award for Best Actor for this role."
+  },
+  {
+    "question": "What note does a standard guitar begin tuning from (thickest string)?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "A",
+        "correct": false
+      },
+      {
+        "answer": "D",
+        "correct": false
+      },
+      {
+        "answer": "E",
+        "correct": true
+      },
+      {
+        "answer": "G",
+        "correct": false
+      }
+    ],
+    "also": "Standard guitar tuning from lowest to highest: E A D G B E."
+  },
+  {
+    "question": "Which film had the line \"You had me at hello\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Sleepless in Seattle",
+        "correct": false
+      },
+      {
+        "answer": "You've Got Mail",
+        "correct": false
+      },
+      {
+        "answer": "Jerry Maguire",
+        "correct": true
+      },
+      {
+        "answer": "As Good as It Gets",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What is the highest note on the piano called?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "C8",
+        "correct": true
+      },
+      {
+        "answer": "G7",
+        "correct": false
+      },
+      {
+        "answer": "A8",
+        "correct": false
+      },
+      {
+        "answer": "B7",
+        "correct": false
+      }
+    ],
+    "also": "The highest note on a standard 88-key piano is C8, which is a very high C."
+  },
+  {
+    "question": "Which artist sold out Madison Square Garden the fastest?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Taylor Swift",
+        "correct": true
+      },
+      {
+        "answer": "Beyoncé",
+        "correct": false
+      },
+      {
+        "answer": "Adele",
+        "correct": false
+      },
+      {
+        "answer": "Harry Styles",
+        "correct": false
+      }
+    ],
+    "also": "Taylor Swift's Eras Tour shows sold out in minutes, breaking multiple records globally."
+  },
+  {
+    "question": "In The Lion King, what is Simba's father's name?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Rafiki",
+        "correct": false
+      },
+      {
+        "answer": "Scar",
+        "correct": false
+      },
+      {
+        "answer": "Mufasa",
+        "correct": true
+      },
+      {
+        "answer": "Timon",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What record label was Taylor Swift originally signed to?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Republic Records",
+        "correct": false
+      },
+      {
+        "answer": "Interscope",
+        "correct": false
+      },
+      {
+        "answer": "Big Machine Records",
+        "correct": true
+      },
+      {
+        "answer": "Sony Music",
+        "correct": false
+      }
+    ],
+    "also": "Swift signed with Big Machine Records at age 15 in 2005 before moving to Republic Records in 2018."
+  },
+  {
+    "question": "Which classic movie featured the quote \"Here's looking at you, kid\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Gone with the Wind",
+        "correct": false
+      },
+      {
+        "answer": "Citizen Kane",
+        "correct": false
+      },
+      {
+        "answer": "Casablanca",
+        "correct": true
+      },
+      {
+        "answer": "The Godfather",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "What does BTS stand for?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Behind The Stage",
+        "correct": false
+      },
+      {
+        "answer": "Boys To Stars",
+        "correct": false
+      },
+      {
+        "answer": "Bangtan Sonyeondan",
+        "correct": true
+      },
+      {
+        "answer": "Beat The System",
+        "correct": false
+      }
+    ],
+    "also": "\"Bangtan Sonyeondan\" means \"Bulletproof Boy Scouts\" in Korean."
+  },
+  {
+    "question": "What percentage of employees say they'd be more productive working from home?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "20%",
+        "correct": false
+      },
+      {
+        "answer": "40%",
+        "correct": false
+      },
+      {
+        "answer": "65%",
+        "correct": true
+      },
+      {
+        "answer": "80%",
+        "correct": false
+      }
+    ],
+    "also": "Various studies put this at 60–77% depending on the role and survey methodology."
+  },
+  {
+    "question": "Which tech giant started in a garage?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Microsoft",
+        "correct": false
+      },
+      {
+        "answer": "Google",
+        "correct": false
+      },
+      {
+        "answer": "Amazon",
+        "correct": false
+      },
+      {
+        "answer": "All three of the above",
+        "correct": true
+      }
+    ],
+    "also": "Microsoft (Albuquerque), Apple (Los Gatos), Google (Menlo Park), Amazon (Bellevue) — all started in garages or small spaces."
+  },
+  {
+    "question": "The average professional sends how many emails per day?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "20–30",
+        "correct": false
+      },
+      {
+        "answer": "40–50",
+        "correct": false
+      },
+      {
+        "answer": "120–150",
+        "correct": true
+      },
+      {
+        "answer": "200+",
+        "correct": false
+      }
+    ],
+    "also": "The typical office worker receives 120+ emails per day and spends ~28% of their workday on email."
+  },
+  {
+    "question": "What does \"MVP\" stand for in product development?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Most Valued Product",
+        "correct": false
+      },
+      {
+        "answer": "Minimum Viable Product",
+        "correct": true
+      },
+      {
+        "answer": "Maximum Value Proposal",
+        "correct": false
+      },
+      {
+        "answer": "Minimum Volume Production",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which company created the first commercial spreadsheet software?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Microsoft",
+        "correct": false
+      },
+      {
+        "answer": "Apple",
+        "correct": false
+      },
+      {
+        "answer": "VisiCalc",
+        "correct": true
+      },
+      {
+        "answer": "Lotus",
+        "correct": false
+      }
+    ],
+    "also": "VisiCalc (1979) was the first spreadsheet for personal computers, predating Excel by 6 years."
+  },
+  {
+    "question": "What does \"OKR\" stand for?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Objective Key Reviews",
+        "correct": false
+      },
+      {
+        "answer": "Output-Key Results",
+        "correct": false
+      },
+      {
+        "answer": "Objectives and Key Results",
+        "correct": true
+      },
+      {
+        "answer": "Organized Key Reporting",
+        "correct": false
+      }
+    ],
+    "also": "OKRs were popularized by Andy Grove at Intel and adopted by Google in 1999."
+  },
+  {
+    "question": "Which video conferencing tool was founded first?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Microsoft Teams",
+        "correct": false
+      },
+      {
+        "answer": "Zoom",
+        "correct": false
+      },
+      {
+        "answer": "Google Meet",
+        "correct": false
+      },
+      {
+        "answer": "WebEx",
+        "correct": true
+      }
+    ],
+    "also": "Cisco WebEx was founded in 1995. Zoom launched in 2013, Teams in 2017."
+  },
+  {
+    "question": "What percentage of meetings are considered unproductive by attendees?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "30%",
+        "correct": false
+      },
+      {
+        "answer": "50%",
+        "correct": false
+      },
+      {
+        "answer": "71%",
+        "correct": true
+      },
+      {
+        "answer": "90%",
+        "correct": false
+      }
+    ],
+    "also": "According to multiple workplace surveys, employees rate ~71% of meetings as unproductive."
+  },
+  {
+    "question": "What does \"WFH\" stand for?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Work From Home",
+        "correct": true
+      },
+      {
+        "answer": "Work For Hire",
+        "correct": false
+      },
+      {
+        "answer": "Weekly Feedback Huddle",
+        "correct": false
+      },
+      {
+        "answer": "Workflow Handling",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Who founded Tesla?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Elon Musk",
+        "correct": false
+      },
+      {
+        "answer": "Martin Eberhard and Marc Tarpenning",
+        "correct": true
+      },
+      {
+        "answer": "Jeff Bezos",
+        "correct": false
+      },
+      {
+        "answer": "Peter Thiel",
+        "correct": false
+      }
+    ],
+    "also": "Elon Musk joined Tesla as chairman in 2004. The company was co-founded by Martin Eberhard and Marc Tarpenning in 2003."
+  },
+  {
+    "question": "The Pomodoro Technique uses intervals of how many minutes?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "15",
+        "correct": false
+      },
+      {
+        "answer": "20",
+        "correct": false
+      },
+      {
+        "answer": "25",
+        "correct": true
+      },
+      {
+        "answer": "30",
+        "correct": false
+      }
+    ],
+    "also": "The technique uses 25-minute focused work sessions followed by a 5-minute break."
+  },
+  {
+    "question": "What does \"SaaS\" stand for?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Software as a Service",
+        "correct": true
+      },
+      {
+        "answer": "Sales as a Strategy",
+        "correct": false
+      },
+      {
+        "answer": "System and Software",
+        "correct": false
+      },
+      {
+        "answer": "Scalable Application Suite",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Which company created the Post-it Note?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Avery",
+        "correct": false
+      },
+      {
+        "answer": "3M",
+        "correct": true
+      },
+      {
+        "answer": "Staples",
+        "correct": false
+      },
+      {
+        "answer": "Mead",
+        "correct": false
+      }
+    ],
+    "also": "Post-it Notes were invented accidentally by 3M scientist Spencer Silver in 1968, and commercialized in 1980."
+  },
+  {
+    "question": "What is the most common cause of workplace stress?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Long commutes",
+        "correct": false
+      },
+      {
+        "answer": "Difficult coworkers",
+        "correct": false
+      },
+      {
+        "answer": "Too much email",
+        "correct": false
+      },
+      {
+        "answer": "Workload/deadlines",
+        "correct": true
+      }
+    ],
+    "also": "Surveys consistently find workload and tight deadlines as the top stress driver, affecting 46–60% of workers."
+  },
+  {
+    "question": "What is \"quiet quitting\"?",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "Resigning via email only",
+        "correct": false
+      },
+      {
+        "answer": "Doing only the minimum required for a job",
+        "correct": true
+      },
+      {
+        "answer": "Working part-time without telling management",
+        "correct": false
+      },
+      {
+        "answer": "Gradually reducing hours",
+        "correct": false
+      }
+    ],
+    "also": "The term went viral in 2022 to describe workers who psychologically disengage from going above and beyond."
+  }
+]

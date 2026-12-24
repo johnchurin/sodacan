@@ -48,6 +48,11 @@
   }
   .status { font-size: 1.35rem; font-weight: 700; margin: 1.2rem 0 0; min-height: 1.5em; }
   .status.win { color: #1f7a3a; } .status.miss { color: #a33; }
+  /* Extra fact about the answer ("also"), shown after Show Answer. */
+  .also {
+    margin: .9rem 0 0; padding: .9rem 1.1rem; font-size: 1.3rem; line-height: 1.45;
+    background: var(--panel-hi); border-left: 5px solid var(--accent); border-radius: 0 10px 10px 0;
+  }
 </style>
 <script src="../../fullscreen.js" defer></script>
 </head>
@@ -72,6 +77,7 @@
     <p class="pick" id="pick"></p>
     <div class="choices" id="choices" role="group" aria-labelledby="question"></div>
     <p class="status" id="status" aria-live="polite"></p>
+    <p class="also" id="also" hidden></p>
   </div>
 </div>
 
@@ -178,14 +184,17 @@
         st.textContent = `🎉 Correct! The answer is ${names}.`; st.className = "status win";
       } else { st.textContent = `Not quite. The answer is ${names}.`; st.className = "status miss"; }
     }
+    const also = answered && typeof q.also === "string" ? q.also.trim() : "";
+    $("also").textContent = also;
+    $("also").hidden = !also;
     $("reveal").disabled = answered;
   }
 
   $("next").addEventListener("click", nextQuestion);
   $("reveal").addEventListener("click", reveal);
 
-  // Both question files are combined into one pool.
-  const FILES = ["general_questions.json", "spelling_questions.json"];
+  // The question files are combined into one pool.
+  const FILES = ["general_questions.json", "spelling_questions.json", "trivia_questions.json"];
   Promise.all(FILES.map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); }))).then(lists => {
     // At most four choices fit the cards.
     questions = lists.flat().filter(q => q.choices.length >= 2 && q.choices.length <= CARDS);
