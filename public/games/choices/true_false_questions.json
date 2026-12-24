@@ -1,0 +1,2972 @@
+[
+  {
+    "question": "The Great Wall of China is visible from space with the naked eye.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It’s far too narrow; astronauts have confirmed you can’t pick it out unaided."
+  },
+  {
+    "question": "A group of flamingos is called a “flamboyance.”",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "One of the more fitting collective nouns in the animal kingdom."
+  },
+  {
+    "question": "Humans and bananas share roughly 60% of their DNA.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Shared basic biological building blocks, not shared ancestry in any close sense."
+  },
+  {
+    "question": "Goldfish have a memory of only three seconds.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Goldfish can remember things for months."
+  },
+  {
+    "question": "The Eiffel Tower can grow more than 15 cm taller in summer.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "The iron expands in the heat."
+  },
+  {
+    "question": "Lightning never strikes the same place twice.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Tall structures like the Empire State Building are hit dozens of times a year."
+  },
+  {
+    "question": "Octopuses have three hearts.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Two pump blood to the gills, one to the rest of the body."
+  },
+  {
+    "question": "Mount Everest is the tallest mountain in the world measured from base to peak.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Measured base-to-peak, Mauna Kea in Hawaii is taller; Everest is the highest"
+  },
+  {
+    "question": "Honey never spoils.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Sealed properly, honey can last thousands of years."
+  },
+  {
+    "question": "Bats are blind.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Bats can see; many also navigate by echolocation."
+  },
+  {
+    "question": "Water freezes at 0°C.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Sun is a star.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Plants need sunlight to grow.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Humans need oxygen to survive.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Magnets attract iron.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Water boils at 100°C (212°F) at sea level.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The sun is a planet.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It’s a star."
+  },
+  {
+    "question": "Sound travels faster than light.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Light is far faster."
+  },
+  {
+    "question": "Ice is less dense than liquid water, so it floats.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Earth revolves around the Sun.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Moon produces its own light.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The Moon reflects light from the Sun."
+  },
+  {
+    "question": "Electricity can pass through metals.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Gravity pulls objects toward Earth.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The chemical symbol for gold is Au.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "From the Latin"
+  },
+  {
+    "question": "Diamonds are made of compressed coal.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Most form from carbon deep in the mantle, not coal."
+  },
+  {
+    "question": "Sharks are older than trees.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Sharks predate the first trees by roughly 90 million years."
+  },
+  {
+    "question": "The human body has more bacterial cells than human cells.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "(by most estimates, roughly equal-to-more)."
+  },
+  {
+    "question": "DNA carries genetic information.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A vacuum contains no air.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Water boils at a lower temperature at high altitudes.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Antibiotics kill viruses.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Antibiotics work against bacteria, not viruses."
+  },
+  {
+    "question": "A solar eclipse occurs when the Moon blocks the Sun.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Absolute zero is −273.15°C.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Glass is a slow-moving liquid at room temperature.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It’s an amorphous solid; old windows are uneven from how they were made."
+  },
+  {
+    "question": "Helium was discovered on the Sun before it was found on Earth.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Spotted in the Sun’s spectrum in 1868."
+  },
+  {
+    "question": "Australia is both a country and a continent.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Sahara is the largest hot desert in the world.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Tokyo is the capital of Japan.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Amazon Rainforest is mainly in South America.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Nile River flows through Egypt.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Africa is a country.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It’s a continent of 54 countries."
+  },
+  {
+    "question": "The Nile is a river in South America.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It’s in Africa."
+  },
+  {
+    "question": "The equator passes through India.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The equator does not pass through India; it passes through countries like Ecuador and Indonesia."
+  },
+  {
+    "question": "Europe has more countries than Africa.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Africa has more countries than Europe."
+  },
+  {
+    "question": "The Dead Sea is below sea level.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Andes mountain range is in North America.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The Andes mountain range is in South America."
+  },
+  {
+    "question": "The Mediterranean Sea lies between Europe and Africa.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Russia spans 11 time zones.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Canada has more lakes than the rest of the world combined.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The capital of Australia is Sydney.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It’s Canberra."
+  },
+  {
+    "question": "Russia shares a land border with North Korea.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Mount Kilimanjaro is in Kenya.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Mount Kilimanjaro is located in Tanzania."
+  },
+  {
+    "question": "The Danube River flows into the Black Sea.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Bolivia has a coastline on the Pacific Ocean.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Bolivia is a landlocked country with no coastline."
+  },
+  {
+    "question": "The capital of Canada is Toronto.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The capital of Canada is Ottawa."
+  },
+  {
+    "question": "Istanbul sits on two continents.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Europe and Asia, split by the Bosphorus."
+  },
+  {
+    "question": "Mount Kilimanjaro is the highest mountain in Africa.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Sahara is the largest desert on Earth.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Antarctica is the largest desert (deserts are defined by precipitation, not heat)."
+  },
+  {
+    "question": "The Great Fire of London happened in 1666.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "The Pyramid predates her by ~2,500 years; she predates Apollo 11 by ~2,000."
+  },
+  {
+    "question": "The Hundred Years’ War lasted exactly 100 years.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It ran 116 years (1337–1453)."
+  },
+  {
+    "question": "World War II ended in 1945.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Oxford University is older than the Aztec Empire.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Teaching began at Oxford around 1096; the Aztec capital was founded in 1325."
+  },
+  {
+    "question": "The heart pumps blood through the body.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Humans have two kidneys.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The brain is protected by the skull.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Teeth help in chewing food.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The lungs help you breathe.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The smallest bone in the human body is in the ear.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The stomach is part of the digestive system.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Blood travels from the heart to the lungs to get oxygen.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The femur is a bone in the arm.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The femur is the thigh bone in the leg."
+  },
+  {
+    "question": "The human body has more than 200 bones.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Red blood cells carry oxygen using hemoglobin.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The pancreas helps regulate blood sugar levels.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The appendix is essential for digestion in adults.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The appendix is not essential for digestion in adults."
+  },
+  {
+    "question": "The left lung is slightly smaller than the right lung.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Nerve cells regenerate quickly, like skin cells.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Most nerve cells regenerate very slowly or not at all."
+  },
+  {
+    "question": "The human heart has four chambers.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "You only use 10% of your brain.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "A persistent myth; you use virtually all of it."
+  },
+  {
+    "question": "Your bones are stronger than steel by weight.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "(in compression, ounce for ounce)."
+  },
+  {
+    "question": "The stomach gets a new lining every few days.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Fingernails and hair keep growing after death.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The skin retracts, making them"
+  },
+  {
+    "question": "Cats are mammals.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Fish live in water.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Birds have feathers.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Dogs are animals.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Frogs can jump.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Dolphins are mammals.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Bats are blind.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Bats can see and use echolocation."
+  },
+  {
+    "question": "Penguins can fly.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Penguins swim instead of flying."
+  },
+  {
+    "question": "Camels live in deserts.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Snakes have legs.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Snakes do not have legs."
+  },
+  {
+    "question": "The blue whale is the largest animal ever known.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Sharks are mammals.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Sharks are fish."
+  },
+  {
+    "question": "Octopuses have three hearts.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Platypus lay eggs.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Koalas are bears.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Koalas are marsupials."
+  },
+  {
+    "question": "A shrimp’s heart is in its head.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Elephants can jump.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They’re the only mammal that can’t."
+  },
+  {
+    "question": "A snail can sleep for up to three years.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ", during extreme drought."
+  },
+  {
+    "question": "Owls can rotate their heads a full 360 degrees.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "About 270 degrees."
+  },
+  {
+    "question": "Cows have best friends and get stressed when separated.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A group of crows is called a “murder.”",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Rice is a grain.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Milk is used to make yogurt.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Apples grow on trees.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Bread is usually made from flour.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Salt adds flavor to food.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Honey never spoils if stored properly.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Tomatoes are botanically fruits.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Sushi always contains cooked fish.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Sushi can contain raw fish, cooked fish, or vegetables."
+  },
+  {
+    "question": "Dark chocolate usually has more cocoa than milk chocolate.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Olive oil is made from olives.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Saffron comes from the stigma of a flower.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Umami is one of the basic tastes.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "All cheese is made from cow’s milk.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Cheese can be made from cow, goat, sheep, or buffalo milk."
+  },
+  {
+    "question": "Yeast helps dough rise by releasing gas.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Vanilla comes from a flower, not a tree.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Carrots were originally purple.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Orange carrots came later, in the Netherlands."
+  },
+  {
+    "question": "Honey is the only food that never spoils.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "(when sealed)."
+  },
+  {
+    "question": "A tomato is a vegetable.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Botanically it’s a fruit."
+  },
+  {
+    "question": "White chocolate contains no cocoa solids.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It’s cocoa butter, sugar, and milk."
+  },
+  {
+    "question": "Peanuts are nuts.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They’re legumes."
+  },
+  {
+    "question": "Movies are usually shown in cinemas.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "TV shows are divided into episodes.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Actors perform roles in films.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Music albums contain songs.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Trailers promote movies.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A sequel is a follow-up movie.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Soundtracks are background music in films.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Documentaries are always fictional.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Documentaries are based on real events."
+  },
+  {
+    "question": "Animated movies use graphics.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A series finale ends a show.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A cameo is a short guest appearance.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Sitcoms are serious drama shows.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Sitcoms are comedy-based shows."
+  },
+  {
+    "question": "A biopic is based on a real person’s life.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Oscars are also called the Academy Awards.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Producers are involved in managing budgets.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Mickey Mouse was Disney’s first cartoon character.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Oswald the Lucky Rabbit came first."
+  },
+  {
+    "question": "The Beatles have more No. 1 hits on the Billboard Hot 100 than any other artist.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Toy Story was the first fully computer-animated feature film.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The character of James Bond has been played by more than five actors in the main film series.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A marathon is 26.2 miles.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "In basketball, a free throw is worth two points.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It’s worth one."
+  },
+  {
+    "question": "The Olympic Games are held every two years.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Every four years for each of Summer and Winter (so a Games happens every two years overall)."
+  },
+  {
+    "question": "Golf was the first sport played on the Moon.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Alan Shepard hit two golf balls in 1971."
+  },
+  {
+    "question": "A football (soccer) match is 90 minutes of regulation play.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Mickey Mouse is a Disney character.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Elsa appears in Frozen.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Simba is a character in The Lion King.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Finding Nemo is about a fish named Nemo.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Belle is a character in Beauty and the Beast.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "“Let It Go” is a song from Frozen.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Rapunzel appears in Tangled.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Mulan disguises herself as a man.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The Genie appears in Aladdin.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Dumbo is a mouse.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Dumbo is an elephant."
+  },
+  {
+    "question": "Tom Cruise inspired Aladdin’s character.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Minnie Mouse’s full name is Minerva Mouse.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "“Pinocchio” is the shortest Disney film.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "“Dumbo” is the shortest Disney animated film."
+  },
+  {
+    "question": "“The Aristocats” was released after Walt Disney’s death.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "In Ratatouille, the main character is a dog.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The main character in Ratatouille is a rat."
+  },
+  {
+    "question": "Revenue is the money earned from sales.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Profit is calculated after subtracting costs.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A customer is someone who buys a product.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A budget helps track spending.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A brand helps people recognize a company.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A startup is always profitable in its first year.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Most startups are not profitable in their first year."
+  },
+  {
+    "question": "A monopoly means one company controls most of the market.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A salary is usually paid on a regular basis.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A franchise allows a business model to be licensed.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A target market refers to the intended customer group.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Cash flow and profit mean the same thing.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Cash flow tracks money movement, while profit measures earnings after expenses."
+  },
+  {
+    "question": "Diversification means relying on one product only.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Diversification means spreading risk across products or markets."
+  },
+  {
+    "question": "Market share shows how much of the market a company controls.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Net profit is calculated before taxes.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Net profit is calculated after all expenses and taxes."
+  },
+  {
+    "question": "B2B means business-to-business.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The sun rises in the east.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Cats can purr.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Fish can breathe underwater.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A triangle has four sides.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It has three."
+  },
+  {
+    "question": "Cows give us milk.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The moon is made of cheese.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Penguins can fly.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They swim."
+  },
+  {
+    "question": "A week has seven days.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Spiders have eight legs.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Bananas grow on trees.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Banana plants are giant herbs, not trees."
+  },
+  {
+    "question": "There are more possible games of chess than atoms in the observable universe.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A day on Venus is longer than a year on Venus.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Venus rotates slower than it orbits."
+  },
+  {
+    "question": "The inventor of the frisbee was turned into a frisbee after he died.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "His ashes were molded into memorial discs."
+  },
+  {
+    "question": "Scotland’s national animal is the unicorn.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Wombat poop is cube-shaped.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The dot over a lowercase “i” or “j” is called a “tittle.”",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "Bubble wrap was originally invented as wallpaper.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "A “jiffy” is an actual unit of time.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "In physics, it’s a specific, tiny fraction of a second."
+  },
+  {
+    "question": "Sharks can blink.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": ""
+  },
+  {
+    "question": "The shortest war in history lasted under an hour.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "The Anglo-Zanzibar War (1896) lasted about 38 minutes."
+  }
+]

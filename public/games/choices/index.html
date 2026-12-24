@@ -102,9 +102,13 @@
     return deck.pop();
   }
 
+  // True/false questions always show True then False instead of a shuffled order.
+  const isTrueFalse = q => q.choices.length === 2 && q.choices.every(c => /^(true|false)$/i.test(c.answer.trim()));
+  const trueFirst = cs => [...cs].sort((a, b) => /^true$/i.test(b.answer.trim()) - /^true$/i.test(a.answer.trim()));
+
   function nextQuestion() {
     const q = drawQuestion();
-    round = { q, choices: shuffle([...q.choices]), selected: [], answered: false };
+    round = { q, choices: isTrueFalse(q) ? trueFirst(q.choices) : shuffle([...q.choices]), selected: [], answered: false };
     $("game").hidden = false;
     $("next").textContent = "Next Question";
     $("reveal").disabled = false;
@@ -194,7 +198,7 @@
   $("reveal").addEventListener("click", reveal);
 
   // The question files are combined into one pool.
-  const FILES = ["general_questions.json", "spelling_questions.json", "trivia_questions.json"];
+  const FILES = ["general_questions.json", "spelling_questions.json", "trivia_questions.json", "true_false_questions.json"];
   Promise.all(FILES.map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); }))).then(lists => {
     // At most four choices fit the cards.
     questions = lists.flat().filter(q => q.choices.length >= 2 && q.choices.length <= CARDS);
