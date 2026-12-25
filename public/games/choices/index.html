@@ -198,10 +198,26 @@
   $("reveal").addEventListener("click", reveal);
 
   // The question files are combined into one pool.
-  const FILES = ["general_questions.json", "spelling_questions.json", "trivia_questions.json", "true_false_questions.json"];
+  const FILES = [
+    "general_questions.json", "spelling_questions.json",
+    "trivia_questions.json", "trivia_questions2.json",
+    "true_false_questions.json", "true_false_questions2.json", "true_false_questions3.json",
+  ];
+  // Questions are the same if the question and its correct answers match
+  // ("Which is correct?" spelling questions differ only in their answers).
+  const questionKey = q => q.question.trim().toLowerCase() + "|" +
+    q.choices.filter(c => c.correct).map(c => c.answer.trim().toLowerCase()).sort().join("|");
   Promise.all(FILES.map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); }))).then(lists => {
-    // At most four choices fit the cards.
-    questions = lists.flat().filter(q => q.choices.length >= 2 && q.choices.length <= CARDS);
+    const seen = new Set();
+    questions = lists.flat().filter(q => {
+      // At most four choices fit the cards, and a question needs at least one right answer.
+      if (q.choices.length < 2 || q.choices.length > CARDS || !q.choices.some(c => c.correct)) return false;
+      // The same question can appear in more than one file: keep only the first.
+      const key = questionKey(q);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
     $("next").textContent = "Next Question";
     $("next").disabled = false;
   }).catch(() => { $("next").textContent = "Couldn't load the questions — please refresh"; });

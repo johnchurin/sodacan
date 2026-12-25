@@ -21,7 +21,7 @@ public/                 the deployed site
     homonyms/           Homonyms (homonyms.json from johnchurin/homonyms)
     word-chain/         Word Chain (chains.json from johnchurin/word_chain)
     famous-faces/       Famous Faces (actor list from johnchurin/actors)
-    choices/            Choices (general, spelling, trivia and true/false question files from johnchurin/choices)
+    choices/            Choices (question files from johnchurin/choices)
     chicktionary/       built copy of Chicktionary (generated — don't edit)
     peeptionary/        built copy of Peeptionary (generated — don't edit)
 chicktionary/           Chicktionary and Peeptionary source (Angular)
@@ -101,11 +101,13 @@ from Wikimedia as 500-pixel-wide copies (`thumbUrl` in the page), falling back t
 ## Choices
 
 `public/games/choices/general_questions.json`, `spelling_questions.json`,
-`trivia_questions.json` and `true_false_questions.json` come from [johnchurin/choices](https://github.com/johnchurin/choices),
+`trivia_questions.json`, `trivia_questions2.json`, `true_false_questions.json`,
+`true_false_questions2.json` and `true_false_questions3.json` come from [johnchurin/choices](https://github.com/johnchurin/choices),
 whose README describes the game. The game combines the files into one pool of questions
 (the list is `FILES` in the page). A question's optional `also` text is shown below the
 cards after Show Answer. Choices are shuffled, except that True/False questions always
-show True first. To refresh them, copy the latest
+show True first. Duplicate questions (same question and right answer) and questions
+with no right answer are skipped. To refresh them, copy the latest
 files from that repo into the game folder.
 Questions with more than four choices are skipped, since the page always shows four cards.
 The optional live-voting mode and backend described in that repo's `VOTING.md` aren't built yet.

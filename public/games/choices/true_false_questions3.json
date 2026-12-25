@@ -1,0 +1,1502 @@
+[
+  {
+    "question": "The Great Wall of China is visible from space with the naked eye.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It is too narrow to be seen without aid, especially from the moon. You need a zoom lens or low orbit."
+  },
+  {
+    "question": "Bananas grow on trees.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Bananas grow on massive herbaceous plants that look like trees but lack a woody trunk."
+  },
+  {
+    "question": "Napoleon Bonaparte was extremely short.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "He was actually average height for his time. The myth likely comes from unit conversion errors between French and British measurements."
+  },
+  {
+    "question": "Peanuts are a type of nut.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Peanuts are legumes, belonging to the same family as beans and lentils."
+  },
+  {
+    "question": "Strawberries are not technically berries.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Botanically, strawberries are 'aggregate fruits'. Surprisingly, bananas and watermelons are true berries!"
+  },
+  {
+    "question": "Bulls get angry when they see the color red.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Bulls are red-green colorblind. They react to the movement of the matador's cape, not the color."
+  },
+  {
+    "question": "Goldfish have a memory span of only three seconds.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Goldfish can actually remember things for months and can be trained."
+  },
+  {
+    "question": "Humans only use 10% of their brains.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "This is a myth. We use virtually every part of the brain, and most of it is active all the time."
+  },
+  {
+    "question": "Mount Everest is the tallest mountain on Earth measured from base to peak.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Mauna Kea in Hawaii is taller when measured from its underwater base to its peak."
+  },
+  {
+    "question": "Water conducts electricity.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Pure water is actually an insulator. It's the impurities (like salts and minerals) dissolved in it that conduct electricity."
+  },
+  {
+    "question": "Shaving hair makes it grow back thicker and darker.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It only appears that way because the blunt tip of the hair feels coarser than the tapered natural tip."
+  },
+  {
+    "question": "Chameleons change color mainly to camouflage themselves.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They mostly change color to regulate their body temperature or communicate their mood to other chameleons."
+  },
+  {
+    "question": "Frankenstein is the name of the monster in Mary Shelley's novel.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Frankenstein is the name of the scientist. The monster has no name."
+  },
+  {
+    "question": "Bats are blind.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Bats can see quite well, some even better than humans. They just rely on echolocation for hunting in the dark."
+  },
+  {
+    "question": "Alcohol keeps you warm in cold weather.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Alcohol dilates blood vessels, moving warm blood to the skin, which actually makes you lose body heat faster."
+  },
+  {
+    "question": "Deoxygenated blood is blue.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Human blood is always red. It just looks blue through the skin due to the way light filters through tissue."
+  },
+  {
+    "question": "The sun is yellow.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The sun emits all colors of light, making it essentially white. The atmosphere scatters blue light, making the sun appear yellow to us."
+  },
+  {
+    "question": "Sushi translates to 'raw fish'.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Sushi actually refers to the vinegared rice. Raw fish is called 'sashimi'."
+  },
+  {
+    "question": "A penny dropped from the Empire State Building can kill someone.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Due to air resistance and the coin's shape, it wouldn't reach a lethal speed."
+  },
+  {
+    "question": "Fortune cookies were invented in China.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They were invented in California, likely by Japanese-American immigrants."
+  },
+  {
+    "question": "French Fries originated in France.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They most likely originated in Belgium."
+  },
+  {
+    "question": "Vikings wore horned helmets.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "There is no historical evidence for this. It was an invention of 19th-century opera costume designers."
+  },
+  {
+    "question": "Salieri killed Mozart.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "This is a dramatic myth. They were rivals but likely respected colleagues."
+  },
+  {
+    "question": "Humans have five senses.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Neurologists identify far more, including balance (equilibrioception), temperature (thermoception), and body position (proprioception)."
+  },
+  {
+    "question": "Killer Whales (Orcas) are actually dolphins.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "They are the largest member of the dolphin family."
+  },
+  {
+    "question": "Coconuts are nuts.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Botanically, coconuts are drupes, not nuts."
+  },
+  {
+    "question": "White chocolate is not actually chocolate.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It contains cocoa butter but no cocoa solids, which technically disqualifies it as 'chocolate'."
+  },
+  {
+    "question": "Coffee beans are beans.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They are the seeds of the coffee cherry fruit."
+  },
+  {
+    "question": "Honey is the only food that never spoils.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "If sealed properly, honey can remain edible for thousands of years due to its low moisture and acidity."
+  },
+  {
+    "question": "Lightning never strikes the same place twice.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Lightning frequently strikes tall buildings (like the Empire State Building) dozens of times a year."
+  },
+  {
+    "question": "The 'funny bone' is a bone.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It is actually the ulnar nerve running against the humerus bone."
+  },
+  {
+    "question": "Hair and nails continue to grow after death.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The skin dries and shrinks, making nails and hair appear longer, but they do not grow."
+  },
+  {
+    "question": "Cracking your knuckles causes arthritis.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Studies show no link between knuckle cracking and arthritis. The noise is just gas bubbles popping."
+  },
+  {
+    "question": "Sugar makes children hyperactive.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Scientific studies have failed to find a direct link. The hyperactivity is usually due to the excitement of the event (like a party)."
+  },
+  {
+    "question": "George Washington had wooden teeth.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "His dentures were made of ivory, gold, lead, and human teeth, but not wood."
+  },
+  {
+    "question": "The Sahara is the largest desert in the world.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Antarctica is the largest desert because a desert is defined by low precipitation, not heat."
+  },
+  {
+    "question": "The Spanish Flu started in Spain.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It likely started in the USA or France. It was called 'Spanish' because neutral Spain was the first to report on it freely."
+  },
+  {
+    "question": "A tomato is a vegetable.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Botanically, it is a fruit. Legally (in the US for tax purposes), it is a vegetable."
+  },
+  {
+    "question": "Sherlock Holmes never said 'Elementary, my dear Watson' in the books.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "He said 'Elementary' and 'My dear Watson', but never the full phrase together in the original Conan Doyle stories."
+  },
+  {
+    "question": "Touching a toad will give you warts.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Warts are caused by a human virus (HPV), not by toads."
+  },
+  {
+    "question": "Ducks' quacks don't echo.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They do echo, but the sound is often hard to distinguish."
+  },
+  {
+    "question": "Van Gogh cut off his entire ear.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "He only cut off a portion of his left earlobe."
+  },
+  {
+    "question": "Iron Maiden torture devices were used in the Middle Ages.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They were likely a hoax created in the 18th or 19th century to sensationalize the past."
+  },
+  {
+    "question": "Marie Antoinette said 'Let them eat cake'.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "There is no evidence she ever said this. It was a phrase attributed to other royals before her time."
+  },
+  {
+    "question": "The black box on an airplane is black.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Flight recorders are actually bright orange to make them easier to find."
+  },
+  {
+    "question": "Ostriches bury their heads in the sand.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They lay their heads flat on the ground to hide, but they don't bury them."
+  },
+  {
+    "question": "Lemmings commit mass suicide by jumping off cliffs.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "This myth was popularized by a staged Disney documentary. They migrate, but they don't jump off cliffs on purpose."
+  },
+  {
+    "question": "Polar bear skin is black.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Their fur is transparent/white, but their skin is black to absorb heat from the sun."
+  },
+  {
+    "question": "A centipede has 100 legs.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Most species have an odd number of leg pairs, so having exactly 100 (50 pairs) is impossible for them."
+  },
+  {
+    "question": "Daddy longlegs are the most poisonous spiders but can't bite.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They are technically not spiders (they are harvestmen), and they have no venom at all."
+  },
+  {
+    "question": "The leaning tower of Pisa is empty inside.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "There are no floors or rooms inside the tower, just a hollow cylinder with stairs."
+  },
+  {
+    "question": "Oxford University is older than the Aztec Empire.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Oxford began teaching as early as 1096; the Aztec Empire began around 1428."
+  },
+  {
+    "question": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "The Pyramids were built c. 2560 BC; Cleopatra lived c. 30 BC; the Moon landing was 1969."
+  },
+  {
+    "question": "Saudi Arabia imports camels from Australia.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Australia has a huge population of wild camels that are exported for meat and racing."
+  },
+  {
+    "question": "The unicorn is the national animal of Scotland.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It symbolizes purity and strength and is seen as the natural enemy of the lion (England's symbol)."
+  },
+  {
+    "question": "Avocados are vegetables.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They are fruits, specifically a large berry containing a single seed."
+  },
+  {
+    "question": "Cashews grow inside a hard shell.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "But the shell is toxic (containing urushiol), which is why you never see cashews in the shell at stores."
+  },
+  {
+    "question": "T-Rex lived closer in time to humans than to Stegosaurus.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "T-Rex and Stegosaurus were separated by millions of years more than T-Rex and modern humans."
+  },
+  {
+    "question": "Diamonds are made from compressed coal.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Diamonds are formed from carbon deep in the Earth's mantle, usually predating coal formation."
+  },
+  {
+    "question": "Glass is a slow-moving liquid.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Glass is an amorphous solid. Old windows are thicker at the bottom due to manufacturing techniques, not melting."
+  },
+  {
+    "question": "Rust is the result of iron oxidizing.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It is a chemical reaction between iron, oxygen, and moisture."
+  },
+  {
+    "question": "Oxygen is flammable.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Oxygen itself does not burn; it supports combustion. Fuel burns, oxygen helps it."
+  },
+  {
+    "question": "Steel is a natural element.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Steel is an alloy made primarily of iron and carbon."
+  },
+  {
+    "question": "You can see the Great Wall of China from the moon.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It is virtually invisible from the moon."
+  },
+  {
+    "question": "A strawberry is the only fruit with seeds on the outside.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Most fruits hold their seeds inside."
+  },
+  {
+    "question": "Wasabi in most restaurants is just dyed horseradish.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Real wasabi is very expensive and loses flavor quickly, so horseradish is used as a substitute."
+  },
+  {
+    "question": "Caesar Salad originated in Italy.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It was invented in Tijuana, Mexico, by an Italian immigrant named Caesar Cardini."
+  },
+  {
+    "question": "Hawaiian pizza was invented in Canada.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It was created by a Greek-born Canadian in Ontario in 1962."
+  },
+  {
+    "question": "MSG (Monosodium Glutamate) causes headaches.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Double-blind studies have failed to confirm 'Chinese Restaurant Syndrome'. It is naturally found in tomatoes and cheese."
+  },
+  {
+    "question": "Microwaving food destroys all its nutrients.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It actually preserves nutrients better than boiling because it cooks faster and uses less water."
+  },
+  {
+    "question": "Chocolate contains caffeine.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Cocoa solids contain small amounts of caffeine."
+  },
+  {
+    "question": "Decaf coffee contains zero caffeine.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It still contains a small amount of caffeine (usually 1-3%)."
+  },
+  {
+    "question": "Different parts of the tongue taste different things (tongue map).",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The entire tongue can sense all tastes. The map was a mistranslation of a German paper."
+  },
+  {
+    "question": "Your blood turns blue when it runs out of oxygen.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It turns dark red, never blue."
+  },
+  {
+    "question": "Sharks have bones.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Their skeleton is made entirely of cartilage."
+  },
+  {
+    "question": "Male seahorses give birth.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "The female deposits eggs into the male's pouch, and he carries them to term."
+  },
+  {
+    "question": "Clownfish can change their gender.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "If the dominant female dies, the dominant male changes sex to become the female."
+  },
+  {
+    "question": "Sloths are the slowest mammals.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Their sedentary lifestyle helps them conserve energy."
+  },
+  {
+    "question": "The dot over the letter 'i' is called a tittle.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It is a real typographic term."
+  },
+  {
+    "question": "# is officially called a hashtag.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It is technically called an 'octothorpe'. 'Hashtag' refers to the tag usage."
+  },
+  {
+    "question": "A group of crows is called a 'murder'.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "A murder of crows."
+  },
+  {
+    "question": "A standard golf course has 18 holes.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "This became the standard after St Andrews settled on it in 1764."
+  },
+  {
+    "question": "Ping-pong and Table Tennis are the exact same sport.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They are often used interchangeably, but at a professional level, there are slight rule and equipment differences."
+  },
+  {
+    "question": "The Olympic rings represent the five inhabited continents.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Europe, Asia, Africa, The Americas, and Oceania."
+  },
+  {
+    "question": "In bowling, a score of 300 is impossible.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "300 is a perfect game."
+  },
+  {
+    "question": "Brazil is the only country to have played in every World Cup.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "They have qualified for every tournament since 1930."
+  },
+  {
+    "question": "A marathon is exactly 26 miles.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It is 26.2 miles (42.195 km). The extra 0.2 was added to finish in front of the Royal Family in 1908."
+  },
+  {
+    "question": "NASA invented Velcro.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It was invented by a Swiss engineer who noticed burrs sticking to his dog. NASA just popularized it."
+  },
+  {
+    "question": "The internet and the World Wide Web are the same thing.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "The internet is the infrastructure; the Web is a service built on top of it."
+  },
+  {
+    "question": "QWERTY keyboards were designed to slow down typing.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "They were designed to prevent mechanical typewriter jams by separating commonly used keys."
+  },
+  {
+    "question": "Python programming language is named after the snake.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It is named after the comedy group 'Monty Python'."
+  },
+  {
+    "question": "Wi-Fi stands for Wireless Fidelity.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It actually stands for nothing. It was just a catchy marketing term."
+  },
+  {
+    "question": "The first computer bug was an actual bug.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "A moth was found trapped in a relay of the Harvard Mark II computer in 1947."
+  },
+  {
+    "question": "Bitcoin was invented by Elon Musk.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "It was invented by an unknown person or group under the name Satoshi Nakamoto."
+  },
+  {
+    "question": "HTTP stands for HyperText Transfer Protocol.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It is the protocol used for transmitting web pages."
+  },
+  {
+    "question": "Clouds are made of water vapor (gas).",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "They are made of liquid water droplets or ice crystals. Water vapor is invisible."
+  },
+  {
+    "question": "Fire is a plasma.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": false
+      },
+      {
+        "answer": "False",
+        "correct": true
+      }
+    ],
+    "also": "Most fire on Earth is a hot gas. Only very hot fires (like lightning or stars) become plasma."
+  },
+  {
+    "question": "Zero is an even number.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "It fits the definition of an even number (divisible by 2 with no remainder)."
+  },
+  {
+    "question": "Sound travels faster in water than in air.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "Water is denser, allowing sound waves to move more efficiently."
+  },
+  {
+    "question": "Absolute Zero is -273.15 degrees Celsius.",
+    "pick": 1,
+    "choices": [
+      {
+        "answer": "True",
+        "correct": true
+      },
+      {
+        "answer": "False",
+        "correct": false
+      }
+    ],
+    "also": "This is 0 Kelvin, the point where molecular motion stops."
+  }
+]
